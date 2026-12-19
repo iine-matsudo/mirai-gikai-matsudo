@@ -16,7 +16,8 @@
   :root { --main:#0f766e; --main-dark:#115e59; --bg:#f7f7f5; --card:#fff; --text:#1f2937; --muted:#4b5563; }
   * { box-sizing:border-box; }
   body { margin:0; font-family:system-ui,-apple-system,"Hiragino Kaku Gothic ProN",sans-serif; background:var(--bg); color:var(--text); }
-  header { background:var(--main); color:#fff; padding:20px 16px; }
+  header { background:var(--main); color:#fff; padding:20px 16px; position:relative; }
+  #btn-ruby { position:absolute; top:12px; right:12px; padding:8px 14px; min-height:40px; border:1px solid #fff; border-radius:999px; background:#fff; color:var(--main-dark); font-size:14px; cursor:pointer; }
   header h1 { margin:0 0 4px; font-size:22px; }
   header p { margin:0; font-size:13px; }
   main { max-width:760px; margin:0 auto; padding:16px; }
@@ -52,36 +53,44 @@
 </head>
 <body>
 <header>
-  <h1>みらい議会＠松戸市</h1>
-  <p id="session">読み込み中…</p>
-  <p style="margin-top:6px;"><a href="/about.html" style="color:#fff;">このサイトについて・使い方</a>　<a href="/shikumi.html" style="color:#fff;">市議会のしくみ</a>　<a href="/seigan.html" style="color:#fff;">請願・陳情ガイド</a></p>
+  <button id="btn-ruby" aria-pressed="false">ふりがな</button>
+  <h1><span class="rt" data-plain="みらい議会＠松戸市" data-ruby="みらい&lt;ruby&gt;議会&lt;rt&gt;ぎかい&lt;/rt&gt;&lt;/ruby&gt;＠&lt;ruby&gt;松戸&lt;rt&gt;まつど&lt;/rt&gt;&lt;/ruby&gt;&lt;ruby&gt;市&lt;rt&gt;し&lt;/rt&gt;&lt;/ruby&gt;">みらい議会＠松戸市</span></h1>
+  <p id="session"><span class="rt" data-plain="読み込み中…" data-ruby="&lt;ruby&gt;読み&lt;rt&gt;よみ&lt;/rt&gt;&lt;/ruby&gt;&lt;ruby&gt;込み&lt;rt&gt;こみ&lt;/rt&gt;&lt;/ruby&gt;&lt;ruby&gt;中&lt;rt&gt;なか&lt;/rt&gt;&lt;/ruby&gt;…">読み込み中…</span></p>
+  <p style="margin-top:6px;"><a href="/about.html" style="color:#fff;"><span class="rt" data-plain="このサイトについて・使い方" data-ruby="このサイトについて・&lt;ruby&gt;使い方&lt;rt&gt;つかいかた&lt;/rt&gt;&lt;/ruby&gt;">このサイトについて・使い方</span></a>　<a href="/shikumi.html" style="color:#fff;"><span class="rt" data-plain="市議会のしくみ" data-ruby="&lt;ruby&gt;市&lt;rt&gt;し&lt;/rt&gt;&lt;/ruby&gt;&lt;ruby&gt;議会&lt;rt&gt;ぎかい&lt;/rt&gt;&lt;/ruby&gt;のしくみ">市議会のしくみ</span></a>　<a href="/seigan.html" style="color:#fff;"><span class="rt" data-plain="請願・陳情ガイド" data-ruby="&lt;ruby&gt;請願&lt;rt&gt;せいがん&lt;/rt&gt;&lt;/ruby&gt;・&lt;ruby&gt;陳情&lt;rt&gt;ちんじょう&lt;/rt&gt;&lt;/ruby&gt;ガイド">請願・陳情ガイド</span></a></p>
 </header>
 <main>
   <div class="controls">
-    <label for="session-select">会期</label>
+    <label for="session-select"><span class="rt" data-plain="会期" data-ruby="&lt;ruby&gt;会期&lt;rt&gt;かいき&lt;/rt&gt;&lt;/ruby&gt;">会期</span></label>
     <select id="session-select"></select>
     <div class="toggle" role="group" aria-label="解説の詳しさ">
       <button id="btn-easy" aria-pressed="true">やさしく</button>
       <button id="btn-detail" aria-pressed="false">くわしく</button>
     </div>
     <div class="toggle" role="group" aria-label="表示の切り替え" style="flex:none;">
-      <button id="btn-view-bills" aria-pressed="true">議案</button>
-      <button id="btn-view-questions" aria-pressed="false">一般質問</button>
+      <button id="btn-view-bills" aria-pressed="true"><span class="rt" data-plain="議案" data-ruby="&lt;ruby&gt;議案&lt;rt&gt;ぎあん&lt;/rt&gt;&lt;/ruby&gt;">議案</span></button>
+      <button id="btn-view-questions" aria-pressed="false"><span class="rt" data-plain="一般質問" data-ruby="&lt;ruby&gt;一般質問&lt;rt&gt;いっぱんしつもん&lt;/rt&gt;&lt;/ruby&gt;">一般質問</span></button>
     </div>
-    <button id="btn-ruby" aria-pressed="false" style="padding:10px 14px;min-height:44px;border:1px solid var(--main);border-radius:8px;background:#fff;color:var(--main-dark);font-size:15px;cursor:pointer;">ふりがな</button>
   </div>
   <div class="filters" id="filters" role="group" aria-label="分野で絞り込む"></div>
   <div id="bills"></div>
 </main>
 <section class="changelog" aria-labelledby="changelog-title">
-  <h2 id="changelog-title">更新履歴</h2>
+  <h2 id="changelog-title"><span class="rt" data-plain="更新履歴" data-ruby="&lt;ruby&gt;更新&lt;rt&gt;こうしん&lt;/rt&gt;&lt;/ruby&gt;&lt;ruby&gt;履歴&lt;rt&gt;りれき&lt;/rt&gt;&lt;/ruby&gt;">更新履歴</span></h2>
   <ul id="changelog"></ul>
 </section>
-<footer>
-  これは政党チームみらいが運営しているものではありません。市民有志による非公式の解説サイトです。<br>
+<footer><span class="rt" data-plain="
+  これは政党チームみらいが運営しているものではありません。市民有志による非公式の解説サイトです。" data-ruby="
+  これは&lt;ruby&gt;政党&lt;rt&gt;せいとう&lt;/rt&gt;&lt;/ruby&gt;チームみらいが&lt;ruby&gt;運営&lt;rt&gt;うんえい&lt;/rt&gt;&lt;/ruby&gt;しているものではありません。&lt;ruby&gt;市民&lt;rt&gt;しみん&lt;/rt&gt;&lt;/ruby&gt;&lt;ruby&gt;有志&lt;rt&gt;ゆうし&lt;/rt&gt;&lt;/ruby&gt;による&lt;ruby&gt;非公式&lt;rt&gt;ひこうしき&lt;/rt&gt;&lt;/ruby&gt;の&lt;ruby&gt;解説&lt;rt&gt;かいせつ&lt;/rt&gt;&lt;/ruby&gt;サイトです。">
+  これは政党チームみらいが運営しているものではありません。市民有志による非公式の解説サイトです。</span><br><span class="rt" data-plain="
   解説はAIが議案集をもとに作成したもので、正確な内容は各議案の原典リンクと
-  <a id="source" href="#" target="_blank" rel="noopener">松戸市公式の提出議案ページ</a>でご確認ください。
-  審議結果は<a id="result" href="#" target="_blank" rel="noopener">松戸市公式の審議結果ページ</a>に掲載されます。<br>
+  " data-ruby="
+  &lt;ruby&gt;解説&lt;rt&gt;かいせつ&lt;/rt&gt;&lt;/ruby&gt;はAIが&lt;ruby&gt;議案集&lt;rt&gt;ぎあんしゅう&lt;/rt&gt;&lt;/ruby&gt;をもとに&lt;ruby&gt;作成&lt;rt&gt;さくせい&lt;/rt&gt;&lt;/ruby&gt;したもので、&lt;ruby&gt;正確&lt;rt&gt;せいかく&lt;/rt&gt;&lt;/ruby&gt;な&lt;ruby&gt;内容&lt;rt&gt;ないよう&lt;/rt&gt;&lt;/ruby&gt;は&lt;ruby&gt;各&lt;rt&gt;かく&lt;/rt&gt;&lt;/ruby&gt;&lt;ruby&gt;議案&lt;rt&gt;ぎあん&lt;/rt&gt;&lt;/ruby&gt;の&lt;ruby&gt;原典&lt;rt&gt;げんてん&lt;/rt&gt;&lt;/ruby&gt;リンクと
+と  ">
+  解説はAIが議案集をもとに作成したもので、正確な内容は各議案の原典リンクと
+  </span><a id="source" href="#" target="_blank" rel="noopener"><span class="rt" data-plain="松戸市公式の提出議案ページ" data-ruby="&lt;ruby&gt;松戸&lt;rt&gt;まつど&lt;/rt&gt;&lt;/ruby&gt;&lt;ruby&gt;市&lt;rt&gt;し&lt;/rt&gt;&lt;/ruby&gt;&lt;ruby&gt;公式&lt;rt&gt;こうしき&lt;/rt&gt;&lt;/ruby&gt;の&lt;ruby&gt;提出&lt;rt&gt;ていしゅつ&lt;/rt&gt;&lt;/ruby&gt;&lt;ruby&gt;議案&lt;rt&gt;ぎあん&lt;/rt&gt;&lt;/ruby&gt;ページ">松戸市公式の提出議案ページ</span></a><span class="rt" data-plain="でご確認ください。
+  審議結果は" data-ruby="でご&lt;ruby&gt;確認&lt;rt&gt;かくにん&lt;/rt&gt;&lt;/ruby&gt;ください。
+。  &lt;ruby&gt;審議&lt;rt&gt;しんぎ&lt;/rt&gt;&lt;/ruby&gt;&lt;ruby&gt;結果&lt;rt&gt;けっか&lt;/rt&gt;&lt;/ruby&gt;は">でご確認ください。
+  審議結果は</span><a id="result" href="#" target="_blank" rel="noopener"><span class="rt" data-plain="松戸市公式の審議結果ページ" data-ruby="&lt;ruby&gt;松戸&lt;rt&gt;まつど&lt;/rt&gt;&lt;/ruby&gt;&lt;ruby&gt;市&lt;rt&gt;し&lt;/rt&gt;&lt;/ruby&gt;&lt;ruby&gt;公式&lt;rt&gt;こうしき&lt;/rt&gt;&lt;/ruby&gt;の&lt;ruby&gt;審議&lt;rt&gt;しんぎ&lt;/rt&gt;&lt;/ruby&gt;&lt;ruby&gt;結果&lt;rt&gt;けっか&lt;/rt&gt;&lt;/ruby&gt;ページ">松戸市公式の審議結果ページ</span></a><span class="rt" data-plain="に掲載されます。" data-ruby="に&lt;ruby&gt;掲載&lt;rt&gt;けいさい&lt;/rt&gt;&lt;/ruby&gt;されます。">に掲載されます。</span><br>
   <span id="checked"></span><br>
   ソースコード: <a href="https://github.com/iine-matsudo/mirai-gikai-matsudo" target="_blank" rel="noopener">iine-matsudo/mirai-gikai-matsudo</a>（AGPL-3.0）
 </footer>
@@ -107,7 +116,12 @@ function renderFilters() {
   for (const c of categories()) {
     const btn = document.createElement("button");
     btn.type = "button";
-    btn.textContent = c;
+    if (ruby) {
+      const src = view === "questions"
+        ? (session.questions||[]).flatMap(q=>q.items).find(i=>i.theme===c)
+        : session.bills.find(b=>b.category===c);
+      btn.innerHTML = src ? (src.themeRuby || src.categoryRuby) : c;
+    } else { btn.textContent = c; }
     btn.setAttribute("aria-pressed", String(c === category));
     btn.addEventListener("click", () => { category = c; render(); });
     wrap.appendChild(btn);
@@ -115,13 +129,21 @@ function renderFilters() {
 }
 
 function render() {
+  document.querySelectorAll('.rt').forEach(e => { e.innerHTML = ruby ? e.dataset.ruby : e.dataset.plain; });
+  if (data) {
+    const chk = document.getElementById("checked");
+    if (ruby) { chk.innerHTML = `<ruby>出典確認日<rt>しゅってんかくにんび</rt></ruby>: ${window.__checked}`; }
+    else { chk.textContent = `出典確認日: ${window.__checked}`; }
+    document.querySelectorAll("#changelog li").forEach(li => { li.innerHTML = ruby ? li.dataset.ruby : li.dataset.plain; });
+  }
   function renderQuestions() {
   const qs = session.questions || [];
   const shown = qs.map(q => ({...q, items: q.items.filter(i => category === "すべて" || i.theme === category)}))
                   .filter(q => q.items.length);
   const total = shown.reduce((n, q) => n + q.items.length, 0);
-  document.getElementById("session").textContent =
-    `${session.label}（${session.period}）の一般質問 ${shown.length}人・${total}項目を表示中（答弁要約は未掲載）`;
+  const sessEl = document.getElementById("session");
+  if (ruby) { sessEl.innerHTML = `${session.labelRuby}（${session.period}）の<ruby>一般質問<rt>いっぱんしつもん</rt></ruby> ${shown.length}<ruby>人<rt>にん</rt></ruby>・${total}<ruby>項目<rt>こうもく</rt></ruby>を<ruby>表示中<rt>ひょうじちゅう</rt></ruby>（<ruby>答弁要約<rt>とうべんようやく</rt></ruby>は<ruby>未掲載<rt>みけいさい</rt></ruby>）`; }
+  else { sessEl.textContent = `${session.label}（${session.period}）の一般質問 ${shown.length}人・${total}項目を表示中（答弁要約は未掲載）`; }
   const wrap = document.getElementById("bills");
   wrap.innerHTML = "";
   if (!qs.length) {
@@ -132,7 +154,8 @@ function render() {
     const el = document.createElement("section");
     el.className = "bill";
     const h2 = document.createElement("h2");
-    h2.textContent = `${q.name}（${q.party}）`;
+    if (ruby && q.nameRuby) { h2.innerHTML = `${q.nameRuby}（${q.partyRuby}）`; }
+    else { h2.textContent = `${q.name}（${q.party}）`; }
     el.appendChild(h2);
     const ul = document.createElement("ul");
     ul.style.cssText = "margin:0;padding-left:1.2em;line-height:1.9;font-size:15px;";
@@ -150,10 +173,12 @@ function render() {
     el.appendChild(ul);
     const src = document.createElement("div");
     src.className = "source";
-    src.append("原典: ");
+    if (ruby) { const sp=document.createElement("span"); sp.innerHTML='<ruby>原典<rt>げんてん</rt></ruby>: '; src.appendChild(sp); }
+    else { src.append("原典: "); }
     const a = document.createElement("a");
     a.href = q.sourceUrl; a.target = "_blank"; a.rel = "noopener";
-    a.textContent = `一般質問通告一覧PDF ${q.page}頁`;
+    if (ruby) { a.innerHTML = `<ruby>一般質問通告一覧<rt>いっぱんしつもんつうこくいちらん</rt></ruby>PDF ${q.page}<ruby>頁<rt>ぺーじ</rt></ruby>`; }
+    else { a.textContent = `一般質問通告一覧PDF ${q.page}頁`; }
     src.appendChild(a);
     el.appendChild(src);
     wrap.appendChild(el);
@@ -171,8 +196,9 @@ document.getElementById("btn-easy").setAttribute("aria-pressed", String(mode ===
   document.getElementById("btn-view-questions").setAttribute("aria-pressed", String(view === "questions"));
   if (view === "questions") { renderQuestions(); return; }
   const bills = session.bills.filter(b => category === "すべて" || b.category === category);
-  document.getElementById("session").textContent =
-    `${session.label}（${session.period}）の議案 ${bills.length}件を表示中`;
+  const sessEl2 = document.getElementById("session");
+  if (ruby) { sessEl2.innerHTML = `${session.labelRuby}（${session.period}）の<ruby>議案<rt>ぎあん</rt></ruby> ${bills.length}<ruby>件<rt>けん</rt></ruby>を<ruby>表示中<rt>ひょうじちゅう</rt></ruby>`; }
+  else { sessEl2.textContent = `${session.label}（${session.period}）の議案 ${bills.length}件を表示中`; }
   const wrap = document.getElementById("bills");
   wrap.innerHTML = "";
   for (const bill of bills) {
@@ -190,16 +216,17 @@ document.getElementById("btn-easy").setAttribute("aria-pressed", String(mode ===
         </div>
         <div class="answer" hidden></div>
       </div>`;
-    el.querySelector(".badge").textContent = bill.status;
+    if (ruby && bill.statusRuby) { el.querySelector(".badge").innerHTML = bill.statusRuby; }
+    else { el.querySelector(".badge").textContent = bill.status; }
     const tags = el.querySelector(".tags");
-    for (const t of bill.tags || []) {
+    (bill.tags || []).forEach((t, ti) => {
       const s = document.createElement("span");
       s.className = "tag";
-      s.textContent = t;
+      if (ruby && bill.tagsRuby) { s.innerHTML = bill.tagsRuby[ti]; } else { s.textContent = t; }
       tags.appendChild(s);
-    }
+    });
     if (ruby && bill.titleRuby) {
-      el.querySelector("h2").innerHTML = `${bill.kind || "議案"}第${bill.no}号 ` + bill.titleRuby;
+      el.querySelector("h2").innerHTML = `${bill.kindRuby || "<ruby>議案<rt>ぎあん</rt></ruby>"}<ruby>第<rt>だい</rt></ruby>${bill.no}<ruby>号<rt>ごう</rt></ruby> ` + bill.titleRuby;
       el.querySelector("p").innerHTML = bill[mode + "Ruby"] || bill[mode];
     } else {
       el.querySelector("h2").textContent = `${bill.kind || "議案"}第${bill.no}号 ${bill.title}`;
@@ -207,7 +234,10 @@ document.getElementById("btn-easy").setAttribute("aria-pressed", String(mode ===
     }
     const src = el.querySelector(".source a");
     src.href = bill.sourceUrl;
-    src.textContent = bill.sourceLabel;
+    if (ruby && bill.sourceLabelRuby) { src.innerHTML = bill.sourceLabelRuby; }
+    else { src.textContent = bill.sourceLabel; }
+    if (ruby) { el.querySelector(".source").firstChild.textContent = ""; const sp=document.createElement("span"); sp.innerHTML='<ruby>原典<rt>げんてん</rt></ruby>: '; el.querySelector(".source").prepend(sp); }
+    if (ruby) { el.querySelector(".chat button").innerHTML = '<ruby>聞<rt>き</rt></ruby>く'; }
     if (bill.extraSourceUrl) {
       const extra = el.querySelector(".extra");
       extra.append(" ／ ");
@@ -215,7 +245,8 @@ document.getElementById("btn-easy").setAttribute("aria-pressed", String(mode ===
       a.href = bill.extraSourceUrl;
       a.target = "_blank";
       a.rel = "noopener";
-      a.textContent = bill.extraSourceLabel;
+      if (ruby && bill.extraSourceLabelRuby) { a.innerHTML = bill.extraSourceLabelRuby; }
+      else { a.textContent = bill.extraSourceLabel; }
       extra.appendChild(a);
     }
     const input = el.querySelector("input");
@@ -276,11 +307,13 @@ fetch("bills.json").then(r => r.json()).then(d => {
   });
   document.getElementById("source").href = session.sourceUrl;
   document.getElementById("result").href = session.resultUrl;
-  document.getElementById("checked").textContent = `出典確認日: ${d.sourceChecked}`;
+  window.__checked = d.sourceChecked;
   const log = document.getElementById("changelog");
   for (const entry of d.changelog || []) {
     const li = document.createElement("li");
-    li.textContent = `${entry.date} ${entry.text}`;
+    li.dataset.plain = `${entry.date} ${entry.text}`;
+    li.dataset.ruby = `${entry.date} ${entry.textRuby || entry.text}`;
+    li.textContent = li.dataset.plain;
     log.appendChild(li);
   }
   render();

@@ -37,12 +37,25 @@ def ruby(text):
 root = pathlib.Path(__file__).resolve().parent.parent
 for path in (root / 'data/bills.json', root / 'public/bills.json'):
     d = json.loads(path.read_text(encoding='utf-8'))
+    for e in d.get('changelog', []):
+        e['textRuby'] = ruby(e['text'])
     for s in d['sessions']:
+        s['labelRuby'] = ruby(s['label'])
         for b in s['bills']:
             b['titleRuby'] = ruby(b['title'])
             b['easyRuby'] = ruby(b['easy'])
             b['detailRuby'] = ruby(b['detail'])
+            b['categoryRuby'] = ruby(b['category'])
+            b['statusRuby'] = ruby(b['status'])
+            b['tagsRuby'] = [ruby(t) for t in b.get('tags', [])]
+            b['sourceLabelRuby'] = ruby(b['sourceLabel'])
+            if b.get('extraSourceLabel'):
+                b['extraSourceLabelRuby'] = ruby(b['extraSourceLabel'])
+            if b.get('kind'):
+                b['kindRuby'] = ruby(b['kind'])
         for q in s.get('questions', []):
+            q['nameRuby'] = ruby(q['name'])
+            q['partyRuby'] = ruby(q['party'])
             for i in q['items']:
                 i['titleRuby'] = ruby(i['title'])
                 i['themeRuby'] = ruby(i['theme'])
