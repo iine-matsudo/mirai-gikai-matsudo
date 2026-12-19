@@ -1358,7 +1358,7 @@
      ],
      "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=3",
      "nameRuby": "<ruby>広瀬<rt>ひろせ</rt></ruby><ruby>優斗<rt>ゆうと</rt></ruby>",
-     "partyRuby": "<ruby>松戸<rt>まつど</rt></ruby><ruby>志<rt>こころざし</rt></ruby><ruby>政会<rt>せいかい</rt></ruby>"
+     "partyRuby": "<ruby>松戸志政会<rt>まつどしせいかい</rt></ruby>"
     },
     {
      "order": 2,
@@ -1381,7 +1381,7 @@
      ],
      "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=4",
      "nameRuby": "<ruby>鈴木<rt>すずき</rt></ruby><ruby>大介<rt>だいすけ</rt></ruby>",
-     "partyRuby": "<ruby>松戸<rt>まつど</rt></ruby><ruby>志<rt>こころざし</rt></ruby><ruby>政会<rt>せいかい</rt></ruby>"
+     "partyRuby": "<ruby>松戸志政会<rt>まつどしせいかい</rt></ruby>"
     },
     {
      "order": 3,
@@ -1456,7 +1456,7 @@
       }
      ],
      "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=6",
-     "nameRuby": "<ruby>芦田<rt>あしだ</rt></ruby><ruby>満<rt>まん</rt></ruby><ruby>春<rt>はる</rt></ruby>",
+     "nameRuby": "<ruby>芦田満春<rt>あしだみつはる</rt></ruby>",
      "partyRuby": "<ruby>公明党<rt>こうめいとう</rt></ruby>"
     },
     {
@@ -1644,7 +1644,7 @@
      ],
      "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=16",
      "nameRuby": "<ruby>西田<rt>にしだ</rt></ruby><ruby>善昭<rt>よしあき</rt></ruby>",
-     "partyRuby": "<ruby>松戸<rt>まつど</rt></ruby><ruby>志<rt>こころざし</rt></ruby><ruby>政会<rt>せいかい</rt></ruby>"
+     "partyRuby": "<ruby>松戸志政会<rt>まつどしせいかい</rt></ruby>"
     },
     {
      "order": 10,
@@ -1672,7 +1672,7 @@
       }
      ],
      "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=17",
-     "nameRuby": "<ruby>大和<rt>やまと</rt></ruby><ruby>山<rt>やま</rt></ruby><ruby>太郎<rt>たろう</rt></ruby>",
+     "nameRuby": "<ruby>大和山太郎<rt>おおわやまたろう</rt></ruby>",
      "partyRuby": "<ruby>清風<rt>せいふう</rt></ruby>まつど"
     },
     {
@@ -1731,7 +1731,7 @@
       }
      ],
      "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=18",
-     "nameRuby": "<ruby>田中<rt>たなか</rt></ruby><ruby>睦<rt>むつみ</rt></ruby><ruby>生<rt>なま</rt></ruby>",
+     "nameRuby": "<ruby>田中睦生<rt>たなかむつお</rt></ruby>",
      "partyRuby": "<ruby>清風<rt>せいふう</rt></ruby>まつど"
     },
     {
@@ -1900,7 +1900,7 @@
       }
      ],
      "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=26",
-     "nameRuby": "<ruby>湯浅<rt>ゆあさ</rt></ruby><ruby>文<rt>ぶん</rt></ruby>",
+     "nameRuby": "<ruby>湯浅文<rt>ゆあさあや</rt></ruby>",
      "partyRuby": "<ruby>無所属<rt>むしょぞく</rt></ruby>"
     },
     {
@@ -1941,7 +1941,7 @@
       }
      ],
      "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=27",
-     "nameRuby": "<ruby>石塚<rt>いしづか</rt></ruby><ruby>裕<rt>ひろし</rt></ruby>",
+     "nameRuby": "<ruby>石塚裕<rt>いしづかゆう</rt></ruby>",
      "partyRuby": "<ruby>清風<rt>せいふう</rt></ruby>まつど"
     },
     {
@@ -1964,8 +1964,8 @@
       }
      ],
      "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=28",
-     "nameRuby": "<ruby>深山<rt>みやま</rt></ruby><ruby>能<rt>のう</rt></ruby><ruby>一<rt>いち</rt></ruby>",
-     "partyRuby": "<ruby>松戸<rt>まつど</rt></ruby><ruby>志<rt>こころざし</rt></ruby><ruby>政会<rt>せいかい</rt></ruby>"
+     "nameRuby": "<ruby>深山能一<rt>みやまよしかず</rt></ruby>",
+     "partyRuby": "<ruby>松戸志政会<rt>まつどしせいかい</rt></ruby>"
     },
     {
      "order": 19,
@@ -2034,7 +2034,7 @@
       }
      ],
      "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=30",
-     "nameRuby": "<ruby>飯<rt>めし</rt></ruby><ruby>箸<rt>はし</rt></ruby><ruby>公明<rt>こうめい</rt></ruby>",
+     "nameRuby": "<ruby>飯箸公明<rt>いいはしきみあき</rt></ruby>",
      "partyRuby": "<ruby>公明党<rt>こうめいとう</rt></ruby>"
     },
     {
@@ -2163,7 +2163,7 @@
       }
      ],
      "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=34",
-     "nameRuby": "ミール<ruby>計<rt>けい</rt></ruby><ruby>恵<rt>めぐみ</rt></ruby>",
+     "nameRuby": "<ruby>ミール計恵<rt>みいるかずえ</rt></ruby>",
      "partyRuby": "<ruby>日本共産党<rt>にほんきょうさんとう</rt></ruby>"
     },
     {
@@ -2210,7 +2210,7 @@
      ],
      "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=37",
      "nameRuby": "<ruby>大塚<rt>おおつか</rt></ruby><ruby>健児<rt>けんじ</rt></ruby>",
-     "partyRuby": "<ruby>松戸<rt>まつど</rt></ruby><ruby>志<rt>こころざし</rt></ruby><ruby>政会<rt>せいかい</rt></ruby>"
+     "partyRuby": "<ruby>松戸志政会<rt>まつどしせいかい</rt></ruby>"
     },
     {
      "order": 26,
@@ -2284,8 +2284,8 @@
       }
      ],
      "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=40",
-     "nameRuby": "<ruby>石井<rt>いしい</rt></ruby><ruby>勇<rt>いさみ</rt></ruby>",
-     "partyRuby": "<ruby>松戸<rt>まつど</rt></ruby><ruby>志<rt>こころざし</rt></ruby><ruby>政会<rt>せいかい</rt></ruby>"
+     "nameRuby": "<ruby>石井勇<rt>いしいいさむ</rt></ruby>",
+     "partyRuby": "<ruby>松戸志政会<rt>まつどしせいかい</rt></ruby>"
     },
     {
      "order": 29,
@@ -2395,7 +2395,7 @@
       }
      ],
      "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=45",
-     "nameRuby": "<ruby>宇津<rt>うづ</rt></ruby><ruby>野史<rt>やし</rt></ruby><ruby>行<rt>ぎょう</rt></ruby>",
+     "nameRuby": "<ruby>宇津野史行<rt>うつのふみゆき</rt></ruby>",
      "partyRuby": "<ruby>日本共産党<rt>にほんきょうさんとう</rt></ruby>"
     },
     {
@@ -2505,7 +2505,7 @@
       }
      ],
      "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=50",
-     "nameRuby": "<ruby>竹内<rt>たけうち</rt></ruby><ruby>幸枝<rt>ゆきえ</rt></ruby>",
+     "nameRuby": "<ruby>竹内幸枝<rt>たけうちさちえ</rt></ruby>",
      "partyRuby": "<ruby>政策<rt>せいさく</rt></ruby><ruby>実現<rt>じつげん</rt></ruby>フォーラム・<ruby>社民<rt>しゃみん</rt></ruby>"
     },
     {
