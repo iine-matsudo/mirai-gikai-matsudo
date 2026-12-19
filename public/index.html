@@ -3,29 +3,50 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>みらい議会＠松戸市（試作）</title>
+<title>みらい議会＠松戸市</title>
+<meta name="description" content="松戸市議会の議案を「やさしく」「くわしく」の2段階で解説する、市民有志による非公式サイトです。原典リンクと審議状況つき。">
+<link rel="canonical" href="https://mirai-gikai-matsudo.iine-matsudo.workers.dev/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="みらい議会＠松戸市">
+<meta property="og:description" content="松戸市議会の議案を、やさしく・くわしく。市民有志による非公式の解説サイトです。">
+<meta property="og:url" content="https://mirai-gikai-matsudo.iine-matsudo.workers.dev/">
+<meta property="og:image" content="https://mirai-gikai-matsudo.iine-matsudo.workers.dev/og.png">
+<meta name="twitter:card" content="summary_large_image">
 <style>
-  :root { --main:#0f766e; --bg:#f7f7f5; --card:#fff; --text:#1f2937; --muted:#6b7280; }
+  :root { --main:#0f766e; --main-dark:#115e59; --bg:#f7f7f5; --card:#fff; --text:#1f2937; --muted:#4b5563; }
   * { box-sizing:border-box; }
   body { margin:0; font-family:system-ui,-apple-system,"Hiragino Kaku Gothic ProN",sans-serif; background:var(--bg); color:var(--text); }
   header { background:var(--main); color:#fff; padding:20px 16px; }
   header h1 { margin:0 0 4px; font-size:22px; }
-  header p { margin:0; font-size:13px; opacity:.9; }
+  header p { margin:0; font-size:13px; }
   main { max-width:760px; margin:0 auto; padding:16px; }
-  .toggle { display:flex; gap:8px; margin:8px 0 16px; }
-  .toggle button { flex:1; padding:10px; border:1px solid var(--main); border-radius:8px; background:#fff; color:var(--main); font-size:15px; cursor:pointer; }
-  .toggle button.active { background:var(--main); color:#fff; }
+  .controls { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin:8px 0 12px; }
+  .controls label { font-size:14px; }
+  select { padding:10px; border:1px solid var(--main); border-radius:8px; background:#fff; font-size:15px; min-height:44px; }
+  .toggle { display:flex; gap:8px; flex:1; min-width:220px; }
+  .toggle button { flex:1; padding:10px; min-height:44px; border:1px solid var(--main); border-radius:8px; background:#fff; color:var(--main-dark); font-size:15px; cursor:pointer; }
+  .toggle button[aria-pressed="true"] { background:var(--main); color:#fff; }
+  .filters { display:flex; flex-wrap:wrap; gap:6px; margin:0 0 16px; }
+  .filters button { padding:8px 14px; min-height:40px; border:1px solid #9ca3af; border-radius:999px; background:#fff; color:var(--text); font-size:14px; cursor:pointer; }
+  .filters button[aria-pressed="true"] { background:var(--main); border-color:var(--main); color:#fff; }
+  button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible { outline:3px solid #f59e0b; outline-offset:2px; }
   .bill { background:var(--card); border-radius:12px; padding:16px; margin-bottom:12px; box-shadow:0 1px 3px rgba(0,0,0,.08); }
-  .bill h2 { margin:0 0 6px; font-size:17px; }
-  .badge { display:inline-block; font-size:12px; background:#fef3c7; color:#92400e; border-radius:999px; padding:2px 10px; margin-bottom:8px; }
+  .bill h2 { margin:0 0 6px; font-size:17px; line-height:1.5; }
+  .badge { display:inline-block; font-size:12px; background:#fef3c7; color:#92400e; border-radius:999px; padding:2px 10px; margin:0 6px 8px 0; }
+  .tag { display:inline-block; font-size:12px; background:#ecfdf5; color:#065f46; border-radius:999px; padding:2px 10px; margin:0 4px 8px 0; }
   .bill p { margin:0; line-height:1.7; font-size:15px; }
+  .source { margin-top:10px; font-size:13px; }
   .chat { margin-top:12px; border-top:1px solid #e5e7eb; padding-top:12px; }
   .chat .row { display:flex; gap:8px; }
-  .chat input { flex:1; padding:10px; border:1px solid #d1d5db; border-radius:8px; font-size:15px; }
-  .chat button { padding:10px 16px; border:0; border-radius:8px; background:var(--main); color:#fff; font-size:15px; cursor:pointer; }
+  .chat input { flex:1; padding:10px; min-height:44px; border:1px solid #9ca3af; border-radius:8px; font-size:15px; min-width:0; }
+  .chat button { padding:10px 16px; min-height:44px; border:0; border-radius:8px; background:var(--main); color:#fff; font-size:15px; cursor:pointer; }
+  .chat button:disabled { background:#9ca3af; }
   .answer { margin-top:10px; background:#f0fdfa; border-radius:8px; padding:10px 12px; font-size:14px; line-height:1.7; white-space:pre-wrap; }
-  footer { max-width:760px; margin:0 auto; padding:8px 16px 32px; font-size:12px; color:var(--muted); line-height:1.8; }
-  a { color:var(--main); }
+  .meta, .changelog { max-width:760px; margin:0 auto; padding:0 16px; font-size:13px; color:var(--muted); line-height:1.8; }
+  .changelog h2 { font-size:15px; color:var(--text); margin:16px 0 4px; }
+  .changelog ul { margin:0; padding-left:1.2em; }
+  footer { max-width:760px; margin:0 auto; padding:16px 16px 32px; font-size:12px; color:var(--muted); line-height:1.8; }
+  a { color:var(--main-dark); }
 </style>
 </head>
 <body>
@@ -34,46 +55,102 @@
   <p id="session">読み込み中…</p>
 </header>
 <main>
-  <div class="toggle">
-    <button id="btn-easy" class="active">やさしく</button>
-    <button id="btn-detail">くわしく</button>
+  <div class="controls">
+    <label for="session-select">会期</label>
+    <select id="session-select"></select>
+    <div class="toggle" role="group" aria-label="解説の詳しさ">
+      <button id="btn-easy" aria-pressed="true">やさしく</button>
+      <button id="btn-detail" aria-pressed="false">くわしく</button>
+    </div>
   </div>
+  <div class="filters" id="filters" role="group" aria-label="分野で絞り込む"></div>
   <div id="bills"></div>
 </main>
+<section class="changelog" aria-labelledby="changelog-title">
+  <h2 id="changelog-title">更新履歴</h2>
+  <ul id="changelog"></ul>
+</section>
 <footer>
   これは政党チームみらいが運営しているものではありません。市民有志による非公式の解説サイトです。<br>
-  解説はAIが議案集をもとに作成したもので、正確な内容は
-  <a id="source" href="#" target="_blank" rel="noopener">松戸市公式の提出議案ページ</a>
-  と議案集PDFでご確認ください。<br>
+  解説はAIが議案集をもとに作成したもので、正確な内容は各議案の原典リンクと
+  <a id="source" href="#" target="_blank" rel="noopener">松戸市公式の提出議案ページ</a>でご確認ください。
+  審議結果は<a id="result" href="#" target="_blank" rel="noopener">松戸市公式の審議結果ページ</a>に掲載されます。<br>
+  <span id="checked"></span><br>
   ソースコード: <a href="https://github.com/iine-matsudo/mirai-gikai-matsudo" target="_blank" rel="noopener">iine-matsudo/mirai-gikai-matsudo</a>（AGPL-3.0）
 </footer>
 <script>
 let mode = "easy";
+let category = "すべて";
 let data = null;
+let session = null;
+
+function categories() {
+  return ["すべて", ...new Set(session.bills.map(b => b.category))];
+}
+
+function renderFilters() {
+  const wrap = document.getElementById("filters");
+  wrap.innerHTML = "";
+  for (const c of categories()) {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.textContent = c;
+    btn.setAttribute("aria-pressed", String(c === category));
+    btn.addEventListener("click", () => { category = c; render(); });
+    wrap.appendChild(btn);
+  }
+}
 
 function render() {
-  document.getElementById("btn-easy").classList.toggle("active", mode === "easy");
-  document.getElementById("btn-detail").classList.toggle("active", mode === "detail");
+  document.getElementById("btn-easy").setAttribute("aria-pressed", String(mode === "easy"));
+  document.getElementById("btn-detail").setAttribute("aria-pressed", String(mode === "detail"));
+  renderFilters();
+  const bills = session.bills.filter(b => category === "すべて" || b.category === category);
+  document.getElementById("session").textContent =
+    `${session.label}（${session.period}）の議案 ${bills.length}件を表示中`;
   const wrap = document.getElementById("bills");
   wrap.innerHTML = "";
-  for (const bill of data.bills) {
+  for (const bill of bills) {
     const el = document.createElement("section");
     el.className = "bill";
     el.innerHTML = `
-      <span class="badge"></span>
+      <span class="badge"></span><span class="tags"></span>
       <h2></h2>
       <p></p>
+      <div class="source">原典: <a target="_blank" rel="noopener"></a><span class="extra"></span></div>
       <div class="chat">
         <div class="row">
-          <input type="text" placeholder="この議案について質問する" maxlength="500">
+          <input type="text" maxlength="500">
           <button type="button">聞く</button>
         </div>
         <div class="answer" hidden></div>
       </div>`;
     el.querySelector(".badge").textContent = bill.status;
+    const tags = el.querySelector(".tags");
+    for (const t of bill.tags || []) {
+      const s = document.createElement("span");
+      s.className = "tag";
+      s.textContent = t;
+      tags.appendChild(s);
+    }
     el.querySelector("h2").textContent = `議案第${bill.no}号 ${bill.title}`;
     el.querySelector("p").textContent = bill[mode];
+    const src = el.querySelector(".source a");
+    src.href = bill.sourceUrl;
+    src.textContent = bill.sourceLabel;
+    if (bill.extraSourceUrl) {
+      const extra = el.querySelector(".extra");
+      extra.append(" ／ ");
+      const a = document.createElement("a");
+      a.href = bill.extraSourceUrl;
+      a.target = "_blank";
+      a.rel = "noopener";
+      a.textContent = bill.extraSourceLabel;
+      extra.appendChild(a);
+    }
     const input = el.querySelector("input");
+    input.placeholder = "この議案について質問する";
+    input.setAttribute("aria-label", `議案第${bill.no}号について質問する`);
     const button = el.querySelector(".chat button");
     const answer = el.querySelector(".answer");
     async function ask() {
@@ -107,9 +184,30 @@ document.getElementById("btn-detail").addEventListener("click", () => { mode = "
 
 fetch("bills.json").then(r => r.json()).then(d => {
   data = d;
-  document.getElementById("session").textContent =
-    `${d.session}（${d.sessionPeriod}）の議案 ${d.bills.length}件を表示中`;
-  document.getElementById("source").href = d.sourceUrl;
+  const select = document.getElementById("session-select");
+  for (const s of d.sessions) {
+    const opt = document.createElement("option");
+    opt.value = s.id;
+    opt.textContent = s.label;
+    select.appendChild(opt);
+  }
+  session = d.sessions[0];
+  select.addEventListener("change", () => {
+    session = d.sessions.find(s => s.id === select.value) || d.sessions[0];
+    category = "すべて";
+    document.getElementById("source").href = session.sourceUrl;
+    document.getElementById("result").href = session.resultUrl;
+    render();
+  });
+  document.getElementById("source").href = session.sourceUrl;
+  document.getElementById("result").href = session.resultUrl;
+  document.getElementById("checked").textContent = `出典確認日: ${d.sourceChecked}`;
+  const log = document.getElementById("changelog");
+  for (const entry of d.changelog || []) {
+    const li = document.createElement("li");
+    li.textContent = `${entry.date} ${entry.text}`;
+    log.appendChild(li);
+  }
   render();
 });
 </script>
