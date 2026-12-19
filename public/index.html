@@ -209,8 +209,8 @@ function render() {
                   .filter(q => q.items.length);
   const total = shown.reduce((n, q) => n + q.items.length, 0);
   const sessEl = document.getElementById("session");
-  if (ruby) { sessEl.innerHTML = `${session.labelRuby}（${session.period}）の<ruby>一般質問<rt>いっぱんしつもん</rt></ruby> ${shown.length}<ruby>人<rt>にん</rt></ruby>・${total}<ruby>項目<rt>こうもく</rt></ruby>を<ruby>表示中<rt>ひょうじちゅう</rt></ruby>（<ruby>答弁要約<rt>とうべんようやく</rt></ruby>は<ruby>未掲載<rt>みけいさい</rt></ruby>）`; }
-  else { sessEl.textContent = `${session.label}（${session.period}）の一般質問 ${shown.length}人・${total}項目を表示中（答弁要約は未掲載）`; }
+  if (ruby) { sessEl.innerHTML = `${session.labelRuby}（${session.period}）の<ruby>一般質問<rt>いっぱんしつもん</rt></ruby> ${shown.length}<ruby>人<rt>にん</rt></ruby>・${total}<ruby>項目<rt>こうもく</rt></ruby>を<ruby>表示中<rt>ひょうじちゅう</rt></ruby>（<ruby>答弁要約<rt>とうべんようやく</rt></ruby>は<ruby>一部掲載<rt>いちぶけいさい</rt></ruby>）`; }
+  else { sessEl.textContent = `${session.label}（${session.period}）の一般質問 ${shown.length}人・${total}項目を表示中（答弁要約は一部掲載）`; }
   const wrap = document.getElementById("bills");
   wrap.innerHTML = "";
   if (!qs.length) {
@@ -238,6 +238,15 @@ function render() {
       ul.appendChild(li);
     }
     el.appendChild(ul);
+    if (q.summaryEasy) {
+      const sum = document.createElement("p");
+      sum.style.cssText = "margin-top:10px;background:#f4f7f0;border-radius:8px;padding:10px 12px;line-height:1.9;font-size:15px;";
+      const label = mode === "easy" ? "質疑の概要: " : "質疑の詳細: ";
+      const labelRuby = mode === "easy" ? "<ruby>質疑<rt>しつぎ</rt></ruby>の<ruby>概要<rt>がいよう</rt></ruby>: " : "<ruby>質疑<rt>しつぎ</rt></ruby>の<ruby>詳細<rt>しょうさい</rt></ruby>: ";
+      if (ruby) { sum.innerHTML = labelRuby + (mode === "easy" ? q.summaryEasyRuby : q.summaryDetailRuby); }
+      else { sum.textContent = label + (mode === "easy" ? q.summaryEasy : q.summaryDetail); }
+      el.appendChild(sum);
+    }
     const src = document.createElement("div");
     src.className = "source";
     if (ruby) { const sp=document.createElement("span"); sp.innerHTML='<ruby>原典<rt>げんてん</rt></ruby>: '; src.appendChild(sp); }
@@ -247,6 +256,13 @@ function render() {
     if (ruby) { a.innerHTML = `<ruby>一般質問通告一覧<rt>いっぱんしつもんつうこくいちらん</rt></ruby>PDF ${q.page}<ruby>頁<rt>ぺーじ</rt></ruby>`; }
     else { a.textContent = `一般質問通告一覧PDF ${q.page}頁`; }
     src.appendChild(a);
+    if (q.minutesUrl) {
+      src.append(" ／ ");
+      const ma = document.createElement("a");
+      ma.href = q.minutesUrl; ma.target = "_blank"; ma.rel = "noopener";
+      if (ruby) { ma.innerHTML = "<ruby>会議録<rt>かいぎろく</rt></ruby>"; } else { ma.textContent = "会議録"; }
+      src.appendChild(ma);
+    }
     el.appendChild(src);
     wrap.appendChild(el);
   }

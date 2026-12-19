@@ -64,6 +64,10 @@ for path in (root / 'data/bills.json', root / 'public/bills.json'):
         for q in s.get('questions', []):
             q['nameRuby'] = ruby(q['name'])
             q['partyRuby'] = ruby(q['party'])
+            if q.get('summaryEasy'):
+                q['summaryEasyRuby'] = ruby(q['summaryEasy'])
+            if q.get('summaryDetail'):
+                q['summaryDetailRuby'] = ruby(q['summaryDetail'])
             for i in q['items']:
                 i['titleRuby'] = ruby(i['title'])
                 i['themeRuby'] = ruby(i['theme'])
