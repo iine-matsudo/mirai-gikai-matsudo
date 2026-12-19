@@ -237,7 +237,9 @@ document.getElementById("btn-easy").setAttribute("aria-pressed", String(mode ===
   document.getElementById("btn-view-bills").setAttribute("aria-pressed", String(view === "bills"));
   document.getElementById("btn-view-questions").setAttribute("aria-pressed", String(view === "questions"));
   if (view === "questions") { renderQuestions(); return; }
-  const bills = session.bills.filter(b => category === "すべて" || b.category === category);
+  const CATORDER = ["予算","決算認定","条例・制度","契約","指定管理","人事","その他"];
+  const bills = session.bills.filter(b => category === "すべて" || b.category === category)
+    .slice().sort((a,b) => (CATORDER.indexOf(a.category)-CATORDER.indexOf(b.category)) || (a.no-b.no));
   const sessEl2 = document.getElementById("session");
   if (ruby) { sessEl2.innerHTML = `${session.labelRuby}（${session.period}）の<ruby>議案<rt>ぎあん</rt></ruby> ${bills.length}<ruby>件<rt>けん</rt></ruby>を<ruby>表示中<rt>ひょうじちゅう</rt></ruby>`; }
   else { sessEl2.textContent = `${session.label}（${session.period}）の議案 ${bills.length}件を表示中`; }
