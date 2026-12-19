@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>みらい議会＠松戸市（試作）</title>
+<style>
+  :root { --main:#0f766e; --bg:#f7f7f5; --card:#fff; --text:#1f2937; --muted:#6b7280; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:system-ui,-apple-system,"Hiragino Kaku Gothic ProN",sans-serif; background:var(--bg); color:var(--text); }
+  header { background:var(--main); color:#fff; padding:20px 16px; }
+  header h1 { margin:0 0 4px; font-size:22px; }
+  header p { margin:0; font-size:13px; opacity:.9; }
+  main { max-width:760px; margin:0 auto; padding:16px; }
+  .toggle { display:flex; gap:8px; margin:8px 0 16px; }
+  .toggle button { flex:1; padding:10px; border:1px solid var(--main); border-radius:8px; background:#fff; color:var(--main); font-size:15px; cursor:pointer; }
+  .toggle button.active { background:var(--main); color:#fff; }
+  .bill { background:var(--card); border-radius:12px; padding:16px; margin-bottom:12px; box-shadow:0 1px 3px rgba(0,0,0,.08); }
+  .bill h2 { margin:0 0 6px; font-size:17px; }
+  .badge { display:inline-block; font-size:12px; background:#fef3c7; color:#92400e; border-radius:999px; padding:2px 10px; margin-bottom:8px; }
+  .bill p { margin:0; line-height:1.7; font-size:15px; }
+  .chat { margin-top:12px; border-top:1px solid #e5e7eb; padding-top:12px; }
+  .chat .row { display:flex; gap:8px; }
+  .chat input { flex:1; padding:10px; border:1px solid #d1d5db; border-radius:8px; font-size:15px; }
+  .chat button { padding:10px 16px; border:0; border-radius:8px; background:var(--main); color:#fff; font-size:15px; cursor:pointer; }
+  .answer { margin-top:10px; background:#f0fdfa; border-radius:8px; padding:10px 12px; font-size:14px; line-height:1.7; white-space:pre-wrap; }
+  footer { max-width:760px; margin:0 auto; padding:8px 16px 32px; font-size:12px; color:var(--muted); line-height:1.8; }
+  a { color:var(--main); }
+</style>
+</head>
+<body>
+<header>
+  <h1>みらい議会＠松戸市</h1>
+  <p id="session">読み込み中…</p>
+</header>
+<main>
+  <div class="toggle">
+    <button id="btn-easy" class="active">やさしく</button>
+    <button id="btn-detail">くわしく</button>
+  </div>
+  <div id="bills"></div>
+</main>
+<footer>
+  これは政党チームみらいが運営しているものではありません。市民有志による非公式の解説サイトです。<br>
+  解説はAIが議案集をもとに作成したもので、正確な内容は
+  <a id="source" href="#" target="_blank" rel="noopener">松戸市公式の提出議案ページ</a>
+  と議案集PDFでご確認ください。<br>
+  ソースコード: <a href="#" id="repo">（公開時に自分のリポジトリへのリンクを入れる）</a>
+</footer>
+<script>
+let mode = "easy";
+let data = null;
+
+function render() {
+  document.getElementById("btn-easy").classList.toggle("active", mode === "easy");
+  document.getElementById("btn-detail").classList.toggle("active", mode === "detail");
+  const wrap = document.getElementById("bills");
+  wrap.innerHTML = "";
+  for (const bill of data.bills) {
+    const el = document.createElement("section");
+    el.className = "bill";
+    el.innerHTML = `
+      <span class="badge"></span>
+      <h2></h2>
+      <p></p>
+      <div class="chat">
+        <div class="row">
+          <input type="text" placeholder="この議案について質問する" maxlength="500">
+          <button type="button">聞く</button>
+        </div>
+        <div class="answer" hidden></div>
+      </div>`;
+    el.querySelector(".badge").textContent = bill.status;
+    el.querySelector("h2").textContent = `議案第${bill.no}号 ${bill.title}`;
+    el.querySelector("p").textContent = bill[mode];
+    const input = el.querySelector("input");
+    const button = el.querySelector(".chat button");
+    const answer = el.querySelector(".answer");
+    async function ask() {
+      const question = input.value.trim();
+      if (!question) return;
+      button.disabled = true;
+      answer.hidden = false;
+      answer.textContent = "考え中…";
+      try {
+        const res = await fetch("/api/chat", {
+          method: "POST",
+          headers: { "content-type": "application/json" },
+          body: JSON.stringify({ bill, question }),
+        });
+        const body = await res.json();
+        answer.textContent = body.answer || "回答を取得できませんでした。";
+      } catch {
+        answer.textContent = "チャットに接続できませんでした。議案の解説はそのまま読めます。";
+      } finally {
+        button.disabled = false;
+      }
+    }
+    button.addEventListener("click", ask);
+    input.addEventListener("keydown", (e) => { if (e.key === "Enter") ask(); });
+    wrap.appendChild(el);
+  }
+}
+
+document.getElementById("btn-easy").addEventListener("click", () => { mode = "easy"; render(); });
+document.getElementById("btn-detail").addEventListener("click", () => { mode = "detail"; render(); });
+
+fetch("bills.json").then(r => r.json()).then(d => {
+  data = d;
+  document.getElementById("session").textContent =
+    `${d.session}（${d.sessionPeriod}）の議案 ${d.bills.length}件を表示中`;
+  document.getElementById("source").href = d.sourceUrl;
+  render();
+});
+</script>
+</body>
+</html>
