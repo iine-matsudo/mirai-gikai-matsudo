@@ -75,6 +75,9 @@
   footer { max-width:760px; margin:0 auto; padding:16px 16px 32px; font-size:12px; color:var(--muted); line-height:1.8; }
   a { color:var(--main-dark); }
   rt { font-size:0.55em; color:inherit; }
+
+  .switches { transition:opacity .4s, transform .4s; }
+  .switches.idle { opacity:0; pointer-events:none; transform:translateY(8px); }
 </style>
 </head>
 <body>
@@ -460,6 +463,16 @@ fetch("bills.json").then(r => r.json()).then(d => {
   }
   render();
 });
+</script>
+
+<script>
+(function(){
+  var el=document.querySelector('.switches'); if(!el) return;
+  var timer;
+  function wake(){ el.classList.remove('idle'); clearTimeout(timer); timer=setTimeout(function(){ el.classList.add('idle'); }, 4000); }
+  ['scroll','touchstart','mousemove','keydown'].forEach(function(ev){ window.addEventListener(ev, wake, {passive:true}); });
+  wake();
+})();
 </script>
 </body>
 </html>

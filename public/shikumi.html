@@ -47,6 +47,9 @@
   body.ruby-on .svg-rt { display:block; }
   rt { font-size:0.55em; color:inherit; }
   .easy-text { font-size:16px; line-height:2; }
+
+  .switches { transition:opacity .4s, transform .4s; }
+  .switches.idle { opacity:0; pointer-events:none; transform:translateY(8px); }
 </style>
 </head>
 <body>
@@ -187,6 +190,16 @@
   document.getElementById('modeBtn').addEventListener('click',function(){mode=(mode==='easy')?'detail':'easy';apply();});
   document.getElementById('rubyBtn').addEventListener('click',function(){rubyOn=!rubyOn;apply();});
   apply();
+})();
+</script>
+
+<script>
+(function(){
+  var el=document.querySelector('.switches'); if(!el) return;
+  var timer;
+  function wake(){ el.classList.remove('idle'); clearTimeout(timer); timer=setTimeout(function(){ el.classList.add('idle'); }, 4000); }
+  ['scroll','touchstart','mousemove','keydown'].forEach(function(ev){ window.addEventListener(ev, wake, {passive:true}); });
+  wake();
 })();
 </script>
 </body>
