@@ -264,10 +264,11 @@ document.getElementById("btn-easy").setAttribute("aria-pressed", String(mode ===
         const res = await fetch("/api/chat", {
           method: "POST",
           headers: { "content-type": "application/json" },
-          body: JSON.stringify({ bill, question }),
+          body: JSON.stringify({ bill, question, mode }),
         });
         const body = await res.json();
-        answer.textContent = body.answer || "回答を取得できませんでした。";
+        const text = body.answer || "回答を取得できませんでした。";
+        if (ruby) { answer.innerHTML = rubyfy(text); } else { answer.textContent = text; }
       } catch {
         answer.textContent = "チャットに接続できませんでした。議案の解説はそのまま読めます。";
       } finally {
@@ -285,6 +286,32 @@ document.getElementById("btn-detail").addEventListener("click", () => { mode = "
 document.getElementById("btn-view-bills").addEventListener("click", () => { view = "bills"; category = "すべて"; render(); });
 document.getElementById("btn-view-questions").addEventListener("click", () => { view = "questions"; category = "すべて"; render(); });
 document.getElementById("btn-ruby").addEventListener("click", () => { ruby = !ruby; render(); });
+
+let rubyMap = null;
+function buildRubyMap() {
+  rubyMap = new Map();
+  const collect = (v) => {
+    if (typeof v === "string") {
+      for (const m of v.matchAll(/<ruby>([^<]+)<rt>([^<]+)<\/rt><\/ruby>/g)) {
+        if (!rubyMap.has(m[1])) rubyMap.set(m[1], m[2]);
+      }
+    } else if (Array.isArray(v)) { v.forEach(collect); }
+    else if (v && typeof v === "object") { Object.values(v).forEach(collect); }
+  };
+  collect(data);
+}
+function rubyfy(text) {
+  if (!rubyMap) buildRubyMap();
+  const esc = text.replace(/&/g, "&amp;").replace(/</g, "&lt;");
+  const keys = [...rubyMap.keys()].sort((a, b) => b.length - a.length);
+  let out = "", i = 0;
+  while (i < esc.length) {
+    const hit = keys.find(k => esc.startsWith(k, i));
+    if (hit) { out += `<ruby>${hit}<rt>${rubyMap.get(hit)}</rt></ruby>`; i += hit.length; }
+    else { out += esc[i]; i++; }
+  }
+  return out;
+}
 
 fetch("bills.json").then(r => r.json()).then(d => {
   data = d;

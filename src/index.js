@@ -13,11 +13,14 @@ function json(data, status = 200) {
   });
 }
 
-function buildPrompt(bill, question) {
+function buildPrompt(bill, question, mode) {
   return [
     "あなたは松戸市議会の議案を市民に説明する案内役です。",
     "次の議案情報だけを根拠に答えてください。書かれていないことは「議案情報からは分かりません」と答えてください。",
     "政治的な賛否や評価は述べないでください。回答は日本語で、3文以内にしてください。",
+    ...(mode === "easy"
+      ? ["読み手は小学生です。難しい漢字や専門用語を避け、短い文で、小学生でも分かる言葉で答えてください。"]
+      : []),
     "",
     `議案第${bill.no}号「${bill.title}」`,
     `やさしい解説: ${bill.easy}`,
@@ -72,7 +75,7 @@ async function handleChat(request, env) {
   const question = String(body?.question || "").slice(0, 500).trim();
   if (!bill || !question) return json({ error: "bill and question required" }, 400);
 
-  const prompt = buildPrompt(bill, question);
+  const prompt = buildPrompt(bill, question, body?.mode === "easy" ? "easy" : "detail");
 
   // よくある質問のキャッシュ（KVバインディングがある場合のみ）
   const cacheKey = env.CHAT_CACHE
