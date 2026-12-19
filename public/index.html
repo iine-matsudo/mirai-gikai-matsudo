@@ -21,6 +21,11 @@
   header h1 { margin:0 0 4px; font-size:22px; }
   header p { margin:0; font-size:13px; }
   main { max-width:760px; margin:0 auto; padding:16px; }
+  .hero { position:relative; }
+  .hero img { width:100%; height:auto; display:block; }
+  .hero .copy { position:absolute; left:16px; bottom:14px; background:rgba(255,255,255,.88); border-radius:12px; padding:12px 16px; max-width:88%; }
+  .hero .copy b { font-size:20px; display:block; line-height:1.4; }
+  .hero .copy span { font-size:13px; color:var(--muted); }
   .controls { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin:8px 0 12px; }
   .controls label { font-size:14px; }
   select { max-width:100%; padding:10px; border:1px solid var(--main); border-radius:8px; background:#fff; font-size:15px; min-height:44px; }
@@ -70,6 +75,9 @@
   <p id="session"><span class="rt" data-plain="読み込み中…" data-ruby="&lt;ruby&gt;読み&lt;rt&gt;よみ&lt;/rt&gt;&lt;/ruby&gt;&lt;ruby&gt;込み&lt;rt&gt;こみ&lt;/rt&gt;&lt;/ruby&gt;&lt;ruby&gt;中&lt;rt&gt;なか&lt;/rt&gt;&lt;/ruby&gt;…">読み込み中…</span></p>
   <p style="margin-top:6px;"><a href="/about.html" style="color:#fff;"><span class="rt" data-plain="このサイトについて・使い方" data-ruby="このサイトについて・&lt;ruby&gt;使い方&lt;rt&gt;つかいかた&lt;/rt&gt;&lt;/ruby&gt;">このサイトについて・使い方</span></a>　<a href="/shikumi.html" style="color:#fff;"><span class="rt" data-plain="市議会のしくみ" data-ruby="&lt;ruby&gt;市&lt;rt&gt;し&lt;/rt&gt;&lt;/ruby&gt;&lt;ruby&gt;議会&lt;rt&gt;ぎかい&lt;/rt&gt;&lt;/ruby&gt;のしくみ">市議会のしくみ</span></a>　<a href="/seigan.html" style="color:#fff;"><span class="rt" data-plain="請願・陳情ガイド" data-ruby="&lt;ruby&gt;請願&lt;rt&gt;せいがん&lt;/rt&gt;&lt;/ruby&gt;・&lt;ruby&gt;陳情&lt;rt&gt;ちんじょう&lt;/rt&gt;&lt;/ruby&gt;ガイド">請願・陳情ガイド</span></a></p>
 </header>
+<div class="hero"><img src="/hero.webp" alt="江戸川と緑の公園、梨の木を描いた松戸の風景イラスト" width="1600" height="640">
+  <div class="copy"><b><span class="rt" data-plain="江戸川と緑のまち、松戸。" data-ruby="&lt;ruby&gt;江戸川&lt;rt&gt;えどがわ&lt;/rt&gt;&lt;/ruby&gt;と&lt;ruby&gt;緑&lt;rt&gt;みどり&lt;/rt&gt;&lt;/ruby&gt;のまち、&lt;ruby&gt;松戸&lt;rt&gt;まつど&lt;/rt&gt;&lt;/ruby&gt;。">江戸川と緑のまち、松戸。</span></b>
+  <span><span class="rt" data-plain="このまちのこれからを決める市議会の動きを、身近な言葉でお届けします。" data-ruby="このまちのこれからを&lt;ruby&gt;決める&lt;rt&gt;きめる&lt;/rt&gt;&lt;/ruby&gt;&lt;ruby&gt;市議会&lt;rt&gt;しぎかい&lt;/rt&gt;&lt;/ruby&gt;の&lt;ruby&gt;動き&lt;rt&gt;うごき&lt;/rt&gt;&lt;/ruby&gt;を、&lt;ruby&gt;身近&lt;rt&gt;みぢか&lt;/rt&gt;&lt;/ruby&gt;な&lt;ruby&gt;言葉&lt;rt&gt;ことば&lt;/rt&gt;&lt;/ruby&gt;でお&lt;ruby&gt;届け&lt;rt&gt;とどけ&lt;/rt&gt;&lt;/ruby&gt;します。">このまちのこれからを決める市議会の動きを、身近な言葉でお届けします。</span></span></div></div>
 <div id="now-status" aria-live="polite"></div>
 <main>
   <div class="controls">
