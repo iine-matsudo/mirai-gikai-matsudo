@@ -17,6 +17,9 @@
   * { box-sizing:border-box; }
   body { margin:0; font-family:system-ui,-apple-system,"Hiragino Kaku Gothic ProN",sans-serif; background:var(--bg); color:var(--text); }
   header { background:linear-gradient(rgba(6,60,55,.55),rgba(6,60,55,.55)), url('/hero.webp') center 40%/cover no-repeat; color:#fff; padding:28px 118px 24px 16px; position:relative; text-shadow:0 1px 3px rgba(0,0,0,.5); }
+  #mode-switch { position:absolute; top:60px; right:12px; display:flex; background:rgba(255,255,255,.92); border-radius:999px; padding:3px; }
+  #mode-switch button { border:0; background:transparent; padding:7px 12px; min-height:36px; border-radius:999px; font-size:13px; color:var(--main-dark); cursor:pointer; }
+  #mode-switch button[aria-pressed="true"] { background:var(--main); color:#fff; font-weight:700; }
   #btn-ruby { position:absolute; top:12px; right:12px; padding:8px 14px; min-height:40px; border:1px solid #fff; border-radius:999px; background:#fff; color:var(--main-dark); font-size:14px; cursor:pointer; }
   header h1 { margin:0 0 4px; font-size:22px; }
   header p { margin:0; font-size:13px; }
@@ -66,6 +69,10 @@
 <body>
 <header>
   <button id="btn-ruby" aria-pressed="false">ふりがな</button>
+  <div id="mode-switch" role="group" aria-label="解説の詳しさ">
+    <button id="btn-easy" aria-pressed="true">やさしく</button>
+    <button id="btn-detail" aria-pressed="false">くわしく</button>
+  </div>
   <h1><span class="rt" data-plain="みらい議会＠松戸市" data-ruby="みらい&lt;ruby&gt;議会&lt;rt&gt;ぎかい&lt;/rt&gt;&lt;/ruby&gt;＠&lt;ruby&gt;松戸&lt;rt&gt;まつど&lt;/rt&gt;&lt;/ruby&gt;&lt;ruby&gt;市&lt;rt&gt;し&lt;/rt&gt;&lt;/ruby&gt;">みらい議会＠松戸市</span></h1>
   <p id="session"><span class="rt" data-plain="読み込み中…" data-ruby="&lt;ruby&gt;読み&lt;rt&gt;よみ&lt;/rt&gt;&lt;/ruby&gt;&lt;ruby&gt;込み&lt;rt&gt;こみ&lt;/rt&gt;&lt;/ruby&gt;&lt;ruby&gt;中&lt;rt&gt;なか&lt;/rt&gt;&lt;/ruby&gt;…">読み込み中…</span></p>
   <p style="margin-top:6px;"><a href="/about.html" style="color:#fff;"><span class="rt" data-plain="このサイトについて・使い方" data-ruby="このサイトについて・&lt;ruby&gt;使い方&lt;rt&gt;つかいかた&lt;/rt&gt;&lt;/ruby&gt;">このサイトについて・使い方</span></a>　<a href="/shikumi.html" style="color:#fff;"><span class="rt" data-plain="市議会のしくみ" data-ruby="&lt;ruby&gt;市&lt;rt&gt;し&lt;/rt&gt;&lt;/ruby&gt;&lt;ruby&gt;議会&lt;rt&gt;ぎかい&lt;/rt&gt;&lt;/ruby&gt;のしくみ">市議会のしくみ</span></a>　<a href="/seigan.html" style="color:#fff;"><span class="rt" data-plain="請願・陳情ガイド" data-ruby="&lt;ruby&gt;請願&lt;rt&gt;せいがん&lt;/rt&gt;&lt;/ruby&gt;・&lt;ruby&gt;陳情&lt;rt&gt;ちんじょう&lt;/rt&gt;&lt;/ruby&gt;ガイド">請願・陳情ガイド</span></a></p>
@@ -75,10 +82,6 @@
   <div class="controls">
     <label for="session-select"><span class="rt" data-plain="会期" data-ruby="&lt;ruby&gt;会期&lt;rt&gt;かいき&lt;/rt&gt;&lt;/ruby&gt;">会期</span></label>
     <select id="session-select" aria-label="会期の選択"></select>
-    <div class="toggle" role="group" aria-label="解説の詳しさ">
-      <button id="btn-easy" aria-pressed="true">やさしく</button>
-      <button id="btn-detail" aria-pressed="false">くわしく</button>
-    </div>
     <div class="toggle" role="group" aria-label="表示の切り替え" style="flex:none;">
       <button id="btn-view-bills" aria-pressed="true"><span class="rt" data-plain="議案" data-ruby="&lt;ruby&gt;議案&lt;rt&gt;ぎあん&lt;/rt&gt;&lt;/ruby&gt;">議案</span></button>
       <button id="btn-view-questions" aria-pressed="false"><span class="rt" data-plain="一般質問" data-ruby="&lt;ruby&gt;一般質問&lt;rt&gt;いっぱんしつもん&lt;/rt&gt;&lt;/ruby&gt;">一般質問</span></button>
