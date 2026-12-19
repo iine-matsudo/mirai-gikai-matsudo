@@ -253,7 +253,6 @@ function render() {
 }
 
 document.getElementById("mode-switch").setAttribute("aria-pressed", String(mode === "easy"));
-  document.getElementById("mode-label").textContent = mode === "detail" ? "くわしく" : "やさしく";
   const rubyBtn = document.getElementById("btn-ruby");
   rubyBtn.setAttribute("aria-pressed", String(ruby));
   rubyBtn.style.background = ruby ? "var(--main)" : "#fff";
