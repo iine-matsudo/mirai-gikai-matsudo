@@ -42,5 +42,9 @@ for path in (root / 'data/bills.json', root / 'public/bills.json'):
             b['titleRuby'] = ruby(b['title'])
             b['easyRuby'] = ruby(b['easy'])
             b['detailRuby'] = ruby(b['detail'])
+        for q in s.get('questions', []):
+            for i in q['items']:
+                i['titleRuby'] = ruby(i['title'])
+                i['themeRuby'] = ruby(i['theme'])
     path.write_text(json.dumps(d, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
 print('ruby ok')

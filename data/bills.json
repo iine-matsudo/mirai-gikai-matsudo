@@ -37,6 +37,10 @@
   {
    "date": "2026-12-19",
    "text": "ガイドのくわしく版にもふりがなを付け、公式リンクとXリンクを補った。"
+  },
+  {
+   "date": "2026-12-19",
+   "text": "一般質問の項目とテーマにもふりがなを付けた（議員名は読みを推測しないため対象外）。"
   }
  ],
  "sessions": [
@@ -954,15 +958,21 @@
      "items": [
       {
        "title": "外国人住民における国民健康保険料・住民税の滞納について",
-       "theme": "医療・福祉・健康"
+       "theme": "医療・福祉・健康",
+       "titleRuby": "<ruby>外国人<rt>がいこくじん</rt></ruby><ruby>住民<rt>じゅうみん</rt></ruby>における<ruby>国民健康保険<rt>こくみんけんこうほけん</rt></ruby><ruby>料<rt>りょう</rt></ruby>・<ruby>住民税<rt>じゅうみんぜい</rt></ruby>の<ruby>滞納<rt>たいのう</rt></ruby>について",
+       "themeRuby": "<ruby>医療<rt>いりょう</rt></ruby>・<ruby>福祉<rt>ふくし</rt></ruby>・<ruby>健康<rt>けんこう</rt></ruby>"
       },
       {
        "title": "学校環境について",
-       "theme": "教育・子育て"
+       "theme": "教育・子育て",
+       "titleRuby": "<ruby>学校<rt>がっこう</rt></ruby><ruby>環境<rt>かんきょう</rt></ruby>について",
+       "themeRuby": "<ruby>教育<rt>きょういく</rt></ruby>・<ruby>子育て<rt>こそだて</rt></ruby>"
       },
       {
        "title": "五香・常盤平地域のまちづくりについて",
-       "theme": "まちづくり・交通"
+       "theme": "まちづくり・交通",
+       "titleRuby": "<ruby>五香<rt>ごこう</rt></ruby>・<ruby>常盤平<rt>ときわだいら</rt></ruby><ruby>地域<rt>ちいき</rt></ruby>のまちづくりについて",
+       "themeRuby": "まちづくり・<ruby>交通<rt>こうつう</rt></ruby>"
       }
      ],
      "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=3"
@@ -975,11 +985,15 @@
      "items": [
       {
        "title": "過度な形式主義・明文化による学校現場およびＰＴＡ運営への影響と、行政の支援のあり方について",
-       "theme": "教育・子育て"
+       "theme": "教育・子育て",
+       "titleRuby": "<ruby>過度<rt>かど</rt></ruby>な<ruby>形式主義<rt>けいしきしゅぎ</rt></ruby>・<ruby>明文化<rt>めいぶんか</rt></ruby>による<ruby>学校<rt>がっこう</rt></ruby><ruby>現場<rt>げんば</rt></ruby>およびＰＴＡ<ruby>運営<rt>うんえい</rt></ruby>への<ruby>影響<rt>えいきょう</rt></ruby>と、<ruby>行政<rt>ぎょうせい</rt></ruby>の<ruby>支援<rt>しえん</rt></ruby>のあり<ruby>方<rt>ほう</rt></ruby>について",
+       "themeRuby": "<ruby>教育<rt>きょういく</rt></ruby>・<ruby>子育て<rt>こそだて</rt></ruby>"
       },
       {
        "title": "秩序ある共生社会の実現について",
-       "theme": "市政・財政・その他"
+       "theme": "市政・財政・その他",
+       "titleRuby": "<ruby>秩序<rt>ちつじょ</rt></ruby>ある<ruby>共生<rt>きょうせい</rt></ruby><ruby>社会<rt>しゃかい</rt></ruby>の<ruby>実現<rt>じつげん</rt></ruby>について",
+       "themeRuby": "<ruby>市政<rt>しせい</rt></ruby>・<ruby>財政<rt>ざいせい</rt></ruby>・その<ruby>他<rt>ほか</rt></ruby>"
       }
      ],
      "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=4"
@@ -992,15 +1006,21 @@
      "items": [
       {
        "title": "松戸市病院事業の経営について和",
-       "theme": "医療・福祉・健康"
+       "theme": "医療・福祉・健康",
+       "titleRuby": "<ruby>松戸<rt>まつど</rt></ruby><ruby>市<rt>し</rt></ruby><ruby>病院<rt>びょういん</rt></ruby><ruby>事業<rt>じぎょう</rt></ruby>の<ruby>経営<rt>けいえい</rt></ruby>について<ruby>和<rt>わ</rt></ruby>",
+       "themeRuby": "<ruby>医療<rt>いりょう</rt></ruby>・<ruby>福祉<rt>ふくし</rt></ruby>・<ruby>健康<rt>けんこう</rt></ruby>"
       },
       {
        "title": "一般住宅の耐震化について",
-       "theme": "防災・災害"
+       "theme": "防災・災害",
+       "titleRuby": "<ruby>一般住宅<rt>いっぱんじゅうたく</rt></ruby>の<ruby>耐震<rt>たいしん</rt></ruby><ruby>化<rt>か</rt></ruby>について",
+       "themeRuby": "<ruby>防災<rt>ぼうさい</rt></ruby>・<ruby>災害<rt>さいがい</rt></ruby>"
       },
       {
        "title": "常盤平団地の再開発について",
-       "theme": "まちづくり・交通"
+       "theme": "まちづくり・交通",
+       "titleRuby": "<ruby>常盤平<rt>ときわだいら</rt></ruby><ruby>団地<rt>だんち</rt></ruby>の<ruby>再開発<rt>さいかいはつ</rt></ruby>について",
+       "themeRuby": "まちづくり・<ruby>交通<rt>こうつう</rt></ruby>"
       }
      ],
      "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=5"
@@ -1013,27 +1033,39 @@
      "items": [
       {
        "title": "小中学生への充実した体験活動について",
-       "theme": "市政・財政・その他"
+       "theme": "市政・財政・その他",
+       "titleRuby": "<ruby>小中学生<rt>しょうちゅうがくせい</rt></ruby>への<ruby>充実<rt>じゅうじつ</rt></ruby>した<ruby>体験<rt>たいけん</rt></ruby><ruby>活動<rt>かつどう</rt></ruby>について",
+       "themeRuby": "<ruby>市政<rt>しせい</rt></ruby>・<ruby>財政<rt>ざいせい</rt></ruby>・その<ruby>他<rt>ほか</rt></ruby>"
       },
       {
        "title": "小中学校の校舎における火災対策について",
-       "theme": "教育・子育て"
+       "theme": "教育・子育て",
+       "titleRuby": "<ruby>小中学校<rt>しょうちゅうがっこう</rt></ruby>の<ruby>校舎<rt>こうしゃ</rt></ruby>における<ruby>火災<rt>かさい</rt></ruby><ruby>対策<rt>たいさく</rt></ruby>について",
+       "themeRuby": "<ruby>教育<rt>きょういく</rt></ruby>・<ruby>子育て<rt>こそだて</rt></ruby>"
       },
       {
        "title": "高齢者が安心して暮らせる仕組みについて",
-       "theme": "医療・福祉・健康"
+       "theme": "医療・福祉・健康",
+       "titleRuby": "<ruby>高齢者<rt>こうれいしゃ</rt></ruby>が<ruby>安心し<rt>あんしんし</rt></ruby>て<ruby>暮ら<rt>くら</rt></ruby>せる<ruby>仕組み<rt>しくみ</rt></ruby>について",
+       "themeRuby": "<ruby>医療<rt>いりょう</rt></ruby>・<ruby>福祉<rt>ふくし</rt></ruby>・<ruby>健康<rt>けんこう</rt></ruby>"
       },
       {
        "title": "生活保護について",
-       "theme": "医療・福祉・健康"
+       "theme": "医療・福祉・健康",
+       "titleRuby": "<ruby>生活<rt>せいかつ</rt></ruby><ruby>保護<rt>ほご</rt></ruby>について",
+       "themeRuby": "<ruby>医療<rt>いりょう</rt></ruby>・<ruby>福祉<rt>ふくし</rt></ruby>・<ruby>健康<rt>けんこう</rt></ruby>"
       },
       {
        "title": "仮庁舎のバリアフリーについて",
-       "theme": "まちづくり・交通"
+       "theme": "まちづくり・交通",
+       "titleRuby": "<ruby>仮<rt>かり</rt></ruby><ruby>庁舎<rt>ちょうしゃ</rt></ruby>のバリアフリーについて",
+       "themeRuby": "まちづくり・<ruby>交通<rt>こうつう</rt></ruby>"
       },
       {
        "title": "新規就農について",
-       "theme": "環境・農業"
+       "theme": "環境・農業",
+       "titleRuby": "<ruby>新規<rt>しんき</rt></ruby><ruby>就農<rt>しゅうのう</rt></ruby>について",
+       "themeRuby": "<ruby>環境<rt>かんきょう</rt></ruby>・<ruby>農業<rt>のうぎょう</rt></ruby>"
       }
      ],
      "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=6"
@@ -1046,19 +1078,27 @@
      "items": [
       {
        "title": "令和８年８月千葉豪雨の教訓について",
-       "theme": "防災・災害"
+       "theme": "防災・災害",
+       "titleRuby": "<ruby>令和<rt>れいわ</rt></ruby>８<ruby>年<rt>ねん</rt></ruby>８<ruby>月<rt>がつ</rt></ruby><ruby>千葉<rt>ちば</rt></ruby><ruby>豪雨<rt>ごうう</rt></ruby>の<ruby>教訓<rt>きょうくん</rt></ruby>について",
+       "themeRuby": "<ruby>防災<rt>ぼうさい</rt></ruby>・<ruby>災害<rt>さいがい</rt></ruby>"
       },
       {
        "title": "医療ＤＸの推進について",
-       "theme": "医療・福祉・健康"
+       "theme": "医療・福祉・健康",
+       "titleRuby": "<ruby>医療<rt>いりょう</rt></ruby>ＤＸの<ruby>推進<rt>すいしん</rt></ruby>について",
+       "themeRuby": "<ruby>医療<rt>いりょう</rt></ruby>・<ruby>福祉<rt>ふくし</rt></ruby>・<ruby>健康<rt>けんこう</rt></ruby>"
       },
       {
        "title": "市内公園の環境整備について",
-       "theme": "まちづくり・交通"
+       "theme": "まちづくり・交通",
+       "titleRuby": "<ruby>市内<rt>しない</rt></ruby><ruby>公園<rt>こうえん</rt></ruby>の<ruby>環境整備<rt>かんきょうせいび</rt></ruby>について",
+       "themeRuby": "まちづくり・<ruby>交通<rt>こうつう</rt></ruby>"
       },
       {
        "title": "ゾーン３０の拡充について",
-       "theme": "まちづくり・交通"
+       "theme": "まちづくり・交通",
+       "titleRuby": "ゾーン３０の<ruby>拡充<rt>かくじゅう</rt></ruby>について",
+       "themeRuby": "まちづくり・<ruby>交通<rt>こうつう</rt></ruby>"
       }
      ],
      "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=8"
@@ -1071,27 +1111,39 @@
      "items": [
       {
        "title": "民間事業者との終活連携協定における本市の見解と今後の運用について",
-       "theme": "医療・福祉・健康"
+       "theme": "医療・福祉・健康",
+       "titleRuby": "<ruby>民間<rt>みんかん</rt></ruby><ruby>事業者<rt>じぎょうしゃ</rt></ruby>との<ruby>終<rt>おわり</rt></ruby><ruby>活<rt>かつ</rt></ruby><ruby>連携<rt>れんけい</rt></ruby><ruby>協定<rt>きょうてい</rt></ruby>における<ruby>本市<rt>ほんし</rt></ruby>の<ruby>見解<rt>けんかい</rt></ruby>と<ruby>今後<rt>こんご</rt></ruby>の<ruby>運用<rt>うんよう</rt></ruby>について",
+       "themeRuby": "<ruby>医療<rt>いりょう</rt></ruby>・<ruby>福祉<rt>ふくし</rt></ruby>・<ruby>健康<rt>けんこう</rt></ruby>"
       },
       {
        "title": "死後事務サービス支援制度の安全性と制度設計の妥当性について",
-       "theme": "医療・福祉・健康"
+       "theme": "医療・福祉・健康",
+       "titleRuby": "<ruby>死後<rt>しご</rt></ruby><ruby>事務<rt>じむ</rt></ruby>サービス<ruby>支援<rt>しえん</rt></ruby><ruby>制度<rt>せいど</rt></ruby>の<ruby>安全性<rt>あんぜんせい</rt></ruby>と<ruby>制度<rt>せいど</rt></ruby><ruby>設計<rt>せっけい</rt></ruby>の<ruby>妥当性<rt>だとうせい</rt></ruby>について",
+       "themeRuby": "<ruby>医療<rt>いりょう</rt></ruby>・<ruby>福祉<rt>ふくし</rt></ruby>・<ruby>健康<rt>けんこう</rt></ruby>"
       },
       {
        "title": "建築行政等における適正な対応について",
-       "theme": "市政・財政・その他"
+       "theme": "市政・財政・その他",
+       "titleRuby": "<ruby>建築<rt>けんちく</rt></ruby><ruby>行政<rt>ぎょうせい</rt></ruby><ruby>等<rt>など</rt></ruby>における<ruby>適正<rt>てきせい</rt></ruby>な<ruby>対応<rt>たいおう</rt></ruby>について",
+       "themeRuby": "<ruby>市政<rt>しせい</rt></ruby>・<ruby>財政<rt>ざいせい</rt></ruby>・その<ruby>他<rt>ほか</rt></ruby>"
       },
       {
        "title": "災害時における罹災証明書・罹災届出証明書発行の迅速化と不正防止対策について",
-       "theme": "防災・災害"
+       "theme": "防災・災害",
+       "titleRuby": "<ruby>災害時<rt>さいがいじ</rt></ruby>における<ruby>罹災<rt>りさい</rt></ruby><ruby>証明書<rt>しょうめいしょ</rt></ruby>・<ruby>罹災<rt>りさい</rt></ruby><ruby>届出<rt>とどけで</rt></ruby><ruby>証明書発行<rt>しょうめいしょはっこう</rt></ruby>の<ruby>迅速化<rt>じんそくか</rt></ruby>と<ruby>不正<rt>ふせい</rt></ruby><ruby>防止対策<rt>ぼうしたいさく</rt></ruby>について",
+       "themeRuby": "<ruby>防災<rt>ぼうさい</rt></ruby>・<ruby>災害<rt>さいがい</rt></ruby>"
       },
       {
        "title": "個人情報保護の在り方について",
-       "theme": "市政・財政・その他"
+       "theme": "市政・財政・その他",
+       "titleRuby": "<ruby>個人情報<rt>こじんじょうほう</rt></ruby><ruby>保護<rt>ほご</rt></ruby>の<ruby>在り<rt>あり</rt></ruby><ruby>方<rt>ほう</rt></ruby>について",
+       "themeRuby": "<ruby>市政<rt>しせい</rt></ruby>・<ruby>財政<rt>ざいせい</rt></ruby>・その<ruby>他<rt>ほか</rt></ruby>"
       },
       {
        "title": "人と動物が共生できる、豊かで優しいまちづくりについて",
-       "theme": "環境・農業"
+       "theme": "環境・農業",
+       "titleRuby": "<ruby>人<rt>にん</rt></ruby>と<ruby>動物<rt>どうぶつ</rt></ruby>が<ruby>共生<rt>きょうせい</rt></ruby>できる、<ruby>豊か<rt>ゆたか</rt></ruby>で<ruby>優しい<rt>やさしい</rt></ruby>まちづくりについて",
+       "themeRuby": "<ruby>環境<rt>かんきょう</rt></ruby>・<ruby>農業<rt>のうぎょう</rt></ruby>"
       }
      ],
      "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=10"
@@ -1104,23 +1156,33 @@
      "items": [
       {
        "title": "アンダーパス冠水対策について",
-       "theme": "防災・災害"
+       "theme": "防災・災害",
+       "titleRuby": "アンダーパス<ruby>冠水<rt>かんすい</rt></ruby><ruby>対策<rt>たいさく</rt></ruby>について",
+       "themeRuby": "<ruby>防災<rt>ぼうさい</rt></ruby>・<ruby>災害<rt>さいがい</rt></ruby>"
       },
       {
        "title": "新松戸庭球場の整備について",
-       "theme": "スポーツ・文化"
+       "theme": "スポーツ・文化",
+       "titleRuby": "<ruby>新松戸<rt>しんまつど</rt></ruby><ruby>庭球<rt>ていきゅう</rt></ruby><ruby>場<rt>ば</rt></ruby>の<ruby>整備<rt>せいび</rt></ruby>について",
+       "themeRuby": "スポーツ・<ruby>文化<rt>ぶんか</rt></ruby>"
       },
       {
        "title": "リンパ浮腫対策について",
-       "theme": "医療・福祉・健康"
+       "theme": "医療・福祉・健康",
+       "titleRuby": "リンパ<ruby>浮腫<rt>ふしゅ</rt></ruby><ruby>対策<rt>たいさく</rt></ruby>について",
+       "themeRuby": "<ruby>医療<rt>いりょう</rt></ruby>・<ruby>福祉<rt>ふくし</rt></ruby>・<ruby>健康<rt>けんこう</rt></ruby>"
       },
       {
        "title": "水辺の拠点事業について",
-       "theme": "環境・農業"
+       "theme": "環境・農業",
+       "titleRuby": "<ruby>水辺<rt>すいへん</rt></ruby>の<ruby>拠点<rt>きょてん</rt></ruby><ruby>事業<rt>じぎょう</rt></ruby>について",
+       "themeRuby": "<ruby>環境<rt>かんきょう</rt></ruby>・<ruby>農業<rt>のうぎょう</rt></ruby>"
       },
       {
        "title": "こども性暴力防止法（日本版ＤＢＳ）について",
-       "theme": "教育・子育て"
+       "theme": "教育・子育て",
+       "titleRuby": "こども<ruby>性<rt>せい</rt></ruby><ruby>暴力<rt>ぼうりょく</rt></ruby><ruby>防止法<rt>ぼうしほう</rt></ruby>（<ruby>日本版<rt>にほんばん</rt></ruby>ＤＢＳ）について",
+       "themeRuby": "<ruby>教育<rt>きょういく</rt></ruby>・<ruby>子育て<rt>こそだて</rt></ruby>"
       }
      ],
      "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=13"
@@ -1133,23 +1195,33 @@
      "items": [
       {
        "title": "物価高対策について",
-       "theme": "市政・財政・その他"
+       "theme": "市政・財政・その他",
+       "titleRuby": "<ruby>物価高<rt>ぶっかだか</rt></ruby><ruby>対策<rt>たいさく</rt></ruby>について",
+       "themeRuby": "<ruby>市政<rt>しせい</rt></ruby>・<ruby>財政<rt>ざいせい</rt></ruby>・その<ruby>他<rt>ほか</rt></ruby>"
       },
       {
        "title": "災害に強いまちづくりについて",
-       "theme": "防災・災害"
+       "theme": "防災・災害",
+       "titleRuby": "<ruby>災害<rt>さいがい</rt></ruby>に<ruby>強い<rt>つよい</rt></ruby>まちづくりについて",
+       "themeRuby": "<ruby>防災<rt>ぼうさい</rt></ruby>・<ruby>災害<rt>さいがい</rt></ruby>"
       },
       {
        "title": "学校教育について",
-       "theme": "教育・子育て"
+       "theme": "教育・子育て",
+       "titleRuby": "<ruby>学校教育<rt>がっこうきょういく</rt></ruby>について",
+       "themeRuby": "<ruby>教育<rt>きょういく</rt></ruby>・<ruby>子育て<rt>こそだて</rt></ruby>"
       },
       {
        "title": "高齢者の移動手段について",
-       "theme": "医療・福祉・健康"
+       "theme": "医療・福祉・健康",
+       "titleRuby": "<ruby>高齢者<rt>こうれいしゃ</rt></ruby>の<ruby>移動手段<rt>いどうしゅだん</rt></ruby>について",
+       "themeRuby": "<ruby>医療<rt>いりょう</rt></ruby>・<ruby>福祉<rt>ふくし</rt></ruby>・<ruby>健康<rt>けんこう</rt></ruby>"
       },
       {
        "title": "歳入確保策について",
-       "theme": "市政・財政・その他"
+       "theme": "市政・財政・その他",
+       "titleRuby": "<ruby>歳入<rt>さいにゅう</rt></ruby><ruby>確保<rt>かくほ</rt></ruby><ruby>策<rt>さく</rt></ruby>について",
+       "themeRuby": "<ruby>市政<rt>しせい</rt></ruby>・<ruby>財政<rt>ざいせい</rt></ruby>・その<ruby>他<rt>ほか</rt></ruby>"
       }
      ],
      "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=15"
@@ -1162,11 +1234,15 @@
      "items": [
       {
        "title": "東松戸病院跡地について",
-       "theme": "医療・福祉・健康"
+       "theme": "医療・福祉・健康",
+       "titleRuby": "<ruby>東<rt>ひがし</rt></ruby><ruby>松戸<rt>まつど</rt></ruby><ruby>病院<rt>びょういん</rt></ruby><ruby>跡地<rt>あとち</rt></ruby>について",
+       "themeRuby": "<ruby>医療<rt>いりょう</rt></ruby>・<ruby>福祉<rt>ふくし</rt></ruby>・<ruby>健康<rt>けんこう</rt></ruby>"
       },
       {
        "title": "松戸都市計画道路３・３・６号について",
-       "theme": "まちづくり・交通"
+       "theme": "まちづくり・交通",
+       "titleRuby": "<ruby>松戸<rt>まつど</rt></ruby><ruby>都市計画道路<rt>としけいかくどうろ</rt></ruby>３・３・６<ruby>号<rt>ごう</rt></ruby>について",
+       "themeRuby": "まちづくり・<ruby>交通<rt>こうつう</rt></ruby>"
       }
      ],
      "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=16"
@@ -1179,15 +1255,21 @@
      "items": [
       {
        "title": "職員の人事配置及び人材育成について",
-       "theme": "市政・財政・その他"
+       "theme": "市政・財政・その他",
+       "titleRuby": "<ruby>職員<rt>しょくいん</rt></ruby>の<ruby>人事配置<rt>じんじはいち</rt></ruby><ruby>及び<rt>および</rt></ruby><ruby>人材<rt>じんざい</rt></ruby><ruby>育成<rt>いくせい</rt></ruby>について",
+       "themeRuby": "<ruby>市政<rt>しせい</rt></ruby>・<ruby>財政<rt>ざいせい</rt></ruby>・その<ruby>他<rt>ほか</rt></ruby>"
       },
       {
        "title": "将来を見据えた地域の生活環境について",
-       "theme": "まちづくり・交通"
+       "theme": "まちづくり・交通",
+       "titleRuby": "<ruby>将来<rt>しょうらい</rt></ruby>を<ruby>見据え<rt>みすえ</rt></ruby>た<ruby>地域<rt>ちいき</rt></ruby>の<ruby>生活環境<rt>せいかつかんきょう</rt></ruby>について",
+       "themeRuby": "まちづくり・<ruby>交通<rt>こうつう</rt></ruby>"
       },
       {
        "title": "市民の地域・社会活動への参加について",
-       "theme": "まちづくり・交通"
+       "theme": "まちづくり・交通",
+       "titleRuby": "<ruby>市民<rt>しみん</rt></ruby>の<ruby>地域<rt>ちいき</rt></ruby>・<ruby>社会<rt>しゃかい</rt></ruby><ruby>活動<rt>かつどう</rt></ruby>への<ruby>参加<rt>さんか</rt></ruby>について",
+       "themeRuby": "まちづくり・<ruby>交通<rt>こうつう</rt></ruby>"
       }
      ],
      "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=17"
@@ -1200,35 +1282,51 @@
      "items": [
       {
        "title": "ＪＲ常磐線西側地域の水害対策について",
-       "theme": "防災・災害"
+       "theme": "防災・災害",
+       "titleRuby": "ＪＲ<ruby>常磐線<rt>じょうばんせん</rt></ruby><ruby>西側<rt>にしがわ</rt></ruby><ruby>地域<rt>ちいき</rt></ruby>の<ruby>水害<rt>すいがい</rt></ruby><ruby>対策<rt>たいさく</rt></ruby>について",
+       "themeRuby": "<ruby>防災<rt>ぼうさい</rt></ruby>・<ruby>災害<rt>さいがい</rt></ruby>"
       },
       {
        "title": "総合防災訓練について",
-       "theme": "防災・災害"
+       "theme": "防災・災害",
+       "titleRuby": "<ruby>総合<rt>そうごう</rt></ruby><ruby>防災訓練<rt>ぼうさいくんれん</rt></ruby>について",
+       "themeRuby": "<ruby>防災<rt>ぼうさい</rt></ruby>・<ruby>災害<rt>さいがい</rt></ruby>"
       },
       {
        "title": "災害時における地域・民間連携について",
-       "theme": "防災・災害"
+       "theme": "防災・災害",
+       "titleRuby": "<ruby>災害時<rt>さいがいじ</rt></ruby>における<ruby>地域<rt>ちいき</rt></ruby>・<ruby>民間<rt>みんかん</rt></ruby><ruby>連携<rt>れんけい</rt></ruby>について",
+       "themeRuby": "<ruby>防災<rt>ぼうさい</rt></ruby>・<ruby>災害<rt>さいがい</rt></ruby>"
       },
       {
        "title": "生成ＡＩ総合案内チャットボットの利用状況について",
-       "theme": "市政・財政・その他"
+       "theme": "市政・財政・その他",
+       "titleRuby": "<ruby>生成<rt>せいせい</rt></ruby>ＡＩ<ruby>総合<rt>そうごう</rt></ruby><ruby>案内<rt>あんない</rt></ruby>チャットボットの<ruby>利用状況<rt>りようじょうきょう</rt></ruby>について",
+       "themeRuby": "<ruby>市政<rt>しせい</rt></ruby>・<ruby>財政<rt>ざいせい</rt></ruby>・その<ruby>他<rt>ほか</rt></ruby>"
       },
       {
        "title": "防災情報ＤＸの推進について",
-       "theme": "防災・災害"
+       "theme": "防災・災害",
+       "titleRuby": "<ruby>防災情報<rt>ぼうさいじょうほう</rt></ruby>ＤＸの<ruby>推進<rt>すいしん</rt></ruby>について",
+       "themeRuby": "<ruby>防災<rt>ぼうさい</rt></ruby>・<ruby>災害<rt>さいがい</rt></ruby>"
       },
       {
        "title": "災害時におけるトイレカー等の整備について",
-       "theme": "防災・災害"
+       "theme": "防災・災害",
+       "titleRuby": "<ruby>災害時<rt>さいがいじ</rt></ruby>におけるトイレカー<ruby>等<rt>など</rt></ruby>の<ruby>整備<rt>せいび</rt></ruby>について",
+       "themeRuby": "<ruby>防災<rt>ぼうさい</rt></ruby>・<ruby>災害<rt>さいがい</rt></ruby>"
       },
       {
        "title": "学校施設のフェーズフリー利用について",
-       "theme": "教育・子育て"
+       "theme": "教育・子育て",
+       "titleRuby": "<ruby>学校<rt>がっこう</rt></ruby><ruby>施設<rt>しせつ</rt></ruby>のフェーズフリー<ruby>利用<rt>りよう</rt></ruby>について",
+       "themeRuby": "<ruby>教育<rt>きょういく</rt></ruby>・<ruby>子育て<rt>こそだて</rt></ruby>"
       },
       {
        "title": "危機管理体制の強化について",
-       "theme": "防災・災害"
+       "theme": "防災・災害",
+       "titleRuby": "<ruby>危機<rt>きき</rt></ruby><ruby>管理体制<rt>かんりたいせい</rt></ruby>の<ruby>強化<rt>きょうか</rt></ruby>について",
+       "themeRuby": "<ruby>防災<rt>ぼうさい</rt></ruby>・<ruby>災害<rt>さいがい</rt></ruby>"
       }
      ],
      "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=18"
@@ -1241,23 +1339,33 @@
      "items": [
       {
        "title": "令和８年８月千葉豪雨による被害の検証と今後の浸水対策について",
-       "theme": "防災・災害"
+       "theme": "防災・災害",
+       "titleRuby": "<ruby>令和<rt>れいわ</rt></ruby>８<ruby>年<rt>ねん</rt></ruby>８<ruby>月<rt>がつ</rt></ruby><ruby>千葉<rt>ちば</rt></ruby><ruby>豪雨<rt>ごうう</rt></ruby>による<ruby>被害<rt>ひがい</rt></ruby>の<ruby>検証<rt>けんしょう</rt></ruby>と<ruby>今後<rt>こんご</rt></ruby>の<ruby>浸水<rt>しんすい</rt></ruby><ruby>対策<rt>たいさく</rt></ruby>について",
+       "themeRuby": "<ruby>防災<rt>ぼうさい</rt></ruby>・<ruby>災害<rt>さいがい</rt></ruby>"
       },
       {
        "title": "豪雨時におけるアンダーパスの浸水・冠水対策について",
-       "theme": "防災・災害"
+       "theme": "防災・災害",
+       "titleRuby": "<ruby>豪雨<rt>ごうう</rt></ruby><ruby>時に<rt>ときに</rt></ruby>おけるアンダーパスの<ruby>浸水<rt>しんすい</rt></ruby>・<ruby>冠水<rt>かんすい</rt></ruby><ruby>対策<rt>たいさく</rt></ruby>について",
+       "themeRuby": "<ruby>防災<rt>ぼうさい</rt></ruby>・<ruby>災害<rt>さいがい</rt></ruby>"
       },
       {
        "title": "アスベスト（石綿）対策について",
-       "theme": "環境・農業"
+       "theme": "環境・農業",
+       "titleRuby": "アスベスト（<ruby>石綿<rt>いしわた</rt></ruby>）<ruby>対策<rt>たいさく</rt></ruby>について",
+       "themeRuby": "<ruby>環境<rt>かんきょう</rt></ruby>・<ruby>農業<rt>のうぎょう</rt></ruby>"
       },
       {
        "title": "自転車等に係る交通環境について",
-       "theme": "まちづくり・交通"
+       "theme": "まちづくり・交通",
+       "titleRuby": "<ruby>自転車<rt>じてんしゃ</rt></ruby><ruby>等<rt>など</rt></ruby>に<ruby>係る<rt>かかる</rt></ruby><ruby>交通環境<rt>こうつうかんきょう</rt></ruby>について",
+       "themeRuby": "まちづくり・<ruby>交通<rt>こうつう</rt></ruby>"
       },
       {
        "title": "終活に係る連携に関する協定について",
-       "theme": "医療・福祉・健康"
+       "theme": "医療・福祉・健康",
+       "titleRuby": "<ruby>終<rt>おわり</rt></ruby><ruby>活<rt>かつ</rt></ruby>に<ruby>係る<rt>かかる</rt></ruby><ruby>連携<rt>れんけい</rt></ruby>に<ruby>関す<rt>かんす</rt></ruby>る<ruby>協定<rt>きょうてい</rt></ruby>について",
+       "themeRuby": "<ruby>医療<rt>いりょう</rt></ruby>・<ruby>福祉<rt>ふくし</rt></ruby>・<ruby>健康<rt>けんこう</rt></ruby>"
       }
      ],
      "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=20"
@@ -1270,15 +1378,21 @@
      "items": [
       {
        "title": "持続可能な共生社会の実現について",
-       "theme": "市政・財政・その他"
+       "theme": "市政・財政・その他",
+       "titleRuby": "<ruby>持続<rt>じぞく</rt></ruby><ruby>可能な<rt>かのうな</rt></ruby><ruby>共生<rt>きょうせい</rt></ruby><ruby>社会<rt>しゃかい</rt></ruby>の<ruby>実現<rt>じつげん</rt></ruby>について",
+       "themeRuby": "<ruby>市政<rt>しせい</rt></ruby>・<ruby>財政<rt>ざいせい</rt></ruby>・その<ruby>他<rt>ほか</rt></ruby>"
       },
       {
        "title": "駅周辺のマナー向上について",
-       "theme": "まちづくり・交通"
+       "theme": "まちづくり・交通",
+       "titleRuby": "<ruby>駅周辺<rt>えきしゅうへん</rt></ruby>のマナー<ruby>向上<rt>こうじょう</rt></ruby>について",
+       "themeRuby": "まちづくり・<ruby>交通<rt>こうつう</rt></ruby>"
       },
       {
        "title": "教育環境について",
-       "theme": "教育・子育て"
+       "theme": "教育・子育て",
+       "titleRuby": "<ruby>教育環境<rt>きょういくかんきょう</rt></ruby>について",
+       "themeRuby": "<ruby>教育<rt>きょういく</rt></ruby>・<ruby>子育て<rt>こそだて</rt></ruby>"
       }
      ],
      "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=22"
@@ -1291,19 +1405,27 @@
      "items": [
       {
        "title": "小金原体育館にみる避難所の環境整備について",
-       "theme": "防災・災害"
+       "theme": "防災・災害",
+       "titleRuby": "<ruby>小金原<rt>こがねはら</rt></ruby><ruby>体育館<rt>たいいくかん</rt></ruby>にみる<ruby>避難所<rt>ひなんじょ</rt></ruby>の<ruby>環境整備<rt>かんきょうせいび</rt></ruby>について",
+       "themeRuby": "<ruby>防災<rt>ぼうさい</rt></ruby>・<ruby>災害<rt>さいがい</rt></ruby>"
       },
       {
        "title": "災害時における情報伝達体制の強化について",
-       "theme": "防災・災害"
+       "theme": "防災・災害",
+       "titleRuby": "<ruby>災害時<rt>さいがいじ</rt></ruby>における<ruby>情報伝達<rt>じょうほうでんたつ</rt></ruby><ruby>体制<rt>たいせい</rt></ruby>の<ruby>強化<rt>きょうか</rt></ruby>について",
+       "themeRuby": "<ruby>防災<rt>ぼうさい</rt></ruby>・<ruby>災害<rt>さいがい</rt></ruby>"
       },
       {
        "title": "２１世紀の森と広場について",
-       "theme": "市政・財政・その他"
+       "theme": "市政・財政・その他",
+       "titleRuby": "２１<ruby>世紀<rt>せいき</rt></ruby>の<ruby>森<rt>もり</rt></ruby>と<ruby>広場<rt>ひろば</rt></ruby>について",
+       "themeRuby": "<ruby>市政<rt>しせい</rt></ruby>・<ruby>財政<rt>ざいせい</rt></ruby>・その<ruby>他<rt>ほか</rt></ruby>"
       },
       {
        "title": "学校健康診断の未受診者への対応について",
-       "theme": "教育・子育て"
+       "theme": "教育・子育て",
+       "titleRuby": "<ruby>学校<rt>がっこう</rt></ruby><ruby>健康診断<rt>けんこうしんだん</rt></ruby>の<ruby>未<rt>ひつじ</rt></ruby><ruby>受診<rt>じゅしん</rt></ruby><ruby>者<rt>もの</rt></ruby>への<ruby>対応<rt>たいおう</rt></ruby>について",
+       "themeRuby": "<ruby>教育<rt>きょういく</rt></ruby>・<ruby>子育て<rt>こそだて</rt></ruby>"
       }
      ],
      "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=23"
@@ -1316,15 +1438,21 @@
      "items": [
       {
        "title": "災害対策について",
-       "theme": "防災・災害"
+       "theme": "防災・災害",
+       "titleRuby": "<ruby>災害<rt>さいがい</rt></ruby><ruby>対策<rt>たいさく</rt></ruby>について",
+       "themeRuby": "<ruby>防災<rt>ぼうさい</rt></ruby>・<ruby>災害<rt>さいがい</rt></ruby>"
       },
       {
        "title": "松戸市営白井聖地公園について",
-       "theme": "まちづくり・交通"
+       "theme": "まちづくり・交通",
+       "titleRuby": "<ruby>松戸<rt>まつど</rt></ruby><ruby>市営<rt>しえい</rt></ruby><ruby>白井<rt>しらい</rt></ruby><ruby>聖地<rt>せいち</rt></ruby><ruby>公園<rt>こうえん</rt></ruby>について",
+       "themeRuby": "まちづくり・<ruby>交通<rt>こうつう</rt></ruby>"
       },
       {
        "title": "アーバンスポーツについて",
-       "theme": "スポーツ・文化"
+       "theme": "スポーツ・文化",
+       "titleRuby": "アーバンスポーツについて",
+       "themeRuby": "スポーツ・<ruby>文化<rt>ぶんか</rt></ruby>"
       }
      ],
      "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=25"
@@ -1337,19 +1465,27 @@
      "items": [
       {
        "title": "市民参加の促進と住民投票制度のあり方について",
-       "theme": "市政・財政・その他"
+       "theme": "市政・財政・その他",
+       "titleRuby": "<ruby>市民<rt>しみん</rt></ruby><ruby>参加<rt>さんか</rt></ruby>の<ruby>促進<rt>そくしん</rt></ruby>と<ruby>住民<rt>じゅうみん</rt></ruby><ruby>投票制度<rt>とうひょうせいど</rt></ruby>のあり<ruby>方<rt>ほう</rt></ruby>について",
+       "themeRuby": "<ruby>市政<rt>しせい</rt></ruby>・<ruby>財政<rt>ざいせい</rt></ruby>・その<ruby>他<rt>ほか</rt></ruby>"
       },
       {
        "title": "令和８年８月千葉豪雨について",
-       "theme": "防災・災害"
+       "theme": "防災・災害",
+       "titleRuby": "<ruby>令和<rt>れいわ</rt></ruby>８<ruby>年<rt>ねん</rt></ruby>８<ruby>月<rt>がつ</rt></ruby><ruby>千葉<rt>ちば</rt></ruby><ruby>豪雨<rt>ごうう</rt></ruby>について",
+       "themeRuby": "<ruby>防災<rt>ぼうさい</rt></ruby>・<ruby>災害<rt>さいがい</rt></ruby>"
       },
       {
        "title": "こども性暴力防止法（日本版ＤＢＳ）について",
-       "theme": "教育・子育て"
+       "theme": "教育・子育て",
+       "titleRuby": "こども<ruby>性<rt>せい</rt></ruby><ruby>暴力<rt>ぼうりょく</rt></ruby><ruby>防止法<rt>ぼうしほう</rt></ruby>（<ruby>日本版<rt>にほんばん</rt></ruby>ＤＢＳ）について",
+       "themeRuby": "<ruby>教育<rt>きょういく</rt></ruby>・<ruby>子育て<rt>こそだて</rt></ruby>"
       },
       {
        "title": "男性保育士が働きやすい労働環境の整備について",
-       "theme": "教育・子育て"
+       "theme": "教育・子育て",
+       "titleRuby": "<ruby>男性<rt>だんせい</rt></ruby><ruby>保育<rt>ほいく</rt></ruby><ruby>士<rt>さむらい</rt></ruby>が<ruby>働き<rt>はたらき</rt></ruby>やすい<ruby>労働環境<rt>ろうどうかんきょう</rt></ruby>の<ruby>整備<rt>せいび</rt></ruby>について",
+       "themeRuby": "<ruby>教育<rt>きょういく</rt></ruby>・<ruby>子育て<rt>こそだて</rt></ruby>"
       }
      ],
      "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=26"
@@ -1362,23 +1498,33 @@
      "items": [
       {
        "title": "松戸市七草マラソン大会について",
-       "theme": "スポーツ・文化"
+       "theme": "スポーツ・文化",
+       "titleRuby": "<ruby>松戸<rt>まつど</rt></ruby><ruby>市<rt>し</rt></ruby><ruby>七草<rt>ななくさ</rt></ruby>マラソン<ruby>大会<rt>たいかい</rt></ruby>について",
+       "themeRuby": "スポーツ・<ruby>文化<rt>ぶんか</rt></ruby>"
       },
       {
        "title": "松戸市と経済団体の関係について",
-       "theme": "市政・財政・その他"
+       "theme": "市政・財政・その他",
+       "titleRuby": "<ruby>松戸<rt>まつど</rt></ruby><ruby>市<rt>し</rt></ruby>と<ruby>経済<rt>けいざい</rt></ruby><ruby>団体<rt>だんたい</rt></ruby>の<ruby>関係<rt>かんけい</rt></ruby>について",
+       "themeRuby": "<ruby>市政<rt>しせい</rt></ruby>・<ruby>財政<rt>ざいせい</rt></ruby>・その<ruby>他<rt>ほか</rt></ruby>"
       },
       {
        "title": "ペット同行避難所について",
-       "theme": "防災・災害"
+       "theme": "防災・災害",
+       "titleRuby": "ペット<ruby>同行<rt>どうこう</rt></ruby><ruby>避難所<rt>ひなんじょ</rt></ruby>について",
+       "themeRuby": "<ruby>防災<rt>ぼうさい</rt></ruby>・<ruby>災害<rt>さいがい</rt></ruby>"
       },
       {
        "title": "松戸市版メタバース「メタまーつ」について",
-       "theme": "スポーツ・文化"
+       "theme": "スポーツ・文化",
+       "titleRuby": "<ruby>松戸<rt>まつど</rt></ruby><ruby>市<rt>し</rt></ruby><ruby>版<rt>はん</rt></ruby>メタバース「メタまーつ」について",
+       "themeRuby": "スポーツ・<ruby>文化<rt>ぶんか</rt></ruby>"
       },
       {
        "title": "公園遊具について",
-       "theme": "まちづくり・交通"
+       "theme": "まちづくり・交通",
+       "titleRuby": "<ruby>公園<rt>こうえん</rt></ruby><ruby>遊具<rt>ゆうぐ</rt></ruby>について",
+       "themeRuby": "まちづくり・<ruby>交通<rt>こうつう</rt></ruby>"
       }
      ],
      "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=27"
@@ -1391,11 +1537,15 @@
      "items": [
       {
        "title": "地域活動の拠点について",
-       "theme": "まちづくり・交通"
+       "theme": "まちづくり・交通",
+       "titleRuby": "<ruby>地域<rt>ちいき</rt></ruby><ruby>活動<rt>かつどう</rt></ruby>の<ruby>拠点<rt>きょてん</rt></ruby>について",
+       "themeRuby": "まちづくり・<ruby>交通<rt>こうつう</rt></ruby>"
       },
       {
        "title": "令和８年８月千葉豪雨について",
-       "theme": "防災・災害"
+       "theme": "防災・災害",
+       "titleRuby": "<ruby>令和<rt>れいわ</rt></ruby>８<ruby>年<rt>ねん</rt></ruby>８<ruby>月<rt>がつ</rt></ruby><ruby>千葉<rt>ちば</rt></ruby><ruby>豪雨<rt>ごうう</rt></ruby>について",
+       "themeRuby": "<ruby>防災<rt>ぼうさい</rt></ruby>・<ruby>災害<rt>さいがい</rt></ruby>"
       }
      ],
      "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=28"
@@ -1408,19 +1558,27 @@
      "items": [
       {
        "title": "循環型社会に向けた取り組みについて",
-       "theme": "環境・農業"
+       "theme": "環境・農業",
+       "titleRuby": "<ruby>循環<rt>じゅんかん</rt></ruby><ruby>型<rt>かた</rt></ruby><ruby>社会<rt>しゃかい</rt></ruby>に<ruby>向け<rt>むけ</rt></ruby>た<ruby>取り組み<rt>とりくみ</rt></ruby>について",
+       "themeRuby": "<ruby>環境<rt>かんきょう</rt></ruby>・<ruby>農業<rt>のうぎょう</rt></ruby>"
       },
       {
        "title": "松戸市街路樹の整備・管理に関するガイドラインについて",
-       "theme": "環境・農業"
+       "theme": "環境・農業",
+       "titleRuby": "<ruby>松戸<rt>まつど</rt></ruby><ruby>市街<rt>しがい</rt></ruby><ruby>路<rt>みち</rt></ruby><ruby>樹<rt>き</rt></ruby>の<ruby>整備<rt>せいび</rt></ruby>・<ruby>管理<rt>かんり</rt></ruby>に<ruby>関す<rt>かんす</rt></ruby>るガイドラインについて",
+       "themeRuby": "<ruby>環境<rt>かんきょう</rt></ruby>・<ruby>農業<rt>のうぎょう</rt></ruby>"
       },
       {
        "title": "新松戸駅東側地区土地区画整理事業について",
-       "theme": "まちづくり・交通"
+       "theme": "まちづくり・交通",
+       "titleRuby": "<ruby>新松戸<rt>しんまつど</rt></ruby><ruby>駅<rt>えき</rt></ruby><ruby>東側<rt>ひがしがわ</rt></ruby><ruby>地区<rt>ちく</rt></ruby><ruby>土地<rt>とち</rt></ruby><ruby>区画<rt>くかく</rt></ruby><ruby>整理<rt>せいり</rt></ruby><ruby>事業<rt>じぎょう</rt></ruby>について",
+       "themeRuby": "まちづくり・<ruby>交通<rt>こうつう</rt></ruby>"
       },
       {
        "title": "市民センターの快適な環境整備について",
-       "theme": "まちづくり・交通"
+       "theme": "まちづくり・交通",
+       "titleRuby": "<ruby>市民<rt>しみん</rt></ruby>センターの<ruby>快適<rt>かいてき</rt></ruby>な<ruby>環境整備<rt>かんきょうせいび</rt></ruby>について",
+       "themeRuby": "まちづくり・<ruby>交通<rt>こうつう</rt></ruby>"
       }
      ],
      "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=29"
@@ -1433,19 +1591,27 @@
      "items": [
       {
        "title": "令和８年８月千葉豪雨の水害被害について",
-       "theme": "防災・災害"
+       "theme": "防災・災害",
+       "titleRuby": "<ruby>令和<rt>れいわ</rt></ruby>８<ruby>年<rt>ねん</rt></ruby>８<ruby>月<rt>がつ</rt></ruby><ruby>千葉<rt>ちば</rt></ruby><ruby>豪雨<rt>ごうう</rt></ruby>の<ruby>水害<rt>すいがい</rt></ruby><ruby>被害<rt>ひがい</rt></ruby>について",
+       "themeRuby": "<ruby>防災<rt>ぼうさい</rt></ruby>・<ruby>災害<rt>さいがい</rt></ruby>"
       },
       {
        "title": "教育施設の機能強化について",
-       "theme": "教育・子育て"
+       "theme": "教育・子育て",
+       "titleRuby": "<ruby>教育<rt>きょういく</rt></ruby><ruby>施設<rt>しせつ</rt></ruby>の<ruby>機能強化<rt>きのうきょうか</rt></ruby>について",
+       "themeRuby": "<ruby>教育<rt>きょういく</rt></ruby>・<ruby>子育て<rt>こそだて</rt></ruby>"
       },
       {
        "title": "学校のアレルギー対応について",
-       "theme": "教育・子育て"
+       "theme": "教育・子育て",
+       "titleRuby": "<ruby>学校<rt>がっこう</rt></ruby>のアレルギー<ruby>対応<rt>たいおう</rt></ruby>について",
+       "themeRuby": "<ruby>教育<rt>きょういく</rt></ruby>・<ruby>子育て<rt>こそだて</rt></ruby>"
       },
       {
        "title": "誰もが安心して暮らせるまちについて",
-       "theme": "市政・財政・その他"
+       "theme": "市政・財政・その他",
+       "titleRuby": "<ruby>誰も<rt>だれも</rt></ruby>が<ruby>安心し<rt>あんしんし</rt></ruby>て<ruby>暮ら<rt>くら</rt></ruby>せるまちについて",
+       "themeRuby": "<ruby>市政<rt>しせい</rt></ruby>・<ruby>財政<rt>ざいせい</rt></ruby>・その<ruby>他<rt>ほか</rt></ruby>"
       }
      ],
      "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=30"
@@ -1458,19 +1624,27 @@
      "items": [
       {
        "title": "内水ハザードマップの更新について",
-       "theme": "防災・災害"
+       "theme": "防災・災害",
+       "titleRuby": "<ruby>内水<rt>うすい</rt></ruby>ハザードマップの<ruby>更新<rt>こうしん</rt></ruby>について",
+       "themeRuby": "<ruby>防災<rt>ぼうさい</rt></ruby>・<ruby>災害<rt>さいがい</rt></ruby>"
       },
       {
        "title": "災害住宅の対応について",
-       "theme": "防災・災害"
+       "theme": "防災・災害",
+       "titleRuby": "<ruby>災害<rt>さいがい</rt></ruby><ruby>住宅<rt>じゅうたく</rt></ruby>の<ruby>対応<rt>たいおう</rt></ruby>について",
+       "themeRuby": "<ruby>防災<rt>ぼうさい</rt></ruby>・<ruby>災害<rt>さいがい</rt></ruby>"
       },
       {
        "title": "流山市で実施予定の電子投票について",
-       "theme": "市政・財政・その他"
+       "theme": "市政・財政・その他",
+       "titleRuby": "<ruby>流山<rt>ながれやま</rt></ruby><ruby>市<rt>し</rt></ruby>で<ruby>実施<rt>じっし</rt></ruby><ruby>予定<rt>よてい</rt></ruby>の<ruby>電子<rt>でんし</rt></ruby><ruby>投票<rt>とうひょう</rt></ruby>について",
+       "themeRuby": "<ruby>市政<rt>しせい</rt></ruby>・<ruby>財政<rt>ざいせい</rt></ruby>・その<ruby>他<rt>ほか</rt></ruby>"
       },
       {
        "title": "国分川沿いにベンチを設置することについて",
-       "theme": "まちづくり・交通"
+       "theme": "まちづくり・交通",
+       "titleRuby": "<ruby>国分<rt>こくぶん</rt></ruby><ruby>川沿い<rt>かわぞい</rt></ruby>にベンチを<ruby>設置<rt>せっち</rt></ruby>することについて",
+       "themeRuby": "まちづくり・<ruby>交通<rt>こうつう</rt></ruby>"
       }
      ],
      "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=31"
@@ -1483,19 +1657,27 @@
      "items": [
       {
        "title": "市長公約の命を守る、暮らしを守る市政について",
-       "theme": "市政・財政・その他"
+       "theme": "市政・財政・その他",
+       "titleRuby": "<ruby>市長<rt>しちょう</rt></ruby><ruby>公約<rt>こうやく</rt></ruby>の<ruby>命<rt>いのち</rt></ruby>を<ruby>守る<rt>まもる</rt></ruby>、<ruby>暮らし<rt>くらし</rt></ruby>を<ruby>守る<rt>まもる</rt></ruby><ruby>市政<rt>しせい</rt></ruby>について",
+       "themeRuby": "<ruby>市政<rt>しせい</rt></ruby>・<ruby>財政<rt>ざいせい</rt></ruby>・その<ruby>他<rt>ほか</rt></ruby>"
       },
       {
        "title": "災害時の避難行動要支援者名簿について",
-       "theme": "防災・災害"
+       "theme": "防災・災害",
+       "titleRuby": "<ruby>災害時<rt>さいがいじ</rt></ruby>の<ruby>避難<rt>ひなん</rt></ruby><ruby>行動<rt>こうどう</rt></ruby><ruby>要<rt>よう</rt></ruby><ruby>支援<rt>しえん</rt></ruby><ruby>者<rt>もの</rt></ruby><ruby>名簿<rt>めいぼ</rt></ruby>について",
+       "themeRuby": "<ruby>防災<rt>ぼうさい</rt></ruby>・<ruby>災害<rt>さいがい</rt></ruby>"
       },
       {
        "title": "女性支援新法について",
-       "theme": "医療・福祉・健康"
+       "theme": "医療・福祉・健康",
+       "titleRuby": "<ruby>女性<rt>じょせい</rt></ruby><ruby>支援<rt>しえん</rt></ruby><ruby>新法<rt>しんぽう</rt></ruby>について",
+       "themeRuby": "<ruby>医療<rt>いりょう</rt></ruby>・<ruby>福祉<rt>ふくし</rt></ruby>・<ruby>健康<rt>けんこう</rt></ruby>"
       },
       {
        "title": "物価高騰等への対応について",
-       "theme": "市政・財政・その他"
+       "theme": "市政・財政・その他",
+       "titleRuby": "<ruby>物価高<rt>ぶっかだか</rt></ruby><ruby>騰<rt>とう</rt></ruby><ruby>等<rt>など</rt></ruby>への<ruby>対応<rt>たいおう</rt></ruby>について",
+       "themeRuby": "<ruby>市政<rt>しせい</rt></ruby>・<ruby>財政<rt>ざいせい</rt></ruby>・その<ruby>他<rt>ほか</rt></ruby>"
       }
      ],
      "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=32"
@@ -1508,35 +1690,51 @@
      "items": [
       {
        "title": "新庁舎整備基本計画について",
-       "theme": "まちづくり・交通"
+       "theme": "まちづくり・交通",
+       "titleRuby": "<ruby>新庁舎<rt>しんちょうしゃ</rt></ruby><ruby>整備<rt>せいび</rt></ruby><ruby>基本<rt>きほん</rt></ruby><ruby>計画<rt>けいかく</rt></ruby>について",
+       "themeRuby": "まちづくり・<ruby>交通<rt>こうつう</rt></ruby>"
       },
       {
        "title": "新拠点ゾーン整備基本計画の見直しについて",
-       "theme": "まちづくり・交通"
+       "theme": "まちづくり・交通",
+       "titleRuby": "<ruby>新<rt>しん</rt></ruby><ruby>拠点<rt>きょてん</rt></ruby>ゾーン<ruby>整備<rt>せいび</rt></ruby><ruby>基本<rt>きほん</rt></ruby><ruby>計画<rt>けいかく</rt></ruby>の<ruby>見直し<rt>みなおし</rt></ruby>について",
+       "themeRuby": "まちづくり・<ruby>交通<rt>こうつう</rt></ruby>"
       },
       {
        "title": "救急搬送について",
-       "theme": "医療・福祉・健康"
+       "theme": "医療・福祉・健康",
+       "titleRuby": "<ruby>救急<rt>きゅうきゅう</rt></ruby><ruby>搬送<rt>はんそう</rt></ruby>について",
+       "themeRuby": "<ruby>医療<rt>いりょう</rt></ruby>・<ruby>福祉<rt>ふくし</rt></ruby>・<ruby>健康<rt>けんこう</rt></ruby>"
       },
       {
        "title": "市立総合医療センターについて",
-       "theme": "医療・福祉・健康"
+       "theme": "医療・福祉・健康",
+       "titleRuby": "<ruby>市立<rt>しりつ</rt></ruby><ruby>総合<rt>そうごう</rt></ruby><ruby>医療<rt>いりょう</rt></ruby>センターについて",
+       "themeRuby": "<ruby>医療<rt>いりょう</rt></ruby>・<ruby>福祉<rt>ふくし</rt></ruby>・<ruby>健康<rt>けんこう</rt></ruby>"
       },
       {
        "title": "常盤平のまちづくりについて",
-       "theme": "まちづくり・交通"
+       "theme": "まちづくり・交通",
+       "titleRuby": "<ruby>常盤平<rt>ときわだいら</rt></ruby>のまちづくりについて",
+       "themeRuby": "まちづくり・<ruby>交通<rt>こうつう</rt></ruby>"
       },
       {
        "title": "公園整備について",
-       "theme": "まちづくり・交通"
+       "theme": "まちづくり・交通",
+       "titleRuby": "<ruby>公園<rt>こうえん</rt></ruby><ruby>整備<rt>せいび</rt></ruby>について",
+       "themeRuby": "まちづくり・<ruby>交通<rt>こうつう</rt></ruby>"
       },
       {
        "title": "立地適正化計画について",
-       "theme": "まちづくり・交通"
+       "theme": "まちづくり・交通",
+       "titleRuby": "<ruby>立地<rt>りっち</rt></ruby><ruby>適正化<rt>てきせいか</rt></ruby><ruby>計画<rt>けいかく</rt></ruby>について",
+       "themeRuby": "まちづくり・<ruby>交通<rt>こうつう</rt></ruby>"
       },
       {
        "title": "真間川流域（国分川含む）の治水対策について",
-       "theme": "防災・災害"
+       "theme": "防災・災害",
+       "titleRuby": "<ruby>真間<rt>まま</rt></ruby><ruby>川流<rt>せんりゅう</rt></ruby><ruby>域<rt>いき</rt></ruby>（<ruby>国分<rt>こくぶん</rt></ruby><ruby>川<rt>かわ</rt></ruby><ruby>含む<rt>ふくむ</rt></ruby>）の<ruby>治水<rt>ちすい</rt></ruby><ruby>対策<rt>たいさく</rt></ruby>について",
+       "themeRuby": "<ruby>防災<rt>ぼうさい</rt></ruby>・<ruby>災害<rt>さいがい</rt></ruby>"
       }
      ],
      "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=34"
@@ -1549,11 +1747,15 @@
      "items": [
       {
        "title": "財政運営について",
-       "theme": "市政・財政・その他"
+       "theme": "市政・財政・その他",
+       "titleRuby": "<ruby>財政<rt>ざいせい</rt></ruby><ruby>運営<rt>うんえい</rt></ruby>について",
+       "themeRuby": "<ruby>市政<rt>しせい</rt></ruby>・<ruby>財政<rt>ざいせい</rt></ruby>・その<ruby>他<rt>ほか</rt></ruby>"
       },
       {
        "title": "八ケ崎地域の安全対策について",
-       "theme": "まちづくり・交通"
+       "theme": "まちづくり・交通",
+       "titleRuby": "<ruby>八<rt>はち</rt></ruby>ケ<ruby>崎<rt>さき</rt></ruby><ruby>地域<rt>ちいき</rt></ruby>の<ruby>安全対策<rt>あんぜんたいさく</rt></ruby>について",
+       "themeRuby": "まちづくり・<ruby>交通<rt>こうつう</rt></ruby>"
       }
      ],
      "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=36"
@@ -1566,11 +1768,15 @@
      "items": [
       {
        "title": "予防医療の推進について",
-       "theme": "医療・福祉・健康"
+       "theme": "医療・福祉・健康",
+       "titleRuby": "<ruby>予防医療<rt>よぼういりょう</rt></ruby>の<ruby>推進<rt>すいしん</rt></ruby>について",
+       "themeRuby": "<ruby>医療<rt>いりょう</rt></ruby>・<ruby>福祉<rt>ふくし</rt></ruby>・<ruby>健康<rt>けんこう</rt></ruby>"
       },
       {
        "title": "農業政策について",
-       "theme": "環境・農業"
+       "theme": "環境・農業",
+       "titleRuby": "<ruby>農業<rt>のうぎょう</rt></ruby><ruby>政策<rt>せいさく</rt></ruby>について",
+       "themeRuby": "<ruby>環境<rt>かんきょう</rt></ruby>・<ruby>農業<rt>のうぎょう</rt></ruby>"
       }
      ],
      "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=37"
@@ -1583,15 +1789,21 @@
      "items": [
       {
        "title": "令和８年８月千葉豪雨について",
-       "theme": "防災・災害"
+       "theme": "防災・災害",
+       "titleRuby": "<ruby>令和<rt>れいわ</rt></ruby>８<ruby>年<rt>ねん</rt></ruby>８<ruby>月<rt>がつ</rt></ruby><ruby>千葉<rt>ちば</rt></ruby><ruby>豪雨<rt>ごうう</rt></ruby>について",
+       "themeRuby": "<ruby>防災<rt>ぼうさい</rt></ruby>・<ruby>災害<rt>さいがい</rt></ruby>"
       },
       {
        "title": "こども誰でも通園制度について",
-       "theme": "教育・子育て"
+       "theme": "教育・子育て",
+       "titleRuby": "こども<ruby>誰<rt>だれ</rt></ruby>でも<ruby>通園<rt>つうえん</rt></ruby><ruby>制度<rt>せいど</rt></ruby>について",
+       "themeRuby": "<ruby>教育<rt>きょういく</rt></ruby>・<ruby>子育て<rt>こそだて</rt></ruby>"
       },
       {
        "title": "包括的性教育の導入について",
-       "theme": "教育・子育て"
+       "theme": "教育・子育て",
+       "titleRuby": "<ruby>包括的<rt>ほうかつてき</rt></ruby><ruby>性教育<rt>せいきょういく</rt></ruby>の<ruby>導入<rt>どうにゅう</rt></ruby>について",
+       "themeRuby": "<ruby>教育<rt>きょういく</rt></ruby>・<ruby>子育て<rt>こそだて</rt></ruby>"
       }
      ],
      "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=38"
@@ -1604,11 +1816,15 @@
      "items": [
       {
        "title": "学校教育の改善に向けて",
-       "theme": "教育・子育て"
+       "theme": "教育・子育て",
+       "titleRuby": "<ruby>学校教育<rt>がっこうきょういく</rt></ruby>の<ruby>改善<rt>かいぜん</rt></ruby>に<ruby>向け<rt>むけ</rt></ruby>て",
+       "themeRuby": "<ruby>教育<rt>きょういく</rt></ruby>・<ruby>子育て<rt>こそだて</rt></ruby>"
       },
       {
        "title": "町会・自治会等の集会所について",
-       "theme": "まちづくり・交通"
+       "theme": "まちづくり・交通",
+       "titleRuby": "<ruby>町会<rt>ちょうかい</rt></ruby>・<ruby>自治会<rt>じちかい</rt></ruby><ruby>等<rt>など</rt></ruby>の<ruby>集会所<rt>しゅうかいじょ</rt></ruby>について",
+       "themeRuby": "まちづくり・<ruby>交通<rt>こうつう</rt></ruby>"
       }
      ],
      "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=39"
@@ -1621,11 +1837,15 @@
      "items": [
       {
        "title": "災害避難所運営の仕組みづくりについて",
-       "theme": "防災・災害"
+       "theme": "防災・災害",
+       "titleRuby": "<ruby>災害<rt>さいがい</rt></ruby><ruby>避難所<rt>ひなんじょ</rt></ruby><ruby>運営<rt>うんえい</rt></ruby>の<ruby>仕組み<rt>しくみ</rt></ruby>づくりについて",
+       "themeRuby": "<ruby>防災<rt>ぼうさい</rt></ruby>・<ruby>災害<rt>さいがい</rt></ruby>"
       },
       {
        "title": "市道の管理と補修について",
-       "theme": "市政・財政・その他"
+       "theme": "市政・財政・その他",
+       "titleRuby": "<ruby>市道<rt>しどう</rt></ruby>の<ruby>管理<rt>かんり</rt></ruby>と<ruby>補修<rt>ほしゅう</rt></ruby>について",
+       "themeRuby": "<ruby>市政<rt>しせい</rt></ruby>・<ruby>財政<rt>ざいせい</rt></ruby>・その<ruby>他<rt>ほか</rt></ruby>"
       }
      ],
      "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=40"
@@ -1638,19 +1858,27 @@
      "items": [
       {
        "title": "令和８年８月千葉豪雨について",
-       "theme": "防災・災害"
+       "theme": "防災・災害",
+       "titleRuby": "<ruby>令和<rt>れいわ</rt></ruby>８<ruby>年<rt>ねん</rt></ruby>８<ruby>月<rt>がつ</rt></ruby><ruby>千葉<rt>ちば</rt></ruby><ruby>豪雨<rt>ごうう</rt></ruby>について",
+       "themeRuby": "<ruby>防災<rt>ぼうさい</rt></ruby>・<ruby>災害<rt>さいがい</rt></ruby>"
       },
       {
        "title": "病院事業について",
-       "theme": "医療・福祉・健康"
+       "theme": "医療・福祉・健康",
+       "titleRuby": "<ruby>病院<rt>びょういん</rt></ruby><ruby>事業<rt>じぎょう</rt></ruby>について",
+       "themeRuby": "<ruby>医療<rt>いりょう</rt></ruby>・<ruby>福祉<rt>ふくし</rt></ruby>・<ruby>健康<rt>けんこう</rt></ruby>"
       },
       {
        "title": "市民の健康について",
-       "theme": "医療・福祉・健康"
+       "theme": "医療・福祉・健康",
+       "titleRuby": "<ruby>市民<rt>しみん</rt></ruby>の<ruby>健康<rt>けんこう</rt></ruby>について",
+       "themeRuby": "<ruby>医療<rt>いりょう</rt></ruby>・<ruby>福祉<rt>ふくし</rt></ruby>・<ruby>健康<rt>けんこう</rt></ruby>"
       },
       {
        "title": "児童養護施設晴香園への支援について",
-       "theme": "教育・子育て"
+       "theme": "教育・子育て",
+       "titleRuby": "<ruby>児童<rt>じどう</rt></ruby><ruby>養護<rt>ようご</rt></ruby><ruby>施設<rt>しせつ</rt></ruby><ruby>晴香<rt>はるか</rt></ruby><ruby>園<rt>その</rt></ruby>への<ruby>支援<rt>しえん</rt></ruby>について",
+       "themeRuby": "<ruby>教育<rt>きょういく</rt></ruby>・<ruby>子育て<rt>こそだて</rt></ruby>"
       }
      ],
      "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=42"
@@ -1663,15 +1891,21 @@
      "items": [
       {
        "title": "公共施設再編整備について",
-       "theme": "まちづくり・交通"
+       "theme": "まちづくり・交通",
+       "titleRuby": "<ruby>公共施設<rt>こうきょうしせつ</rt></ruby><ruby>再編<rt>さいへん</rt></ruby><ruby>整備<rt>せいび</rt></ruby>について",
+       "themeRuby": "まちづくり・<ruby>交通<rt>こうつう</rt></ruby>"
       },
       {
        "title": "新松戸駅東側地区土地区画整理事業について",
-       "theme": "まちづくり・交通"
+       "theme": "まちづくり・交通",
+       "titleRuby": "<ruby>新松戸<rt>しんまつど</rt></ruby><ruby>駅<rt>えき</rt></ruby><ruby>東側<rt>ひがしがわ</rt></ruby><ruby>地区<rt>ちく</rt></ruby><ruby>土地<rt>とち</rt></ruby><ruby>区画<rt>くかく</rt></ruby><ruby>整理<rt>せいり</rt></ruby><ruby>事業<rt>じぎょう</rt></ruby>について",
+       "themeRuby": "まちづくり・<ruby>交通<rt>こうつう</rt></ruby>"
       },
       {
        "title": "松戸都市計画について",
-       "theme": "まちづくり・交通"
+       "theme": "まちづくり・交通",
+       "titleRuby": "<ruby>松戸<rt>まつど</rt></ruby><ruby>都市計画<rt>としけいかく</rt></ruby>について",
+       "themeRuby": "まちづくり・<ruby>交通<rt>こうつう</rt></ruby>"
       }
      ],
      "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=44"
@@ -1684,27 +1918,39 @@
      "items": [
       {
        "title": "指定避難所の整備について",
-       "theme": "防災・災害"
+       "theme": "防災・災害",
+       "titleRuby": "<ruby>指定<rt>してい</rt></ruby><ruby>避難所<rt>ひなんじょ</rt></ruby>の<ruby>整備<rt>せいび</rt></ruby>について",
+       "themeRuby": "<ruby>防災<rt>ぼうさい</rt></ruby>・<ruby>災害<rt>さいがい</rt></ruby>"
       },
       {
        "title": "豪雨災害の対策について",
-       "theme": "防災・災害"
+       "theme": "防災・災害",
+       "titleRuby": "<ruby>豪雨<rt>ごうう</rt></ruby><ruby>災害<rt>さいがい</rt></ruby>の<ruby>対策<rt>たいさく</rt></ruby>について",
+       "themeRuby": "<ruby>防災<rt>ぼうさい</rt></ruby>・<ruby>災害<rt>さいがい</rt></ruby>"
       },
       {
        "title": "東松戸病院の跡地について",
-       "theme": "医療・福祉・健康"
+       "theme": "医療・福祉・健康",
+       "titleRuby": "<ruby>東<rt>ひがし</rt></ruby><ruby>松戸<rt>まつど</rt></ruby><ruby>病院<rt>びょういん</rt></ruby>の<ruby>跡地<rt>あとち</rt></ruby>について",
+       "themeRuby": "<ruby>医療<rt>いりょう</rt></ruby>・<ruby>福祉<rt>ふくし</rt></ruby>・<ruby>健康<rt>けんこう</rt></ruby>"
       },
       {
        "title": "「開発逃れ」対策について",
-       "theme": "市政・財政・その他"
+       "theme": "市政・財政・その他",
+       "titleRuby": "「<ruby>開発<rt>かいはつ</rt></ruby><ruby>逃れ<rt>のがれ</rt></ruby>」<ruby>対策<rt>たいさく</rt></ruby>について",
+       "themeRuby": "<ruby>市政<rt>しせい</rt></ruby>・<ruby>財政<rt>ざいせい</rt></ruby>・その<ruby>他<rt>ほか</rt></ruby>"
       },
       {
        "title": "国民健康保険料について",
-       "theme": "医療・福祉・健康"
+       "theme": "医療・福祉・健康",
+       "titleRuby": "<ruby>国民健康保険<rt>こくみんけんこうほけん</rt></ruby><ruby>料<rt>りょう</rt></ruby>について",
+       "themeRuby": "<ruby>医療<rt>いりょう</rt></ruby>・<ruby>福祉<rt>ふくし</rt></ruby>・<ruby>健康<rt>けんこう</rt></ruby>"
       },
       {
        "title": "受益者負担のあり方について",
-       "theme": "市政・財政・その他"
+       "theme": "市政・財政・その他",
+       "titleRuby": "<ruby>受益者負担<rt>じゅえきしゃふたん</rt></ruby>のあり<ruby>方<rt>ほう</rt></ruby>について",
+       "themeRuby": "<ruby>市政<rt>しせい</rt></ruby>・<ruby>財政<rt>ざいせい</rt></ruby>・その<ruby>他<rt>ほか</rt></ruby>"
       }
      ],
      "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=45"
@@ -1717,15 +1963,21 @@
      "items": [
       {
        "title": "歳入増加と市民サービス向上の施策について",
-       "theme": "市政・財政・その他"
+       "theme": "市政・財政・その他",
+       "titleRuby": "<ruby>歳入<rt>さいにゅう</rt></ruby><ruby>増加<rt>ぞうか</rt></ruby>と<ruby>市民<rt>しみん</rt></ruby>サービス<ruby>向上<rt>こうじょう</rt></ruby>の<ruby>施策<rt>しさく</rt></ruby>について",
+       "themeRuby": "<ruby>市政<rt>しせい</rt></ruby>・<ruby>財政<rt>ざいせい</rt></ruby>・その<ruby>他<rt>ほか</rt></ruby>"
       },
       {
        "title": "ごみ収集事業について",
-       "theme": "環境・農業"
+       "theme": "環境・農業",
+       "titleRuby": "ごみ<ruby>収集<rt>しゅうしゅう</rt></ruby><ruby>事業<rt>じぎょう</rt></ruby>について",
+       "themeRuby": "<ruby>環境<rt>かんきょう</rt></ruby>・<ruby>農業<rt>のうぎょう</rt></ruby>"
       },
       {
        "title": "新松戸地区のまちづくりについて",
-       "theme": "まちづくり・交通"
+       "theme": "まちづくり・交通",
+       "titleRuby": "<ruby>新松戸<rt>しんまつど</rt></ruby><ruby>地区<rt>ちく</rt></ruby>のまちづくりについて",
+       "themeRuby": "まちづくり・<ruby>交通<rt>こうつう</rt></ruby>"
       }
      ],
      "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=47"
@@ -1738,11 +1990,15 @@
      "items": [
       {
        "title": "都市基盤の再構築について",
-       "theme": "市政・財政・その他"
+       "theme": "市政・財政・その他",
+       "titleRuby": "<ruby>都市<rt>とし</rt></ruby><ruby>基盤<rt>きばん</rt></ruby>の<ruby>再構築<rt>さいこうちく</rt></ruby>について",
+       "themeRuby": "<ruby>市政<rt>しせい</rt></ruby>・<ruby>財政<rt>ざいせい</rt></ruby>・その<ruby>他<rt>ほか</rt></ruby>"
       },
       {
        "title": "教育格差の是正について",
-       "theme": "教育・子育て"
+       "theme": "教育・子育て",
+       "titleRuby": "<ruby>教育<rt>きょういく</rt></ruby><ruby>格差<rt>かくさ</rt></ruby>の<ruby>是正<rt>ぜせい</rt></ruby>について",
+       "themeRuby": "<ruby>教育<rt>きょういく</rt></ruby>・<ruby>子育て<rt>こそだて</rt></ruby>"
       }
      ],
      "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=48"
@@ -1755,15 +2011,21 @@
      "items": [
       {
        "title": "市長の政治姿勢について",
-       "theme": "市政・財政・その他"
+       "theme": "市政・財政・その他",
+       "titleRuby": "<ruby>市長<rt>しちょう</rt></ruby>の<ruby>政治<rt>せいじ</rt></ruby><ruby>姿勢<rt>しせい</rt></ruby>について",
+       "themeRuby": "<ruby>市政<rt>しせい</rt></ruby>・<ruby>財政<rt>ざいせい</rt></ruby>・その<ruby>他<rt>ほか</rt></ruby>"
       },
       {
        "title": "教育について",
-       "theme": "教育・子育て"
+       "theme": "教育・子育て",
+       "titleRuby": "<ruby>教育<rt>きょういく</rt></ruby>について",
+       "themeRuby": "<ruby>教育<rt>きょういく</rt></ruby>・<ruby>子育て<rt>こそだて</rt></ruby>"
       },
       {
        "title": "災害対応について",
-       "theme": "防災・災害"
+       "theme": "防災・災害",
+       "titleRuby": "<ruby>災害<rt>さいがい</rt></ruby><ruby>対応<rt>たいおう</rt></ruby>について",
+       "themeRuby": "<ruby>防災<rt>ぼうさい</rt></ruby>・<ruby>災害<rt>さいがい</rt></ruby>"
       }
      ],
      "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=49"
@@ -1776,15 +2038,21 @@
      "items": [
       {
        "title": "地域コミュニティの持続可能性を支える地域と行政の役割分担について",
-       "theme": "まちづくり・交通"
+       "theme": "まちづくり・交通",
+       "titleRuby": "<ruby>地域<rt>ちいき</rt></ruby>コミュニティの<ruby>持続<rt>じぞく</rt></ruby><ruby>可能性<rt>かのうせい</rt></ruby>を<ruby>支え<rt>ささえ</rt></ruby>る<ruby>地域<rt>ちいき</rt></ruby>と<ruby>行政<rt>ぎょうせい</rt></ruby>の<ruby>役割分担<rt>やくわりぶんたん</rt></ruby>について",
+       "themeRuby": "まちづくり・<ruby>交通<rt>こうつう</rt></ruby>"
       },
       {
        "title": "学校給食の提供停止に伴う対応について",
-       "theme": "教育・子育て"
+       "theme": "教育・子育て",
+       "titleRuby": "<ruby>学校給食<rt>がっこうきゅうしょく</rt></ruby>の<ruby>提供<rt>ていきょう</rt></ruby><ruby>停止<rt>ていし</rt></ruby>に<ruby>伴う<rt>ともなう</rt></ruby><ruby>対応<rt>たいおう</rt></ruby>について",
+       "themeRuby": "<ruby>教育<rt>きょういく</rt></ruby>・<ruby>子育て<rt>こそだて</rt></ruby>"
       },
       {
        "title": "学校・教師が担う業務の整理について",
-       "theme": "教育・子育て"
+       "theme": "教育・子育て",
+       "titleRuby": "<ruby>学校<rt>がっこう</rt></ruby>・<ruby>教師<rt>きょうし</rt></ruby>が<ruby>担う<rt>になう</rt></ruby><ruby>業務<rt>ぎょうむ</rt></ruby>の<ruby>整理<rt>せいり</rt></ruby>について",
+       "themeRuby": "<ruby>教育<rt>きょういく</rt></ruby>・<ruby>子育て<rt>こそだて</rt></ruby>"
       }
      ],
      "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=50"
@@ -1797,19 +2065,27 @@
      "items": [
       {
        "title": "ＮＨＫの受信契約について",
-       "theme": "市政・財政・その他"
+       "theme": "市政・財政・その他",
+       "titleRuby": "ＮＨＫの<ruby>受信<rt>じゅしん</rt></ruby><ruby>契約<rt>けいやく</rt></ruby>について",
+       "themeRuby": "<ruby>市政<rt>しせい</rt></ruby>・<ruby>財政<rt>ざいせい</rt></ruby>・その<ruby>他<rt>ほか</rt></ruby>"
       },
       {
        "title": "更なるＤＸの推進について",
-       "theme": "市政・財政・その他"
+       "theme": "市政・財政・その他",
+       "titleRuby": "<ruby>更な<rt>さらな</rt></ruby>るＤＸの<ruby>推進<rt>すいしん</rt></ruby>について",
+       "themeRuby": "<ruby>市政<rt>しせい</rt></ruby>・<ruby>財政<rt>ざいせい</rt></ruby>・その<ruby>他<rt>ほか</rt></ruby>"
       },
       {
        "title": "若者が相談しやすい環境づくりについて",
-       "theme": "市政・財政・その他"
+       "theme": "市政・財政・その他",
+       "titleRuby": "<ruby>若者<rt>わかもの</rt></ruby>が<ruby>相談<rt>そうだん</rt></ruby>しやすい<ruby>環境<rt>かんきょう</rt></ruby>づくりについて",
+       "themeRuby": "<ruby>市政<rt>しせい</rt></ruby>・<ruby>財政<rt>ざいせい</rt></ruby>・その<ruby>他<rt>ほか</rt></ruby>"
       },
       {
        "title": "子育て政策について",
-       "theme": "教育・子育て"
+       "theme": "教育・子育て",
+       "titleRuby": "<ruby>子育て<rt>こそだて</rt></ruby><ruby>政策<rt>せいさく</rt></ruby>について",
+       "themeRuby": "<ruby>教育<rt>きょういく</rt></ruby>・<ruby>子育て<rt>こそだて</rt></ruby>"
       }
      ],
      "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=52"
@@ -1822,15 +2098,21 @@
      "items": [
       {
        "title": "「秩序ある共生」について",
-       "theme": "市政・財政・その他"
+       "theme": "市政・財政・その他",
+       "titleRuby": "「<ruby>秩序<rt>ちつじょ</rt></ruby>ある<ruby>共生<rt>きょうせい</rt></ruby>」について",
+       "themeRuby": "<ruby>市政<rt>しせい</rt></ruby>・<ruby>財政<rt>ざいせい</rt></ruby>・その<ruby>他<rt>ほか</rt></ruby>"
       },
       {
        "title": "学校教育について",
-       "theme": "教育・子育て"
+       "theme": "教育・子育て",
+       "titleRuby": "<ruby>学校教育<rt>がっこうきょういく</rt></ruby>について",
+       "themeRuby": "<ruby>教育<rt>きょういく</rt></ruby>・<ruby>子育て<rt>こそだて</rt></ruby>"
       },
       {
        "title": "町会・自治会等について",
-       "theme": "まちづくり・交通"
+       "theme": "まちづくり・交通",
+       "titleRuby": "<ruby>町会<rt>ちょうかい</rt></ruby>・<ruby>自治会<rt>じちかい</rt></ruby><ruby>等<rt>など</rt></ruby>について",
+       "themeRuby": "まちづくり・<ruby>交通<rt>こうつう</rt></ruby>"
       }
      ],
      "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=53"
@@ -1843,7 +2125,9 @@
      "items": [
       {
        "title": "公共事業の経費縮減について",
-       "theme": "市政・財政・その他"
+       "theme": "市政・財政・その他",
+       "titleRuby": "<ruby>公共事業<rt>こうきょうじぎょう</rt></ruby>の<ruby>経費<rt>けいひ</rt></ruby><ruby>縮減<rt>しゅくげん</rt></ruby>について",
+       "themeRuby": "<ruby>市政<rt>しせい</rt></ruby>・<ruby>財政<rt>ざいせい</rt></ruby>・その<ruby>他<rt>ほか</rt></ruby>"
       }
      ],
      "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=54"

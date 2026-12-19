@@ -138,10 +138,12 @@ function render() {
     ul.style.cssText = "margin:0;padding-left:1.2em;line-height:1.9;font-size:15px;";
     for (const item of q.items) {
       const li = document.createElement("li");
-      li.textContent = item.title + " ";
+      if (ruby && item.titleRuby) { li.innerHTML = item.titleRuby + " "; }
+      else { li.textContent = item.title + " "; }
       const tag = document.createElement("span");
       tag.className = "tag";
-      tag.textContent = item.theme;
+      if (ruby && item.themeRuby) { tag.innerHTML = item.themeRuby; }
+      else { tag.textContent = item.theme; }
       li.appendChild(tag);
       ul.appendChild(li);
     }
