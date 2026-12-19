@@ -87,7 +87,7 @@
       </div>
       <div class="switches">
         <button id="btn-ruby" type="button" aria-pressed="false" aria-label="ふりがなを切り替える"><span>ふりがな</span><span class="knob" aria-hidden="true"></span></button>
-        <button id="mode-switch" type="button" aria-pressed="false" aria-label="解説の詳しさを切り替える"><span id="mode-label">やさしく</span><span class="knob" aria-hidden="true"></span></button>
+        <button id="mode-switch" type="button" aria-pressed="true" aria-label="解説の詳しさを切り替える"><span id="mode-label">やさしく</span><span class="knob" aria-hidden="true"></span></button>
       </div>
     </div>
     <nav class="head-nav" aria-label="ガイド">
@@ -252,7 +252,7 @@ function render() {
   }
 }
 
-document.getElementById("mode-switch").setAttribute("aria-pressed", String(mode === "detail"));
+document.getElementById("mode-switch").setAttribute("aria-pressed", String(mode === "easy"));
   document.getElementById("mode-label").textContent = mode === "detail" ? "くわしく" : "やさしく";
   const rubyBtn = document.getElementById("btn-ruby");
   rubyBtn.setAttribute("aria-pressed", String(ruby));
