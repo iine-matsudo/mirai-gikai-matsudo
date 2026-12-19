@@ -54,7 +54,8 @@
   },
   {
    "date": "2026-12-19",
-   "text": "ふりがなボタンを右上に移し、対象を全ての漢字に広げた。"
+   "text": "ふりがなボタンを右上に移し、対象を全ての漢字に広げた。",
+   "textRuby": "ふりがなボタンを<ruby>右上<rt>みぎうえ</rt></ruby>に<ruby>移し<rt>うつし</rt></ruby>、<ruby>対象<rt>たいしょう</rt></ruby>を<ruby>全て<rt>すべて</rt></ruby>の<ruby>漢字<rt>かんじ</rt></ruby>に<ruby>広げ<rt>ひろげ</rt></ruby>た。"
   }
  ],
  "sessions": [
