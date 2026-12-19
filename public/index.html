@@ -33,7 +33,14 @@
   button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible { outline:3px solid #f59e0b; outline-offset:2px; }
   .bill { background:var(--card); border-radius:12px; padding:16px; margin-bottom:12px; box-shadow:0 1px 3px rgba(0,0,0,.08); }
   .bill h2 { margin:0 0 6px; font-size:17px; line-height:1.5; }
-  .badge { display:inline-block; font-size:12px; background:#fef3c7; color:#92400e; border-radius:999px; padding:2px 10px; margin:0 6px 8px 0; }
+  .badge { display:inline-block; font-size:12px; font-weight:700; background:#fef3c7; color:#92400e; border-radius:999px; padding:3px 12px; margin:0 6px 8px 0; }
+  .badge.ok { background:#0f766e; color:#fff; }
+  .badge.ng { background:#b91c1c; color:#fff; }
+  .badge.wait { background:#f59e0b; color:#fff; }
+  #now-status { max-width:760px; margin:12px auto 0; padding:0 16px; }
+  #now-status .box { background:#fff; border:1px solid #d1d5db; border-left:6px solid var(--main); border-radius:10px; padding:12px 16px; display:flex; flex-wrap:wrap; gap:6px 14px; align-items:baseline; }
+  #now-status .big { font-size:18px; font-weight:700; }
+  #now-status .sub { font-size:13px; color:var(--muted); }
   .tag { display:inline-block; font-size:12px; background:#ecfdf5; color:#065f46; border-radius:999px; padding:2px 10px; margin:0 4px 8px 0; }
   .bill p { margin:0; line-height:1.9; font-size:15px; }
   .source { margin-top:10px; font-size:13px; }
@@ -58,6 +65,7 @@
   <p id="session"><span class="rt" data-plain="読み込み中…" data-ruby="&lt;ruby&gt;読み&lt;rt&gt;よみ&lt;/rt&gt;&lt;/ruby&gt;&lt;ruby&gt;込み&lt;rt&gt;こみ&lt;/rt&gt;&lt;/ruby&gt;&lt;ruby&gt;中&lt;rt&gt;なか&lt;/rt&gt;&lt;/ruby&gt;…">読み込み中…</span></p>
   <p style="margin-top:6px;"><a href="/about.html" style="color:#fff;"><span class="rt" data-plain="このサイトについて・使い方" data-ruby="このサイトについて・&lt;ruby&gt;使い方&lt;rt&gt;つかいかた&lt;/rt&gt;&lt;/ruby&gt;">このサイトについて・使い方</span></a>　<a href="/shikumi.html" style="color:#fff;"><span class="rt" data-plain="市議会のしくみ" data-ruby="&lt;ruby&gt;市&lt;rt&gt;し&lt;/rt&gt;&lt;/ruby&gt;&lt;ruby&gt;議会&lt;rt&gt;ぎかい&lt;/rt&gt;&lt;/ruby&gt;のしくみ">市議会のしくみ</span></a>　<a href="/seigan.html" style="color:#fff;"><span class="rt" data-plain="請願・陳情ガイド" data-ruby="&lt;ruby&gt;請願&lt;rt&gt;せいがん&lt;/rt&gt;&lt;/ruby&gt;・&lt;ruby&gt;陳情&lt;rt&gt;ちんじょう&lt;/rt&gt;&lt;/ruby&gt;ガイド">請願・陳情ガイド</span></a></p>
 </header>
+<div id="now-status" aria-live="polite"></div>
 <main>
   <div class="controls">
     <label for="session-select"><span class="rt" data-plain="会期" data-ruby="&lt;ruby&gt;会期&lt;rt&gt;かいき&lt;/rt&gt;&lt;/ruby&gt;">会期</span></label>
@@ -120,7 +128,11 @@ function renderFilters() {
       const src = view === "questions"
         ? (session.questions||[]).flatMap(q=>q.items).find(i=>i.theme===c)
         : session.bills.find(b=>b.category===c);
-      btn.innerHTML = src ? (src.themeRuby || src.categoryRuby) : c;
+      const count = view === "questions"
+        ? (session.questions || []).reduce((n,q)=>n+q.items.filter(i=>c==="すべて"||i.theme===c).length,0)
+        : session.bills.filter(b=>c==="すべて"||b.category===c).length;
+      const label = src ? (src.themeRuby || src.categoryRuby) : c;
+      btn.innerHTML = label + " " + count;
     } else { btn.textContent = c; }
     btn.setAttribute("aria-pressed", String(c === category));
     btn.addEventListener("click", () => { category = c; render(); });
@@ -128,6 +140,27 @@ function renderFilters() {
   }
 }
 
+function renderNowStatus(sessions) {
+  const today = new Date(); today.setHours(0,0,0,0);
+  const parse = s => { const m = s.period.match(/(\d{4}-\d{2}-\d{2})〜(\d{4}-\d{2}-\d{2})/); return m ? [new Date(m[1]+"T00:00:00"), new Date(m[2]+"T00:00:00")] : null; };
+  const fmt = d => (d.getMonth()+1) + "/" + d.getDate();
+  const cur = sessions.find(s => { const p = parse(s); return p && today >= p[0] && today <= p[1]; });
+  const next = { label: "令和9年3月定例会", start: new Date("2027-02-22T00:00:00"), end: new Date("2027-03-24T00:00:00") };
+  let big, sub;
+  if (cur) {
+    const p = parse(cur);
+    big = "本日は会期中";
+    sub = cur.label + "（" + fmt(p[0]) + "〜" + fmt(p[1]) + "）" + (cur.voteDate ? "・採決は" + fmt(new Date(cur.voteDate+"T00:00:00")) + "予定" : "");
+  } else if (today < next.start) {
+    big = "本日は閉会中";
+    sub = "次は" + next.label + "（" + fmt(next.start) + "〜" + fmt(next.end) + "）";
+  } else {
+    big = "本日は閉会中";
+    sub = "次の定例会の日程は公式ページでご確認ください";
+  }
+  document.getElementById("now-status").innerHTML =
+    '<div class="box"><span class="big">' + big + '</span><span class="sub">' + sub + '</span></div>';
+}
 function render() {
   document.querySelectorAll('.rt').forEach(e => { e.innerHTML = ruby ? e.dataset.ruby : e.dataset.plain; });
   if (window.__renderSessionButtons) window.__renderSessionButtons();
@@ -217,8 +250,12 @@ document.getElementById("btn-easy").setAttribute("aria-pressed", String(mode ===
         </div>
         <div class="answer" hidden></div>
       </div>`;
-    if (ruby && bill.statusRuby) { el.querySelector(".badge").innerHTML = bill.statusRuby; }
-    else { el.querySelector(".badge").textContent = bill.status; }
+    const badge = el.querySelector(".badge");
+    if (ruby && bill.statusRuby) { badge.innerHTML = bill.statusRuby; }
+    else { badge.textContent = bill.status; }
+    badge.classList.toggle("ok", /可決|同意|認定|承認|採択/.test(bill.status));
+    badge.classList.toggle("ng", /否決|不採択/.test(bill.status));
+    badge.classList.toggle("wait", /審議中|予定/.test(bill.status));
     const tags = el.querySelector(".tags");
     (bill.tags || []).forEach((t, ti) => {
       const s = document.createElement("span");
@@ -347,6 +384,7 @@ fetch("bills.json").then(r => r.json()).then(d => {
     render();
   });
   session = d.sessions[0];
+  renderNowStatus(d.sessions);
   document.getElementById("source").href = session.sourceUrl;
   document.getElementById("result").href = session.resultUrl;
   window.__checked = d.sourceChecked;
