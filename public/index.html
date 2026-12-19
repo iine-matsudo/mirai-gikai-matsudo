@@ -63,6 +63,10 @@
       <button id="btn-easy" aria-pressed="true">やさしく</button>
       <button id="btn-detail" aria-pressed="false">くわしく</button>
     </div>
+    <div class="toggle" role="group" aria-label="表示の切り替え" style="flex:none;">
+      <button id="btn-view-bills" aria-pressed="true">議案</button>
+      <button id="btn-view-questions" aria-pressed="false">一般質問</button>
+    </div>
     <button id="btn-ruby" aria-pressed="false" style="padding:10px 14px;min-height:44px;border:1px solid var(--main);border-radius:8px;background:#fff;color:var(--main-dark);font-size:15px;cursor:pointer;">ふりがな</button>
   </div>
   <div class="filters" id="filters" role="group" aria-label="分野で絞り込む"></div>
@@ -83,11 +87,16 @@
 <script>
 let mode = "easy";
 let ruby = false;
+let view = 'bills';
 let category = "すべて";
 let data = null;
 let session = null;
 
 function categories() {
+  if (view === "questions") {
+    const themes = (session.questions || []).flatMap(q => q.items.map(i => i.theme));
+    return ["すべて", ...new Set(themes)];
+  }
   return ["すべて", ...new Set(session.bills.map(b => b.category))];
 }
 
@@ -105,13 +114,59 @@ function renderFilters() {
 }
 
 function render() {
-  document.getElementById("btn-easy").setAttribute("aria-pressed", String(mode === "easy"));
+  function renderQuestions() {
+  const qs = session.questions || [];
+  const shown = qs.map(q => ({...q, items: q.items.filter(i => category === "すべて" || i.theme === category)}))
+                  .filter(q => q.items.length);
+  const total = shown.reduce((n, q) => n + q.items.length, 0);
+  document.getElementById("session").textContent =
+    `${session.label}（${session.period}）の一般質問 ${shown.length}人・${total}項目を表示中（答弁要約は未掲載）`;
+  const wrap = document.getElementById("bills");
+  wrap.innerHTML = "";
+  if (!qs.length) {
+    wrap.innerHTML = '<section class="bill"><p>この会期の一般質問はまだ掲載していません。</p></section>';
+    return;
+  }
+  for (const q of shown) {
+    const el = document.createElement("section");
+    el.className = "bill";
+    const h2 = document.createElement("h2");
+    h2.textContent = `${q.name}（${q.party}）`;
+    el.appendChild(h2);
+    const ul = document.createElement("ul");
+    ul.style.cssText = "margin:0;padding-left:1.2em;line-height:1.9;font-size:15px;";
+    for (const item of q.items) {
+      const li = document.createElement("li");
+      li.textContent = item.title + " ";
+      const tag = document.createElement("span");
+      tag.className = "tag";
+      tag.textContent = item.theme;
+      li.appendChild(tag);
+      ul.appendChild(li);
+    }
+    el.appendChild(ul);
+    const src = document.createElement("div");
+    src.className = "source";
+    src.append("原典: ");
+    const a = document.createElement("a");
+    a.href = q.sourceUrl; a.target = "_blank"; a.rel = "noopener";
+    a.textContent = `一般質問通告一覧PDF ${q.page}頁`;
+    src.appendChild(a);
+    el.appendChild(src);
+    wrap.appendChild(el);
+  }
+}
+
+document.getElementById("btn-easy").setAttribute("aria-pressed", String(mode === "easy"));
   document.getElementById("btn-detail").setAttribute("aria-pressed", String(mode === "detail"));
   const rubyBtn = document.getElementById("btn-ruby");
   rubyBtn.setAttribute("aria-pressed", String(ruby));
   rubyBtn.style.background = ruby ? "var(--main)" : "#fff";
   rubyBtn.style.color = ruby ? "#fff" : "var(--main-dark)";
   renderFilters();
+  document.getElementById("btn-view-bills").setAttribute("aria-pressed", String(view === "bills"));
+  document.getElementById("btn-view-questions").setAttribute("aria-pressed", String(view === "questions"));
+  if (view === "questions") { renderQuestions(); return; }
   const bills = session.bills.filter(b => category === "すべて" || b.category === category);
   document.getElementById("session").textContent =
     `${session.label}（${session.period}）の議案 ${bills.length}件を表示中`;
@@ -193,6 +248,8 @@ function render() {
 
 document.getElementById("btn-easy").addEventListener("click", () => { mode = "easy"; render(); });
 document.getElementById("btn-detail").addEventListener("click", () => { mode = "detail"; render(); });
+document.getElementById("btn-view-bills").addEventListener("click", () => { view = "bills"; category = "すべて"; render(); });
+document.getElementById("btn-view-questions").addEventListener("click", () => { view = "questions"; category = "すべて"; render(); });
 document.getElementById("btn-ruby").addEventListener("click", () => { ruby = !ruby; render(); });
 
 fetch("bills.json").then(r => r.json()).then(d => {
@@ -208,6 +265,8 @@ fetch("bills.json").then(r => r.json()).then(d => {
   select.addEventListener("change", () => {
     session = d.sessions.find(s => s.id === select.value) || d.sessions[0];
     category = "すべて";
+    if (!session.bills.length && (session.questions || []).length) view = "questions";
+    else if (view === "questions" && !(session.questions || []).length) view = "bills";
     document.getElementById("source").href = session.sourceUrl;
     document.getElementById("result").href = session.resultUrl;
     render();

@@ -9,6 +9,10 @@
   {
    "date": "2026-12-19",
    "text": "ふりがな表示の切り替えを追加。"
+  },
+  {
+   "date": "2026-12-19",
+   "text": "令和8年9月定例会の一般質問テーマ一覧（38人・140項目）を試作追加。"
   }
  ],
  "sessions": [
@@ -388,6 +392,919 @@
      "titleRuby": "<ruby>人権<rt>じんけん</rt></ruby><ruby>擁護<rt>ようご</rt></ruby><ruby>委員<rt>いいん</rt></ruby><ruby>候補者<rt>こうほしゃ</rt></ruby>の<ruby>推薦<rt>すいせん</rt></ruby>",
      "easyRuby": "<ruby>地域<rt>ちいき</rt></ruby>で<ruby>人権<rt>じんけん</rt></ruby><ruby>相談<rt>そうだん</rt></ruby>などを<ruby>行う<rt>おこなう</rt></ruby><ruby>人権<rt>じんけん</rt></ruby><ruby>擁護<rt>ようご</rt></ruby><ruby>委員<rt>いいん</rt></ruby>の<ruby>候補者<rt>こうほしゃ</rt></ruby>を<ruby>推薦<rt>すいせん</rt></ruby>する<ruby>人事<rt>じんじ</rt></ruby><ruby>案件<rt>あんけん</rt></ruby>です。",
      "detailRuby": "<ruby>人権<rt>じんけん</rt></ruby><ruby>擁護<rt>ようご</rt></ruby><ruby>委員<rt>いいん</rt></ruby><ruby>候補者<rt>こうほしゃ</rt></ruby>の<ruby>推薦<rt>すいせん</rt></ruby>について<ruby>議会<rt>ぎかい</rt></ruby>の<ruby>同意<rt>どうい</rt></ruby>を<ruby>求め<rt>もとめ</rt></ruby>るもの。<ruby>議案<rt>ぎあん</rt></ruby><ruby>全文<rt>ぜんぶん</rt></ruby>は<ruby>個人情報<rt>こじんじょうほう</rt></ruby><ruby>配慮<rt>はいりょ</rt></ruby>のため<ruby>市<rt>し</rt></ruby>サイト<ruby>未掲載<rt>みけいさい</rt></ruby>のため、ここでは<ruby>氏名<rt>しめい</rt></ruby><ruby>等<rt>など</rt></ruby>は<ruby>扱わ<rt>あつかわ</rt></ruby>ない。"
+    }
+   ]
+  },
+  {
+   "id": "2026-09",
+   "label": "令和8年9月定例会",
+   "period": "2026年9月",
+   "voteDate": "",
+   "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.html",
+   "resultUrl": "https://www.city.matsudo.chiba.jp/gikai/kaigi_kekka/shingikekka.html",
+   "bills": [],
+   "questions": [
+    {
+     "order": 1,
+     "name": "広瀬優斗",
+     "party": "松戸志政会",
+     "page": 1,
+     "items": [
+      {
+       "title": "外国人住民における国民健康保険料・住民税の滞納について",
+       "theme": "医療・福祉・健康"
+      },
+      {
+       "title": "学校環境について",
+       "theme": "教育・子育て"
+      },
+      {
+       "title": "五香・常盤平地域のまちづくりについて",
+       "theme": "まちづくり・交通"
+      }
+     ],
+     "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=3"
+    },
+    {
+     "order": 2,
+     "name": "鈴木大介",
+     "party": "松戸志政会",
+     "page": 2,
+     "items": [
+      {
+       "title": "過度な形式主義・明文化による学校現場およびＰＴＡ運営への影響と、行政の支援のあり方について",
+       "theme": "教育・子育て"
+      },
+      {
+       "title": "秩序ある共生社会の実現について",
+       "theme": "市政・財政・その他"
+      }
+     ],
+     "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=4"
+    },
+    {
+     "order": 3,
+     "name": "鴈野聡",
+     "party": "無所属",
+     "page": 3,
+     "items": [
+      {
+       "title": "松戸市病院事業の経営について和",
+       "theme": "医療・福祉・健康"
+      },
+      {
+       "title": "一般住宅の耐震化について",
+       "theme": "防災・災害"
+      },
+      {
+       "title": "常盤平団地の再開発について",
+       "theme": "まちづくり・交通"
+      }
+     ],
+     "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=5"
+    },
+    {
+     "order": 4,
+     "name": "芦田満春",
+     "party": "公明党",
+     "page": 4,
+     "items": [
+      {
+       "title": "小中学生への充実した体験活動について",
+       "theme": "市政・財政・その他"
+      },
+      {
+       "title": "小中学校の校舎における火災対策について",
+       "theme": "教育・子育て"
+      },
+      {
+       "title": "高齢者が安心して暮らせる仕組みについて",
+       "theme": "医療・福祉・健康"
+      },
+      {
+       "title": "生活保護について",
+       "theme": "医療・福祉・健康"
+      },
+      {
+       "title": "仮庁舎のバリアフリーについて",
+       "theme": "まちづくり・交通"
+      },
+      {
+       "title": "新規就農について",
+       "theme": "環境・農業"
+      }
+     ],
+     "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=6"
+    },
+    {
+     "order": 5,
+     "name": "鈴木智明",
+     "party": "公明党",
+     "page": 6,
+     "items": [
+      {
+       "title": "令和８年８月千葉豪雨の教訓について",
+       "theme": "防災・災害"
+      },
+      {
+       "title": "医療ＤＸの推進について",
+       "theme": "医療・福祉・健康"
+      },
+      {
+       "title": "市内公園の環境整備について",
+       "theme": "まちづくり・交通"
+      },
+      {
+       "title": "ゾーン３０の拡充について",
+       "theme": "まちづくり・交通"
+      }
+     ],
+     "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=8"
+    },
+    {
+     "order": 6,
+     "name": "岡本優子",
+     "party": "清風まつど",
+     "page": 8,
+     "items": [
+      {
+       "title": "民間事業者との終活連携協定における本市の見解と今後の運用について",
+       "theme": "医療・福祉・健康"
+      },
+      {
+       "title": "死後事務サービス支援制度の安全性と制度設計の妥当性について",
+       "theme": "医療・福祉・健康"
+      },
+      {
+       "title": "建築行政等における適正な対応について",
+       "theme": "市政・財政・その他"
+      },
+      {
+       "title": "災害時における罹災証明書・罹災届出証明書発行の迅速化と不正防止対策について",
+       "theme": "防災・災害"
+      },
+      {
+       "title": "個人情報保護の在り方について",
+       "theme": "市政・財政・その他"
+      },
+      {
+       "title": "人と動物が共生できる、豊かで優しいまちづくりについて",
+       "theme": "環境・農業"
+      }
+     ],
+     "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=10"
+    },
+    {
+     "order": 7,
+     "name": "岩瀬麻理",
+     "party": "公明党",
+     "page": 11,
+     "items": [
+      {
+       "title": "アンダーパス冠水対策について",
+       "theme": "防災・災害"
+      },
+      {
+       "title": "新松戸庭球場の整備について",
+       "theme": "スポーツ・文化"
+      },
+      {
+       "title": "リンパ浮腫対策について",
+       "theme": "医療・福祉・健康"
+      },
+      {
+       "title": "水辺の拠点事業について",
+       "theme": "環境・農業"
+      },
+      {
+       "title": "こども性暴力防止法（日本版ＤＢＳ）について",
+       "theme": "教育・子育て"
+      }
+     ],
+     "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=13"
+    },
+    {
+     "order": 8,
+     "name": "高橋伸之",
+     "party": "公明党",
+     "page": 13,
+     "items": [
+      {
+       "title": "物価高対策について",
+       "theme": "市政・財政・その他"
+      },
+      {
+       "title": "災害に強いまちづくりについて",
+       "theme": "防災・災害"
+      },
+      {
+       "title": "学校教育について",
+       "theme": "教育・子育て"
+      },
+      {
+       "title": "高齢者の移動手段について",
+       "theme": "医療・福祉・健康"
+      },
+      {
+       "title": "歳入確保策について",
+       "theme": "市政・財政・その他"
+      }
+     ],
+     "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=15"
+    },
+    {
+     "order": 9,
+     "name": "西田善昭",
+     "party": "松戸志政会",
+     "page": 14,
+     "items": [
+      {
+       "title": "東松戸病院跡地について",
+       "theme": "医療・福祉・健康"
+      },
+      {
+       "title": "松戸都市計画道路３・３・６号について",
+       "theme": "まちづくり・交通"
+      }
+     ],
+     "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=16"
+    },
+    {
+     "order": 10,
+     "name": "大和山太郎",
+     "party": "清風まつど",
+     "page": 15,
+     "items": [
+      {
+       "title": "職員の人事配置及び人材育成について",
+       "theme": "市政・財政・その他"
+      },
+      {
+       "title": "将来を見据えた地域の生活環境について",
+       "theme": "まちづくり・交通"
+      },
+      {
+       "title": "市民の地域・社会活動への参加について",
+       "theme": "まちづくり・交通"
+      }
+     ],
+     "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=17"
+    },
+    {
+     "order": 11,
+     "name": "田中睦生",
+     "party": "清風まつど",
+     "page": 16,
+     "items": [
+      {
+       "title": "ＪＲ常磐線西側地域の水害対策について",
+       "theme": "防災・災害"
+      },
+      {
+       "title": "総合防災訓練について",
+       "theme": "防災・災害"
+      },
+      {
+       "title": "災害時における地域・民間連携について",
+       "theme": "防災・災害"
+      },
+      {
+       "title": "生成ＡＩ総合案内チャットボットの利用状況について",
+       "theme": "市政・財政・その他"
+      },
+      {
+       "title": "防災情報ＤＸの推進について",
+       "theme": "防災・災害"
+      },
+      {
+       "title": "災害時におけるトイレカー等の整備について",
+       "theme": "防災・災害"
+      },
+      {
+       "title": "学校施設のフェーズフリー利用について",
+       "theme": "教育・子育て"
+      },
+      {
+       "title": "危機管理体制の強化について",
+       "theme": "防災・災害"
+      }
+     ],
+     "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=18"
+    },
+    {
+     "order": 12,
+     "name": "戸張友子",
+     "party": "無所属",
+     "page": 18,
+     "items": [
+      {
+       "title": "令和８年８月千葉豪雨による被害の検証と今後の浸水対策について",
+       "theme": "防災・災害"
+      },
+      {
+       "title": "豪雨時におけるアンダーパスの浸水・冠水対策について",
+       "theme": "防災・災害"
+      },
+      {
+       "title": "アスベスト（石綿）対策について",
+       "theme": "環境・農業"
+      },
+      {
+       "title": "自転車等に係る交通環境について",
+       "theme": "まちづくり・交通"
+      },
+      {
+       "title": "終活に係る連携に関する協定について",
+       "theme": "医療・福祉・健康"
+      }
+     ],
+     "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=20"
+    },
+    {
+     "order": 13,
+     "name": "柿沼光利",
+     "party": "無所属",
+     "page": 20,
+     "items": [
+      {
+       "title": "持続可能な共生社会の実現について",
+       "theme": "市政・財政・その他"
+      },
+      {
+       "title": "駅周辺のマナー向上について",
+       "theme": "まちづくり・交通"
+      },
+      {
+       "title": "教育環境について",
+       "theme": "教育・子育て"
+      }
+     ],
+     "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=22"
+    },
+    {
+     "order": 14,
+     "name": "井出昌子",
+     "party": "公明党",
+     "page": 21,
+     "items": [
+      {
+       "title": "小金原体育館にみる避難所の環境整備について",
+       "theme": "防災・災害"
+      },
+      {
+       "title": "災害時における情報伝達体制の強化について",
+       "theme": "防災・災害"
+      },
+      {
+       "title": "２１世紀の森と広場について",
+       "theme": "市政・財政・その他"
+      },
+      {
+       "title": "学校健康診断の未受診者への対応について",
+       "theme": "教育・子育て"
+      }
+     ],
+     "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=23"
+    },
+    {
+     "order": 15,
+     "name": "丹呉顕子",
+     "party": "公明党",
+     "page": 23,
+     "items": [
+      {
+       "title": "災害対策について",
+       "theme": "防災・災害"
+      },
+      {
+       "title": "松戸市営白井聖地公園について",
+       "theme": "まちづくり・交通"
+      },
+      {
+       "title": "アーバンスポーツについて",
+       "theme": "スポーツ・文化"
+      }
+     ],
+     "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=25"
+    },
+    {
+     "order": 16,
+     "name": "湯浅文",
+     "party": "無所属",
+     "page": 24,
+     "items": [
+      {
+       "title": "市民参加の促進と住民投票制度のあり方について",
+       "theme": "市政・財政・その他"
+      },
+      {
+       "title": "令和８年８月千葉豪雨について",
+       "theme": "防災・災害"
+      },
+      {
+       "title": "こども性暴力防止法（日本版ＤＢＳ）について",
+       "theme": "教育・子育て"
+      },
+      {
+       "title": "男性保育士が働きやすい労働環境の整備について",
+       "theme": "教育・子育て"
+      }
+     ],
+     "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=26"
+    },
+    {
+     "order": 17,
+     "name": "石塚裕",
+     "party": "清風まつど",
+     "page": 25,
+     "items": [
+      {
+       "title": "松戸市七草マラソン大会について",
+       "theme": "スポーツ・文化"
+      },
+      {
+       "title": "松戸市と経済団体の関係について",
+       "theme": "市政・財政・その他"
+      },
+      {
+       "title": "ペット同行避難所について",
+       "theme": "防災・災害"
+      },
+      {
+       "title": "松戸市版メタバース「メタまーつ」について",
+       "theme": "スポーツ・文化"
+      },
+      {
+       "title": "公園遊具について",
+       "theme": "まちづくり・交通"
+      }
+     ],
+     "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=27"
+    },
+    {
+     "order": 18,
+     "name": "深山能一",
+     "party": "松戸志政会",
+     "page": 26,
+     "items": [
+      {
+       "title": "地域活動の拠点について",
+       "theme": "まちづくり・交通"
+      },
+      {
+       "title": "令和８年８月千葉豪雨について",
+       "theme": "防災・災害"
+      }
+     ],
+     "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=28"
+    },
+    {
+     "order": 19,
+     "name": "増田薫",
+     "party": "政策実現フォーラム・社民",
+     "page": 27,
+     "items": [
+      {
+       "title": "循環型社会に向けた取り組みについて",
+       "theme": "環境・農業"
+      },
+      {
+       "title": "松戸市街路樹の整備・管理に関するガイドラインについて",
+       "theme": "環境・農業"
+      },
+      {
+       "title": "新松戸駅東側地区土地区画整理事業について",
+       "theme": "まちづくり・交通"
+      },
+      {
+       "title": "市民センターの快適な環境整備について",
+       "theme": "まちづくり・交通"
+      }
+     ],
+     "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=29"
+    },
+    {
+     "order": 20,
+     "name": "飯箸公明",
+     "party": "公明党",
+     "page": 28,
+     "items": [
+      {
+       "title": "令和８年８月千葉豪雨の水害被害について",
+       "theme": "防災・災害"
+      },
+      {
+       "title": "教育施設の機能強化について",
+       "theme": "教育・子育て"
+      },
+      {
+       "title": "学校のアレルギー対応について",
+       "theme": "教育・子育て"
+      },
+      {
+       "title": "誰もが安心して暮らせるまちについて",
+       "theme": "市政・財政・その他"
+      }
+     ],
+     "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=30"
+    },
+    {
+     "order": 21,
+     "name": "伊東英一",
+     "party": "公明党",
+     "page": 29,
+     "items": [
+      {
+       "title": "内水ハザードマップの更新について",
+       "theme": "防災・災害"
+      },
+      {
+       "title": "災害住宅の対応について",
+       "theme": "防災・災害"
+      },
+      {
+       "title": "流山市で実施予定の電子投票について",
+       "theme": "市政・財政・その他"
+      },
+      {
+       "title": "国分川沿いにベンチを設置することについて",
+       "theme": "まちづくり・交通"
+      }
+     ],
+     "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=31"
+    },
+    {
+     "order": 22,
+     "name": "工藤鈴子",
+     "party": "政策実現フォーラム・社民",
+     "page": 30,
+     "items": [
+      {
+       "title": "市長公約の命を守る、暮らしを守る市政について",
+       "theme": "市政・財政・その他"
+      },
+      {
+       "title": "災害時の避難行動要支援者名簿について",
+       "theme": "防災・災害"
+      },
+      {
+       "title": "女性支援新法について",
+       "theme": "医療・福祉・健康"
+      },
+      {
+       "title": "物価高騰等への対応について",
+       "theme": "市政・財政・その他"
+      }
+     ],
+     "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=32"
+    },
+    {
+     "order": 23,
+     "name": "ミール計恵",
+     "party": "日本共産党",
+     "page": 32,
+     "items": [
+      {
+       "title": "新庁舎整備基本計画について",
+       "theme": "まちづくり・交通"
+      },
+      {
+       "title": "新拠点ゾーン整備基本計画の見直しについて",
+       "theme": "まちづくり・交通"
+      },
+      {
+       "title": "救急搬送について",
+       "theme": "医療・福祉・健康"
+      },
+      {
+       "title": "市立総合医療センターについて",
+       "theme": "医療・福祉・健康"
+      },
+      {
+       "title": "常盤平のまちづくりについて",
+       "theme": "まちづくり・交通"
+      },
+      {
+       "title": "公園整備について",
+       "theme": "まちづくり・交通"
+      },
+      {
+       "title": "立地適正化計画について",
+       "theme": "まちづくり・交通"
+      },
+      {
+       "title": "真間川流域（国分川含む）の治水対策について",
+       "theme": "防災・災害"
+      }
+     ],
+     "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=34"
+    },
+    {
+     "order": 24,
+     "name": "ＤＥＬＩ",
+     "party": "政策実現フォーラム・社民",
+     "page": 34,
+     "items": [
+      {
+       "title": "財政運営について",
+       "theme": "市政・財政・その他"
+      },
+      {
+       "title": "八ケ崎地域の安全対策について",
+       "theme": "まちづくり・交通"
+      }
+     ],
+     "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=36"
+    },
+    {
+     "order": 25,
+     "name": "大塚健児",
+     "party": "松戸志政会",
+     "page": 35,
+     "items": [
+      {
+       "title": "予防医療の推進について",
+       "theme": "医療・福祉・健康"
+      },
+      {
+       "title": "農業政策について",
+       "theme": "環境・農業"
+      }
+     ],
+     "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=37"
+    },
+    {
+     "order": 26,
+     "name": "山口正子",
+     "party": "日本共産党",
+     "page": 36,
+     "items": [
+      {
+       "title": "令和８年８月千葉豪雨について",
+       "theme": "防災・災害"
+      },
+      {
+       "title": "こども誰でも通園制度について",
+       "theme": "教育・子育て"
+      },
+      {
+       "title": "包括的性教育の導入について",
+       "theme": "教育・子育て"
+      }
+     ],
+     "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=38"
+    },
+    {
+     "order": 27,
+     "name": "嶋村新一",
+     "party": "日本共産党",
+     "page": 37,
+     "items": [
+      {
+       "title": "学校教育の改善に向けて",
+       "theme": "教育・子育て"
+      },
+      {
+       "title": "町会・自治会等の集会所について",
+       "theme": "まちづくり・交通"
+      }
+     ],
+     "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=39"
+    },
+    {
+     "order": 28,
+     "name": "石井勇",
+     "party": "松戸志政会",
+     "page": 38,
+     "items": [
+      {
+       "title": "災害避難所運営の仕組みづくりについて",
+       "theme": "防災・災害"
+      },
+      {
+       "title": "市道の管理と補修について",
+       "theme": "市政・財政・その他"
+      }
+     ],
+     "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=40"
+    },
+    {
+     "order": 29,
+     "name": "二階堂剛",
+     "party": "無所属",
+     "page": 40,
+     "items": [
+      {
+       "title": "令和８年８月千葉豪雨について",
+       "theme": "防災・災害"
+      },
+      {
+       "title": "病院事業について",
+       "theme": "医療・福祉・健康"
+      },
+      {
+       "title": "市民の健康について",
+       "theme": "医療・福祉・健康"
+      },
+      {
+       "title": "児童養護施設晴香園への支援について",
+       "theme": "教育・子育て"
+      }
+     ],
+     "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=42"
+    },
+    {
+     "order": 30,
+     "name": "市川恵一",
+     "party": "清風まつど",
+     "page": 42,
+     "items": [
+      {
+       "title": "公共施設再編整備について",
+       "theme": "まちづくり・交通"
+      },
+      {
+       "title": "新松戸駅東側地区土地区画整理事業について",
+       "theme": "まちづくり・交通"
+      },
+      {
+       "title": "松戸都市計画について",
+       "theme": "まちづくり・交通"
+      }
+     ],
+     "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=44"
+    },
+    {
+     "order": 31,
+     "name": "宇津野史行",
+     "party": "日本共産党",
+     "page": 43,
+     "items": [
+      {
+       "title": "指定避難所の整備について",
+       "theme": "防災・災害"
+      },
+      {
+       "title": "豪雨災害の対策について",
+       "theme": "防災・災害"
+      },
+      {
+       "title": "東松戸病院の跡地について",
+       "theme": "医療・福祉・健康"
+      },
+      {
+       "title": "「開発逃れ」対策について",
+       "theme": "市政・財政・その他"
+      },
+      {
+       "title": "国民健康保険料について",
+       "theme": "医療・福祉・健康"
+      },
+      {
+       "title": "受益者負担のあり方について",
+       "theme": "市政・財政・その他"
+      }
+     ],
+     "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=45"
+    },
+    {
+     "order": 32,
+     "name": "原裕二",
+     "party": "政策実現フォーラム・社民",
+     "page": 45,
+     "items": [
+      {
+       "title": "歳入増加と市民サービス向上の施策について",
+       "theme": "市政・財政・その他"
+      },
+      {
+       "title": "ごみ収集事業について",
+       "theme": "環境・農業"
+      },
+      {
+       "title": "新松戸地区のまちづくりについて",
+       "theme": "まちづくり・交通"
+      }
+     ],
+     "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=47"
+    },
+    {
+     "order": 33,
+     "name": "末松裕人",
+     "party": "清風まつど",
+     "page": 46,
+     "items": [
+      {
+       "title": "都市基盤の再構築について",
+       "theme": "市政・財政・その他"
+      },
+      {
+       "title": "教育格差の是正について",
+       "theme": "教育・子育て"
+      }
+     ],
+     "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=48"
+    },
+    {
+     "order": 34,
+     "name": "杉山由祥",
+     "party": "清風まつど",
+     "page": 47,
+     "items": [
+      {
+       "title": "市長の政治姿勢について",
+       "theme": "市政・財政・その他"
+      },
+      {
+       "title": "教育について",
+       "theme": "教育・子育て"
+      },
+      {
+       "title": "災害対応について",
+       "theme": "防災・災害"
+      }
+     ],
+     "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=49"
+    },
+    {
+     "order": 35,
+     "name": "竹内幸枝",
+     "party": "政策実現フォーラム・社民",
+     "page": 48,
+     "items": [
+      {
+       "title": "地域コミュニティの持続可能性を支える地域と行政の役割分担について",
+       "theme": "まちづくり・交通"
+      },
+      {
+       "title": "学校給食の提供停止に伴う対応について",
+       "theme": "教育・子育て"
+      },
+      {
+       "title": "学校・教師が担う業務の整理について",
+       "theme": "教育・子育て"
+      }
+     ],
+     "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=50"
+    },
+    {
+     "order": 36,
+     "name": "中村典子",
+     "party": "清風まつど",
+     "page": 50,
+     "items": [
+      {
+       "title": "ＮＨＫの受信契約について",
+       "theme": "市政・財政・その他"
+      },
+      {
+       "title": "更なるＤＸの推進について",
+       "theme": "市政・財政・その他"
+      },
+      {
+       "title": "若者が相談しやすい環境づくりについて",
+       "theme": "市政・財政・その他"
+      },
+      {
+       "title": "子育て政策について",
+       "theme": "教育・子育て"
+      }
+     ],
+     "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=52"
+    },
+    {
+     "order": 37,
+     "name": "鴫原舞",
+     "party": "無所属",
+     "page": 51,
+     "items": [
+      {
+       "title": "「秩序ある共生」について",
+       "theme": "市政・財政・その他"
+      },
+      {
+       "title": "学校教育について",
+       "theme": "教育・子育て"
+      },
+      {
+       "title": "町会・自治会等について",
+       "theme": "まちづくり・交通"
+      }
+     ],
+     "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=53"
+    },
+    {
+     "order": 38,
+     "name": "大橋博",
+     "party": "清風まつど",
+     "page": 52,
+     "items": [
+      {
+       "title": "公共事業の経費縮減について",
+       "theme": "市政・財政・その他"
+      }
+     ],
+     "sourceUrl": "https://www.city.matsudo.chiba.jp/gikai/shigikai_annai/tuukoku.files/202609tuukokuzyunni.pdf#page=54"
     }
    ]
   }
