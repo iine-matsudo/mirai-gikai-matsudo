@@ -29,6 +29,14 @@
   a:focus-visible { outline:3px solid #f59e0b; outline-offset:2px; }
   .note { font-size:13px; color:var(--muted); }
   footer { max-width:760px; margin:0 auto; padding:8px 16px 32px; font-size:12px; color:var(--muted); line-height:1.8; }
+
+  .controls { display:flex; gap:8px; flex-wrap:wrap; margin-bottom:12px; }
+  .controls button { min-height:44px; padding:8px 16px; border-radius:999px; border:1px solid var(--main); background:#fff; color:var(--main-dark); font-size:14px; cursor:pointer; }
+  .controls button[aria-pressed="true"] { background:var(--main); color:#fff; }
+  .controls button:focus-visible { outline:3px solid #f59e0b; outline-offset:2px; }
+  .fig { width:100%; height:auto; margin:4px 0 10px; }
+  rt { font-size:0.55em; }
+  .easy-text { font-size:16px; line-height:2; }
 </style>
 </head>
 <body>
@@ -37,8 +45,15 @@
   <p><a href="/">みらい議会＠松戸市</a> ＞ 目的と使い方ガイド</p>
 </header>
 <main>
+<div class="controls" role="group" aria-label="表示の切り替え">
+<button type="button" data-mode="easy" aria-pressed="true">やさしく</button>
+<button type="button" data-mode="detail" aria-pressed="false">くわしく</button>
+<button type="button" id="rubyBtn" aria-pressed="false">ふりがな</button>
+</div>
   <section>
     <h2>目的</h2>
+<div class="easy"><svg class="fig" viewBox="0 0 309 68" role="img" aria-label="議案から解説、原典確認への流れ"><g><rect x="6" y="14" width="64" height="40" rx="10" fill="#0f766e"/><text x="38.0" y="39" text-anchor="middle" font-size="14" fill="#fff">議案</text></g><text x="77" y="39" text-anchor="middle" font-size="16" fill="#115e59">→</text><g><rect x="88" y="14" width="106" height="40" rx="10" fill="#0f766e"/><text x="141.0" y="39" text-anchor="middle" font-size="14" fill="#fff">やさしい解説</text></g><text x="201" y="39" text-anchor="middle" font-size="16" fill="#115e59">→</text><g><rect x="212" y="14" width="91" height="40" rx="10" fill="#0f766e"/><text x="257.5" y="39" text-anchor="middle" font-size="14" fill="#fff">原典で確認</text></g></svg><p class="easy-text rt" data-plain="市議会で決めようとしていることを、短い時間で分かるようにするサイトです。議案ごとに「やさしく」と「くわしく」の説明があり、元の公式PDFにもすぐ飛べます。市民有志の非公式サイトで、説明はAIの下書きです。" data-ruby="&lt;ruby&gt;市&lt;rt&gt;し&lt;/rt&gt;&lt;/ruby&gt;&lt;ruby&gt;議会&lt;rt&gt;ぎかい&lt;/rt&gt;&lt;/ruby&gt;で&lt;ruby&gt;決め&lt;rt&gt;きめ&lt;/rt&gt;&lt;/ruby&gt;ようとしていることを、&lt;ruby&gt;短い&lt;rt&gt;みじかい&lt;/rt&gt;&lt;/ruby&gt;&lt;ruby&gt;時間&lt;rt&gt;じかん&lt;/rt&gt;&lt;/ruby&gt;で&lt;ruby&gt;分か&lt;rt&gt;わか&lt;/rt&gt;&lt;/ruby&gt;るようにするサイトです。&lt;ruby&gt;議案&lt;rt&gt;ぎあん&lt;/rt&gt;&lt;/ruby&gt;ごとに「やさしく」と「くわしく」の&lt;ruby&gt;説明&lt;rt&gt;せつめい&lt;/rt&gt;&lt;/ruby&gt;があり、&lt;ruby&gt;元の&lt;rt&gt;もとの&lt;/rt&gt;&lt;/ruby&gt;&lt;ruby&gt;公式&lt;rt&gt;こうしき&lt;/rt&gt;&lt;/ruby&gt;PDFにもすぐ&lt;ruby&gt;飛べ&lt;rt&gt;とべ&lt;/rt&gt;&lt;/ruby&gt;ます。&lt;ruby&gt;市民&lt;rt&gt;しみん&lt;/rt&gt;&lt;/ruby&gt;&lt;ruby&gt;有志&lt;rt&gt;ゆうし&lt;/rt&gt;&lt;/ruby&gt;の&lt;ruby&gt;非公式&lt;rt&gt;ひこうしき&lt;/rt&gt;&lt;/ruby&gt;サイトで、&lt;ruby&gt;説明&lt;rt&gt;せつめい&lt;/rt&gt;&lt;/ruby&gt;はAIの&lt;ruby&gt;下書き&lt;rt&gt;したがき&lt;/rt&gt;&lt;/ruby&gt;です。">市議会で決めようとしていることを、短い時間で分かるようにするサイトです。議案ごとに「やさしく」と「くわしく」の説明があり、元の公式PDFにもすぐ飛べます。市民有志の非公式サイトで、説明はAIの下書きです。</p></div>
+<div class="detail">
     <p>松戸市議会で何が決まろうとしているのか、市民が短い時間で把握できるようにすることです。議案集や予算書は専門用語と数字が多く、そのままでは読み解くのに時間がかかります。このサイトでは、議案ごとに「やさしく」と「くわしく」の2段階の解説を付け、原典（公式PDFの該当ページ）へすぐ飛べるようにしています。</p>
     <p>あわせて、議員が市政について質問する一般質問をテーマ別に一覧できるようにし、「誰が何を聞いたか」を遡れるようにしています。</p>
     <ul>
@@ -47,9 +62,12 @@
       <li>解説はAIが議案集をもとに作成した下書きです。正確な内容は各議案の原典リンクでご確認ください。出典確認日と更新履歴をトップページに表示しています。</li>
       <li>議員のランキングや評価はしません。賛否や質問の事実をそのまま伝えることを目指します。</li>
     </ul>
-  </section>
+  </div>
+</section>
   <section>
     <h2>使い方</h2>
+<div class="easy"><svg class="fig" viewBox="0 0 366 68" role="img" aria-label="使い方の流れ"><g><rect x="6" y="14" width="91" height="40" rx="10" fill="#0f766e"/><text x="51.5" y="39" text-anchor="middle" font-size="14" fill="#fff">会期を選ぶ</text></g><text x="104" y="39" text-anchor="middle" font-size="16" fill="#115e59">→</text><g><rect x="115" y="14" width="121" height="40" rx="10" fill="#0f766e"/><text x="175.5" y="39" text-anchor="middle" font-size="14" fill="#fff">議案か一般質問</text></g><text x="243" y="39" text-anchor="middle" font-size="16" fill="#115e59">→</text><g><rect x="254" y="14" width="106" height="40" rx="10" fill="#0f766e"/><text x="307.0" y="39" text-anchor="middle" font-size="14" fill="#fff">やさしく読む</text></g></svg><p class="easy-text rt" data-plain="上のメニューで会期を選び、「議案」か「一般質問」を切り替えます。まず「やさしく」で全体をつかみ、気になるものだけ「くわしく」を読みましょう。漢字が読みにくいときは「ふりがな」を押してください。" data-ruby="&lt;ruby&gt;上の&lt;rt&gt;うえの&lt;/rt&gt;&lt;/ruby&gt;メニューで&lt;ruby&gt;会期&lt;rt&gt;かいき&lt;/rt&gt;&lt;/ruby&gt;を&lt;ruby&gt;選び&lt;rt&gt;えらび&lt;/rt&gt;&lt;/ruby&gt;、「&lt;ruby&gt;議案&lt;rt&gt;ぎあん&lt;/rt&gt;&lt;/ruby&gt;」か「&lt;ruby&gt;一般質問&lt;rt&gt;いっぱんしつもん&lt;/rt&gt;&lt;/ruby&gt;」を&lt;ruby&gt;切り替え&lt;rt&gt;きりかえ&lt;/rt&gt;&lt;/ruby&gt;ます。まず「やさしく」で&lt;ruby&gt;全体&lt;rt&gt;ぜんたい&lt;/rt&gt;&lt;/ruby&gt;をつかみ、&lt;ruby&gt;気になる&lt;rt&gt;きになる&lt;/rt&gt;&lt;/ruby&gt;ものだけ「くわしく」を&lt;ruby&gt;読み&lt;rt&gt;よみ&lt;/rt&gt;&lt;/ruby&gt;ましょう。&lt;ruby&gt;漢字&lt;rt&gt;かんじ&lt;/rt&gt;&lt;/ruby&gt;が&lt;ruby&gt;読み&lt;rt&gt;よみ&lt;/rt&gt;&lt;/ruby&gt;にくいときは「ふりがな」を&lt;ruby&gt;押し&lt;rt&gt;おし&lt;/rt&gt;&lt;/ruby&gt;てください。">上のメニューで会期を選び、「議案」か「一般質問」を切り替えます。まず「やさしく」で全体をつかみ、気になるものだけ「くわしく」を読みましょう。漢字が読みにくいときは「ふりがな」を押してください。</p></div>
+<div class="detail">
     <ol>
       <li><strong>会期を選ぶ</strong>：ページ上部のセレクトで定例会（12月・9月など）を切り替えます。</li>
       <li><strong>議案／一般質問を切り替える</strong>：「議案」ボタンでは議案・決算認定の解説、「一般質問」ボタンでは議員ごとの質問テーマ一覧が表示されます。</li>
@@ -60,9 +78,12 @@
       <li><strong>AIに聞く</strong>：議案ごとに質問できます。回答は解説文をもとにしたもので、解説に書かれていないことは答えられない場合があります。個人情報は入力しないでください。</li>
     </ol>
     <p>議会そのものの仕組みは<a href="/shikumi.html">市議会のしくみ・年間の流れ</a>、市議会に要望を伝えたいときは<a href="/seigan.html">請願・陳情ガイド</a>もご覧ください。</p>
-  </section>
+  </div>
+</section>
   <section>
     <h2>今後の予定</h2>
+<div class="easy"><svg class="fig" viewBox="0 0 270 76" role="img" aria-label="今後の予定"><g><rect x="6" y="10" width="76" height="56" rx="8" fill="#fff" stroke="#0f766e" stroke-width="2"/><rect x="6" y="10" width="76" height="20" rx="8" fill="#0f766e"/><text x="44" y="25" text-anchor="middle" font-size="13" fill="#fff">12月</text><text x="44" y="52" text-anchor="middle" font-size="12" fill="#1f2937">採決結果</text></g><g><rect x="94" y="10" width="76" height="56" rx="8" fill="#fff" stroke="#0f766e" stroke-width="2"/><rect x="94" y="10" width="76" height="20" rx="8" fill="#0f766e"/><text x="132" y="25" text-anchor="middle" font-size="13" fill="#fff">3月</text><text x="132" y="52" text-anchor="middle" font-size="12" fill="#1f2937">次の定例会</text></g><g><rect x="182" y="10" width="76" height="56" rx="8" fill="#fff" stroke="#0f766e" stroke-width="2"/><rect x="182" y="10" width="76" height="20" rx="8" fill="#0f766e"/><text x="220" y="25" text-anchor="middle" font-size="13" fill="#fff">その後</text><text x="220" y="52" text-anchor="middle" font-size="12" fill="#1f2937">少しずつ追加</text></g></svg><p class="easy-text rt" data-plain="12月24日の採決結果を載せます。次は3月定例会から一般質問の一覧を載せ、議員ごとの賛否なども検討します。個人で運営しているので、ゆっくりしたペースです。" data-ruby="12&lt;ruby&gt;月&lt;rt&gt;がつ&lt;/rt&gt;&lt;/ruby&gt;24&lt;ruby&gt;日&lt;rt&gt;にち&lt;/rt&gt;&lt;/ruby&gt;の&lt;ruby&gt;採決&lt;rt&gt;さいけつ&lt;/rt&gt;&lt;/ruby&gt;&lt;ruby&gt;結果&lt;rt&gt;けっか&lt;/rt&gt;&lt;/ruby&gt;を&lt;ruby&gt;載せ&lt;rt&gt;のせ&lt;/rt&gt;&lt;/ruby&gt;ます。&lt;ruby&gt;次&lt;rt&gt;つぎ&lt;/rt&gt;&lt;/ruby&gt;は3&lt;ruby&gt;月&lt;rt&gt;がつ&lt;/rt&gt;&lt;/ruby&gt;&lt;ruby&gt;定例会&lt;rt&gt;ていれいかい&lt;/rt&gt;&lt;/ruby&gt;から&lt;ruby&gt;一般質問&lt;rt&gt;いっぱんしつもん&lt;/rt&gt;&lt;/ruby&gt;の&lt;ruby&gt;一覧&lt;rt&gt;いちらん&lt;/rt&gt;&lt;/ruby&gt;を&lt;ruby&gt;載せ&lt;rt&gt;のせ&lt;/rt&gt;&lt;/ruby&gt;、&lt;ruby&gt;議員&lt;rt&gt;ぎいん&lt;/rt&gt;&lt;/ruby&gt;ごとの&lt;ruby&gt;賛否&lt;rt&gt;さんぴ&lt;/rt&gt;&lt;/ruby&gt;なども&lt;ruby&gt;検討&lt;rt&gt;けんとう&lt;/rt&gt;&lt;/ruby&gt;します。&lt;ruby&gt;個人&lt;rt&gt;こじん&lt;/rt&gt;&lt;/ruby&gt;で&lt;ruby&gt;運営&lt;rt&gt;うんえい&lt;/rt&gt;&lt;/ruby&gt;しているので、ゆっくりしたペースです。">12月24日の採決結果を載せます。次は3月定例会から一般質問の一覧を載せ、議員ごとの賛否なども検討します。個人で運営しているので、ゆっくりしたペースです。</p></div>
+<div class="detail">
     <ul>
       <li>12月定例会の採決結果（12月24日）を反映します。</li>
       <li>一般質問は、次回3月定例会から通告段階でテーマ一覧を載せ、会議録公開後に答弁要約の追加を検討します。</li>
@@ -70,15 +91,35 @@
       <li>過去の定例会分も、無理のないペースで少しずつ追加していきます。</li>
     </ul>
     <p class="note">個人運営のため、更新は定例会ごとのゆっくりしたペースになります。</p>
-  </section>
+  </div>
+</section>
   <section>
     <h2>ご意見・ご要望</h2>
+<div class="easy"><svg class="fig" viewBox="0 0 336 68" role="img" aria-label="要望の送り方"><g><rect x="6" y="14" width="106" height="40" rx="10" fill="#0f766e"/><text x="59.0" y="39" text-anchor="middle" font-size="14" fill="#fff">気づいたこと</text></g><text x="119" y="39" text-anchor="middle" font-size="16" fill="#115e59">→</text><g><rect x="130" y="14" width="76" height="40" rx="10" fill="#0f766e"/><text x="168.0" y="39" text-anchor="middle" font-size="14" fill="#fff">Xで送る</text></g><text x="213" y="39" text-anchor="middle" font-size="16" fill="#115e59">→</text><g><rect x="224" y="14" width="106" height="40" rx="10" fill="#0f766e"/><text x="277.0" y="39" text-anchor="middle" font-size="14" fill="#fff">改善の参考に</text></g></svg><p class="easy-text rt" data-plain="機能の要望や、説明の間違いの指摘は、Xの「いいね松戸市」へ送ってください。" data-ruby="&lt;ruby&gt;機能&lt;rt&gt;きのう&lt;/rt&gt;&lt;/ruby&gt;の&lt;ruby&gt;要望&lt;rt&gt;ようぼう&lt;/rt&gt;&lt;/ruby&gt;や、&lt;ruby&gt;説明&lt;rt&gt;せつめい&lt;/rt&gt;&lt;/ruby&gt;の&lt;ruby&gt;間&lt;rt&gt;かん&lt;/rt&gt;&lt;/ruby&gt;&lt;ruby&gt;違い&lt;rt&gt;ちがい&lt;/rt&gt;&lt;/ruby&gt;の&lt;ruby&gt;指摘&lt;rt&gt;してき&lt;/rt&gt;&lt;/ruby&gt;は、Xの「いいね&lt;ruby&gt;松戸&lt;rt&gt;まつど&lt;/rt&gt;&lt;/ruby&gt;&lt;ruby&gt;市&lt;rt&gt;し&lt;/rt&gt;&lt;/ruby&gt;」へ&lt;ruby&gt;送っ&lt;rt&gt;おくっ&lt;/rt&gt;&lt;/ruby&gt;てください。">機能の要望や、説明の間違いの指摘は、Xの「いいね松戸市」へ送ってください。</p></div>
+<div class="detail">
     <p>機能の要望や、解説の誤りの指摘は、X（旧Twitter）の「いいね松戸市」（<a href="https://x.com/matsudofan" target="_blank" rel="noopener">@matsudofan</a>）までお寄せください。いただいたご意見は、今後の改善の参考にします。</p>
-  </section>
+  </div>
+</section>
 </main>
 <footer>
   これは政党チームみらいが運営しているものではありません。市民有志による非公式の解説サイトです。<br>
   ソースコード: <a href="https://github.com/iine-matsudo/mirai-gikai-matsudo" target="_blank" rel="noopener">iine-matsudo/mirai-gikai-matsudo</a>（AGPL-3.0）
 </footer>
+
+<script>
+(function(){
+  var mode='easy', rubyOn=false;
+  function apply(){
+    document.querySelectorAll('.easy').forEach(function(e){e.style.display=(mode==='easy')?'':'none';});
+    document.querySelectorAll('.detail').forEach(function(e){e.style.display=(mode==='detail')?'':'none';});
+    document.querySelectorAll('[data-mode]').forEach(function(b){b.setAttribute('aria-pressed', b.dataset.mode===mode?'true':'false');});
+    document.getElementById('rubyBtn').setAttribute('aria-pressed', rubyOn?'true':'false');
+    document.querySelectorAll('.rt').forEach(function(e){e.innerHTML = rubyOn ? e.dataset.ruby : e.dataset.plain;});
+  }
+  document.querySelectorAll('[data-mode]').forEach(function(b){b.addEventListener('click',function(){mode=b.dataset.mode;apply();});});
+  document.getElementById('rubyBtn').addEventListener('click',function(){rubyOn=!rubyOn;apply();});
+  apply();
+})();
+</script>
 </body>
 </html>

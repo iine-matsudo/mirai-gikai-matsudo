@@ -29,6 +29,14 @@
   a:focus-visible { outline:3px solid #f59e0b; outline-offset:2px; }
   .note { font-size:13px; color:var(--muted); }
   footer { max-width:760px; margin:0 auto; padding:8px 16px 32px; font-size:12px; color:var(--muted); line-height:1.8; }
+
+  .controls { display:flex; gap:8px; flex-wrap:wrap; margin-bottom:12px; }
+  .controls button { min-height:44px; padding:8px 16px; border-radius:999px; border:1px solid var(--main); background:#fff; color:var(--main-dark); font-size:14px; cursor:pointer; }
+  .controls button[aria-pressed="true"] { background:var(--main); color:#fff; }
+  .controls button:focus-visible { outline:3px solid #f59e0b; outline-offset:2px; }
+  .fig { width:100%; height:auto; margin:4px 0 10px; }
+  rt { font-size:0.55em; }
+  .easy-text { font-size:16px; line-height:2; }
 </style>
 </head>
 <body>
@@ -37,25 +45,38 @@
   <p><a href="/">みらい議会＠松戸市</a> ＞ 請願・陳情の出し方</p>
 </header>
 <main>
+<div class="controls" role="group" aria-label="表示の切り替え">
+<button type="button" data-mode="easy" aria-pressed="true">やさしく</button>
+<button type="button" data-mode="detail" aria-pressed="false">くわしく</button>
+<button type="button" id="rubyBtn" aria-pressed="false">ふりがな</button>
+</div>
   <section>
     <h2>請願と陳情の違い</h2>
+<div class="easy"><svg class="fig" viewBox="0 0 309 68" role="img" aria-label="請願の流れ"><g><rect x="6" y="14" width="64" height="40" rx="10" fill="#0f766e"/><text x="38.0" y="39" text-anchor="middle" font-size="14" fill="#fff">請願</text></g><text x="77" y="39" text-anchor="middle" font-size="16" fill="#115e59">→</text><g><rect x="88" y="14" width="106" height="40" rx="10" fill="#0f766e"/><text x="141.0" y="39" text-anchor="middle" font-size="14" fill="#fff">紹介議員あり</text></g><text x="201" y="39" text-anchor="middle" font-size="16" fill="#115e59">→</text><g><rect x="212" y="14" width="91" height="40" rx="10" fill="#0f766e"/><text x="257.5" y="39" text-anchor="middle" font-size="14" fill="#fff">審査と結論</text></g></svg><p class="easy-text rt" data-plain="請願は紹介議員が必要です。委員会で審査され、議会としての結論が出ます。陳情は紹介議員が不要で、全議員に配られますが、原則として審査はありません。" data-ruby="&lt;ruby&gt;請願&lt;rt&gt;せいがん&lt;/rt&gt;&lt;/ruby&gt;は&lt;ruby&gt;紹介&lt;rt&gt;しょうかい&lt;/rt&gt;&lt;/ruby&gt;&lt;ruby&gt;議員&lt;rt&gt;ぎいん&lt;/rt&gt;&lt;/ruby&gt;が&lt;ruby&gt;必要&lt;rt&gt;ひつよう&lt;/rt&gt;&lt;/ruby&gt;です。&lt;ruby&gt;委員会&lt;rt&gt;いいんかい&lt;/rt&gt;&lt;/ruby&gt;で&lt;ruby&gt;審査&lt;rt&gt;しんさ&lt;/rt&gt;&lt;/ruby&gt;され、&lt;ruby&gt;議会&lt;rt&gt;ぎかい&lt;/rt&gt;&lt;/ruby&gt;としての&lt;ruby&gt;結論&lt;rt&gt;けつろん&lt;/rt&gt;&lt;/ruby&gt;が&lt;ruby&gt;出ま&lt;rt&gt;でま&lt;/rt&gt;&lt;/ruby&gt;す。&lt;ruby&gt;陳情&lt;rt&gt;ちんじょう&lt;/rt&gt;&lt;/ruby&gt;は&lt;ruby&gt;紹介&lt;rt&gt;しょうかい&lt;/rt&gt;&lt;/ruby&gt;&lt;ruby&gt;議員&lt;rt&gt;ぎいん&lt;/rt&gt;&lt;/ruby&gt;が&lt;ruby&gt;不要&lt;rt&gt;ふよう&lt;/rt&gt;&lt;/ruby&gt;で、&lt;ruby&gt;全議員&lt;rt&gt;ぜんぎいん&lt;/rt&gt;&lt;/ruby&gt;に&lt;ruby&gt;配られ&lt;rt&gt;くばられ&lt;/rt&gt;&lt;/ruby&gt;ますが、&lt;ruby&gt;原則&lt;rt&gt;げんそく&lt;/rt&gt;&lt;/ruby&gt;として&lt;ruby&gt;審査&lt;rt&gt;しんさ&lt;/rt&gt;&lt;/ruby&gt;はありません。">請願は紹介議員が必要です。委員会で審査され、議会としての結論が出ます。陳情は紹介議員が不要で、全議員に配られますが、原則として審査はありません。</p></div>
+<div class="detail">
     <p>市政への要望や意見を市議会に伝える方法が「請願」と「陳情」です。どちらも書面で市議会事務局に提出します。</p>
     <ul>
       <li><strong>請願</strong>：紹介議員（市議会議員）の署名または記名押印が必要です。受理されると請願文書表が作られて全議員と執行部に配られ、委員会で審査したうえで、本会議で市議会としての結論（採択・不採択など）を出します。</li>
       <li><strong>陳情</strong>：紹介議員は不要です。受理されると全議員に配られますが、原則として審査は行われません。</li>
     </ul>
     <p>審査までしてもらいたい場合は請願、まずは議員全員に読んでもらいたい場合は陳情、という使い分けになります。</p>
-  </section>
+  </div>
+</section>
   <section>
     <h2>締切</h2>
+<div class="easy"><svg class="fig" viewBox="0 0 182 76" role="img" aria-label="締切"><g><rect x="6" y="10" width="76" height="56" rx="8" fill="#fff" stroke="#0f766e" stroke-width="2"/><rect x="6" y="10" width="76" height="20" rx="8" fill="#0f766e"/><text x="44" y="25" text-anchor="middle" font-size="13" fill="#fff">請願</text><text x="44" y="52" text-anchor="middle" font-size="12" fill="#1f2937">告示2日前正午</text></g><g><rect x="94" y="10" width="76" height="56" rx="8" fill="#fff" stroke="#0f766e" stroke-width="2"/><rect x="94" y="10" width="76" height="20" rx="8" fill="#0f766e"/><text x="132" y="25" text-anchor="middle" font-size="13" fill="#fff">陳情</text><text x="132" y="52" text-anchor="middle" font-size="12" fill="#1f2937">いつでも</text></g></svg><p class="easy-text rt" data-plain="請願の締切は、定例会の招集告示日の2日前の正午までです。陳情はいつでも出せます。" data-ruby="&lt;ruby&gt;請願&lt;rt&gt;せいがん&lt;/rt&gt;&lt;/ruby&gt;の&lt;ruby&gt;締切&lt;rt&gt;しめきり&lt;/rt&gt;&lt;/ruby&gt;は、&lt;ruby&gt;定例会&lt;rt&gt;ていれいかい&lt;/rt&gt;&lt;/ruby&gt;の&lt;ruby&gt;招集告示日&lt;rt&gt;しょうしゅうこくじび&lt;/rt&gt;&lt;/ruby&gt;の2&lt;ruby&gt;日前&lt;rt&gt;にちまえ&lt;/rt&gt;&lt;/ruby&gt;の&lt;ruby&gt;正午&lt;rt&gt;しょうご&lt;/rt&gt;&lt;/ruby&gt;までです。&lt;ruby&gt;陳情&lt;rt&gt;ちんじょう&lt;/rt&gt;&lt;/ruby&gt;はいつでも&lt;ruby&gt;出せ&lt;rt&gt;だせ&lt;/rt&gt;&lt;/ruby&gt;ます。">請願の締切は、定例会の招集告示日の2日前の正午までです。陳情はいつでも出せます。</p></div>
+<div class="detail">
     <ul>
       <li><strong>請願</strong>：原則として、各定例会（3月・6月・9月・12月）の招集告示日の2日前（その日が休みの場合は前日）の正午まで。締切を過ぎると、議会運営委員会が認めた場合を除き、次期定例会分になります。</li>
       <li><strong>陳情</strong>：随時受け付けています。</li>
     </ul>
     <p class="note">招集告示日は定例会ごとに決まります。提出前に市議会事務局へ締切日を確認するのが確実です。</p>
-  </section>
+  </div>
+</section>
   <section>
     <h2>書き方・提出方法</h2>
+<div class="easy"><svg class="fig" viewBox="0 0 294 68" role="img" aria-label="提出の流れ"><g><rect x="6" y="14" width="64" height="40" rx="10" fill="#0f766e"/><text x="38.0" y="39" text-anchor="middle" font-size="14" fill="#fff">書く</text></g><text x="77" y="39" text-anchor="middle" font-size="16" fill="#115e59">→</text><g><rect x="88" y="14" width="76" height="40" rx="10" fill="#0f766e"/><text x="126.0" y="39" text-anchor="middle" font-size="14" fill="#fff">紹介議員</text></g><text x="171" y="39" text-anchor="middle" font-size="16" fill="#115e59">→</text><g><rect x="182" y="14" width="106" height="40" rx="10" fill="#0f766e"/><text x="235.0" y="39" text-anchor="middle" font-size="14" fill="#fff">事務局へ提出</text></g></svg><p class="easy-text rt" data-plain="A4の紙に、趣旨・日付・住所・署名を書きます。請願は紹介議員の署名も必要です。書けたら市議会事務局へ出します。" data-ruby="A4の&lt;ruby&gt;紙&lt;rt&gt;かみ&lt;/rt&gt;&lt;/ruby&gt;に、&lt;ruby&gt;趣旨&lt;rt&gt;しゅし&lt;/rt&gt;&lt;/ruby&gt;・&lt;ruby&gt;日付&lt;rt&gt;ひづけ&lt;/rt&gt;&lt;/ruby&gt;・&lt;ruby&gt;住所&lt;rt&gt;じゅうしょ&lt;/rt&gt;&lt;/ruby&gt;・&lt;ruby&gt;署名&lt;rt&gt;しょめい&lt;/rt&gt;&lt;/ruby&gt;を&lt;ruby&gt;書き&lt;rt&gt;かき&lt;/rt&gt;&lt;/ruby&gt;ます。&lt;ruby&gt;請願&lt;rt&gt;せいがん&lt;/rt&gt;&lt;/ruby&gt;は&lt;ruby&gt;紹介&lt;rt&gt;しょうかい&lt;/rt&gt;&lt;/ruby&gt;&lt;ruby&gt;議員&lt;rt&gt;ぎいん&lt;/rt&gt;&lt;/ruby&gt;の&lt;ruby&gt;署名&lt;rt&gt;しょめい&lt;/rt&gt;&lt;/ruby&gt;も&lt;ruby&gt;必要&lt;rt&gt;ひつよう&lt;/rt&gt;&lt;/ruby&gt;です。&lt;ruby&gt;書け&lt;rt&gt;かけ&lt;/rt&gt;&lt;/ruby&gt;たら&lt;ruby&gt;市&lt;rt&gt;し&lt;/rt&gt;&lt;/ruby&gt;&lt;ruby&gt;議会&lt;rt&gt;ぎかい&lt;/rt&gt;&lt;/ruby&gt;&lt;ruby&gt;事務局&lt;rt&gt;じむきょく&lt;/rt&gt;&lt;/ruby&gt;へ&lt;ruby&gt;出します&lt;rt&gt;だします&lt;/rt&gt;&lt;/ruby&gt;。">A4の紙に、趣旨・日付・住所・署名を書きます。請願は紹介議員の署名も必要です。書けたら市議会事務局へ出します。</p></div>
+<div class="detail">
     <ol>
       <li>日本語で書きます（A4判、簡潔に）。</li>
       <li>趣旨（何を求めるか）、提出年月日、請願者・陳情者の住所、署名または記名押印を入れます。</li>
@@ -67,22 +88,45 @@
       <li>請願・陳情は公文書として情報公開制度の対象になります。住所や氏名が公開対象になり得る点に注意してください。</li>
       <li>書式例（請願・陳情のWordファイル）は公式ページからダウンロードできます。</li>
     </ul>
-  </section>
+  </div>
+</section>
   <section>
     <h2>審査の場で説明できます</h2>
+<div class="easy"><svg class="fig" viewBox="0 0 200 68" role="img" aria-label="趣旨説明"><g><rect x="6" y="14" width="64" height="40" rx="10" fill="#0f766e"/><text x="38.0" y="39" text-anchor="middle" font-size="14" fill="#fff">委員会</text></g><text x="77" y="39" text-anchor="middle" font-size="16" fill="#115e59">→</text><g><rect x="88" y="14" width="106" height="40" rx="10" fill="#0f766e"/><text x="141.0" y="39" text-anchor="middle" font-size="14" fill="#fff">3分ほど説明</text></g></svg><p class="easy-text rt" data-plain="請願を審査する委員会で、希望すれば3分ほど自分の言葉で説明できます。" data-ruby="&lt;ruby&gt;請願&lt;rt&gt;せいがん&lt;/rt&gt;&lt;/ruby&gt;を&lt;ruby&gt;審査&lt;rt&gt;しんさ&lt;/rt&gt;&lt;/ruby&gt;する&lt;ruby&gt;委員会&lt;rt&gt;いいんかい&lt;/rt&gt;&lt;/ruby&gt;で、&lt;ruby&gt;希望&lt;rt&gt;きぼう&lt;/rt&gt;&lt;/ruby&gt;すれば3&lt;ruby&gt;分&lt;rt&gt;ふん&lt;/rt&gt;&lt;/ruby&gt;ほど&lt;ruby&gt;自分&lt;rt&gt;じぶん&lt;/rt&gt;&lt;/ruby&gt;の&lt;ruby&gt;言葉&lt;rt&gt;ことば&lt;/rt&gt;&lt;/ruby&gt;で&lt;ruby&gt;説明できます&lt;rt&gt;せつめいできます&lt;/rt&gt;&lt;/ruby&gt;。">請願を審査する委員会で、希望すれば3分ほど自分の言葉で説明できます。</p></div>
+<div class="detail">
     <p>請願を審査する委員会では、請願者の希望により、審査の過程で3分程度、趣旨を説明（陳述）する機会が設けられます。代理人が説明する場合は「請願趣旨説明代理人選任届」が必要です。</p>
-  </section>
+  </div>
+</section>
   <section>
     <h2>提出先・問い合わせ</h2>
+<div class="easy"><svg class="fig" viewBox="0 0 227 68" role="img" aria-label="提出先"><g><rect x="6" y="14" width="106" height="40" rx="10" fill="#0f766e"/><text x="59.0" y="39" text-anchor="middle" font-size="14" fill="#fff">市議会事務局</text></g><text x="119" y="39" text-anchor="middle" font-size="16" fill="#115e59">→</text><g><rect x="130" y="14" width="91" height="40" rx="10" fill="#0f766e"/><text x="175.5" y="39" text-anchor="middle" font-size="14" fill="#fff">議会棟1階</text></g></svg><p class="easy-text rt" data-plain="提出先は松戸市議会事務局（議会棟1階）です。書式例は公式ページからダウンロードできます。" data-ruby="&lt;ruby&gt;提出先&lt;rt&gt;ていしゅつさき&lt;/rt&gt;&lt;/ruby&gt;は&lt;ruby&gt;松戸&lt;rt&gt;まつど&lt;/rt&gt;&lt;/ruby&gt;&lt;ruby&gt;市&lt;rt&gt;し&lt;/rt&gt;&lt;/ruby&gt;&lt;ruby&gt;議会&lt;rt&gt;ぎかい&lt;/rt&gt;&lt;/ruby&gt;&lt;ruby&gt;事務局&lt;rt&gt;じむきょく&lt;/rt&gt;&lt;/ruby&gt;（&lt;ruby&gt;議会棟&lt;rt&gt;ぎかいとう&lt;/rt&gt;&lt;/ruby&gt;1&lt;ruby&gt;階&lt;rt&gt;かい&lt;/rt&gt;&lt;/ruby&gt;）です。&lt;ruby&gt;書式例&lt;rt&gt;しょしきれい&lt;/rt&gt;&lt;/ruby&gt;は&lt;ruby&gt;公式ページ&lt;rt&gt;こうしきぺーじ&lt;/rt&gt;&lt;/ruby&gt;からダウンロードできます。">提出先は松戸市議会事務局（議会棟1階）です。書式例は公式ページからダウンロードできます。</p></div>
+<div class="detail">
     <p>松戸市議会事務局（〒271-8588 千葉県松戸市根本387番地の5 議会棟1階）<br>
     電話：議事調査課 047-366-7382</p>
     <p>公式情報：<a href="https://www.city.matsudo.chiba.jp/gikai/gaiyou/seiganchinjyou.html" target="_blank" rel="noopener">松戸市「請願と陳情」</a>（書式例のダウンロードもこちら）</p>
     <p class="note">このガイドは公式ページ（2024年2月13日更新）をもとに2026年12月19日に作成しました。手続きの詳細は提出前に公式ページと事務局でご確認ください。</p>
-  </section>
+  </div>
+</section>
 </main>
 <footer>
   これは政党チームみらいが運営しているものではありません。市民有志による非公式の解説サイトです。<br>
   ソースコード: <a href="https://github.com/iine-matsudo/mirai-gikai-matsudo" target="_blank" rel="noopener">iine-matsudo/mirai-gikai-matsudo</a>（AGPL-3.0）
 </footer>
+
+<script>
+(function(){
+  var mode='easy', rubyOn=false;
+  function apply(){
+    document.querySelectorAll('.easy').forEach(function(e){e.style.display=(mode==='easy')?'':'none';});
+    document.querySelectorAll('.detail').forEach(function(e){e.style.display=(mode==='detail')?'':'none';});
+    document.querySelectorAll('[data-mode]').forEach(function(b){b.setAttribute('aria-pressed', b.dataset.mode===mode?'true':'false');});
+    document.getElementById('rubyBtn').setAttribute('aria-pressed', rubyOn?'true':'false');
+    document.querySelectorAll('.rt').forEach(function(e){e.innerHTML = rubyOn ? e.dataset.ruby : e.dataset.plain;});
+  }
+  document.querySelectorAll('[data-mode]').forEach(function(b){b.addEventListener('click',function(){mode=b.dataset.mode;apply();});});
+  document.getElementById('rubyBtn').addEventListener('click',function(){rubyOn=!rubyOn;apply();});
+  apply();
+})();
+</script>
 </body>
 </html>
