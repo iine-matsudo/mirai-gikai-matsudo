@@ -182,13 +182,14 @@ function renderNowStatus(sessions) {
   let big, sub;
   if (cur) {
     const p = parse(cur);
-    big = "本日は会期中";
+    const dow = today.getDay();
+    big = (dow === 0 || dow === 6) ? "定例会の期間中です" : "いま会期中です";
     sub = cur.label + "（" + fmt(p[0]) + "〜" + fmt(p[1]) + "）" + (cur.voteDate ? "・採決は" + fmt(new Date(cur.voteDate+"T00:00:00")) + "予定" : "");
   } else if (today < next.start) {
-    big = "本日は閉会中";
+    big = "いまは閉会中です";
     sub = "次は" + next.label + "（" + fmt(next.start) + "〜" + fmt(next.end) + "）";
   } else {
-    big = "本日は閉会中";
+    big = "いまは閉会中です";
     sub = "次の定例会の日程は公式ページでご確認ください";
   }
   document.getElementById("now-status").innerHTML =
