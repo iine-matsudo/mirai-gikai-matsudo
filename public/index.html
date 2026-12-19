@@ -61,7 +61,7 @@
 <main>
   <div class="controls">
     <label for="session-select"><span class="rt" data-plain="会期" data-ruby="&lt;ruby&gt;会期&lt;rt&gt;かいき&lt;/rt&gt;&lt;/ruby&gt;">会期</span></label>
-    <select id="session-select"></select>
+    <div id="session-select" role="group" aria-label="会期の選択" style="display:flex;gap:6px;flex-wrap:wrap;"></div>
     <div class="toggle" role="group" aria-label="解説の詳しさ">
       <button id="btn-easy" aria-pressed="true">やさしく</button>
       <button id="btn-detail" aria-pressed="false">くわしく</button>
@@ -130,6 +130,7 @@ function renderFilters() {
 
 function render() {
   document.querySelectorAll('.rt').forEach(e => { e.innerHTML = ruby ? e.dataset.ruby : e.dataset.plain; });
+  if (window.__renderSessionButtons) window.__renderSessionButtons();
   if (data) {
     const chk = document.getElementById("checked");
     if (ruby) { chk.innerHTML = `<ruby>出典確認日<rt>しゅってんかくにんび</rt></ruby>: ${window.__checked}`; }
@@ -316,22 +317,27 @@ function rubyfy(text) {
 fetch("bills.json").then(r => r.json()).then(d => {
   data = d;
   const select = document.getElementById("session-select");
-  for (const s of d.sessions) {
-    const opt = document.createElement("option");
-    opt.value = s.id;
-    opt.textContent = s.label;
-    select.appendChild(opt);
-  }
+  window.__renderSessionButtons = () => {
+    select.innerHTML = "";
+    for (const s of d.sessions) {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.style.cssText = "padding:10px 14px;min-height:44px;border:1px solid var(--main);border-radius:8px;font-size:15px;cursor:pointer;background:" + (s === session ? "var(--main)" : "#fff") + ";color:" + (s === session ? "#fff" : "var(--main-dark)") + ";";
+      btn.setAttribute("aria-pressed", String(s === session));
+      if (ruby && s.labelRuby) { btn.innerHTML = s.labelRuby; } else { btn.textContent = s.label; }
+      btn.addEventListener("click", () => {
+        session = s;
+        category = "すべて";
+        if (!session.bills.length && (session.questions || []).length) view = "questions";
+        else if (view === "questions" && !(session.questions || []).length) view = "bills";
+        document.getElementById("source").href = session.sourceUrl;
+        document.getElementById("result").href = session.resultUrl;
+        render();
+      });
+      select.appendChild(btn);
+    }
+  };
   session = d.sessions[0];
-  select.addEventListener("change", () => {
-    session = d.sessions.find(s => s.id === select.value) || d.sessions[0];
-    category = "すべて";
-    if (!session.bills.length && (session.questions || []).length) view = "questions";
-    else if (view === "questions" && !(session.questions || []).length) view = "bills";
-    document.getElementById("source").href = session.sourceUrl;
-    document.getElementById("result").href = session.resultUrl;
-    render();
-  });
   document.getElementById("source").href = session.sourceUrl;
   document.getElementById("result").href = session.resultUrl;
   window.__checked = d.sourceChecked;
