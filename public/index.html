@@ -34,7 +34,7 @@
   .bill h2 { margin:0 0 6px; font-size:17px; line-height:1.5; }
   .badge { display:inline-block; font-size:12px; background:#fef3c7; color:#92400e; border-radius:999px; padding:2px 10px; margin:0 6px 8px 0; }
   .tag { display:inline-block; font-size:12px; background:#ecfdf5; color:#065f46; border-radius:999px; padding:2px 10px; margin:0 4px 8px 0; }
-  .bill p { margin:0; line-height:1.7; font-size:15px; }
+  .bill p { margin:0; line-height:1.9; font-size:15px; }
   .source { margin-top:10px; font-size:13px; }
   .chat { margin-top:12px; border-top:1px solid #e5e7eb; padding-top:12px; }
   .chat .row { display:flex; gap:8px; }
@@ -47,6 +47,7 @@
   .changelog ul { margin:0; padding-left:1.2em; }
   footer { max-width:760px; margin:0 auto; padding:16px 16px 32px; font-size:12px; color:var(--muted); line-height:1.8; }
   a { color:var(--main-dark); }
+  rt { font-size:0.55em; color:var(--muted); }
 </style>
 </head>
 <body>
@@ -62,6 +63,7 @@
       <button id="btn-easy" aria-pressed="true">やさしく</button>
       <button id="btn-detail" aria-pressed="false">くわしく</button>
     </div>
+    <button id="btn-ruby" aria-pressed="false" style="padding:10px 14px;min-height:44px;border:1px solid var(--main);border-radius:8px;background:#fff;color:var(--main-dark);font-size:15px;cursor:pointer;">ふりがな</button>
   </div>
   <div class="filters" id="filters" role="group" aria-label="分野で絞り込む"></div>
   <div id="bills"></div>
@@ -80,6 +82,7 @@
 </footer>
 <script>
 let mode = "easy";
+let ruby = false;
 let category = "すべて";
 let data = null;
 let session = null;
@@ -104,6 +107,10 @@ function renderFilters() {
 function render() {
   document.getElementById("btn-easy").setAttribute("aria-pressed", String(mode === "easy"));
   document.getElementById("btn-detail").setAttribute("aria-pressed", String(mode === "detail"));
+  const rubyBtn = document.getElementById("btn-ruby");
+  rubyBtn.setAttribute("aria-pressed", String(ruby));
+  rubyBtn.style.background = ruby ? "var(--main)" : "#fff";
+  rubyBtn.style.color = ruby ? "#fff" : "var(--main-dark)";
   renderFilters();
   const bills = session.bills.filter(b => category === "すべて" || b.category === category);
   document.getElementById("session").textContent =
@@ -133,8 +140,13 @@ function render() {
       s.textContent = t;
       tags.appendChild(s);
     }
-    el.querySelector("h2").textContent = `議案第${bill.no}号 ${bill.title}`;
-    el.querySelector("p").textContent = bill[mode];
+    if (ruby && bill.titleRuby) {
+      el.querySelector("h2").innerHTML = `議案第${bill.no}号 ` + bill.titleRuby;
+      el.querySelector("p").innerHTML = bill[mode + "Ruby"] || bill[mode];
+    } else {
+      el.querySelector("h2").textContent = `議案第${bill.no}号 ${bill.title}`;
+      el.querySelector("p").textContent = bill[mode];
+    }
     const src = el.querySelector(".source a");
     src.href = bill.sourceUrl;
     src.textContent = bill.sourceLabel;
@@ -181,6 +193,7 @@ function render() {
 
 document.getElementById("btn-easy").addEventListener("click", () => { mode = "easy"; render(); });
 document.getElementById("btn-detail").addEventListener("click", () => { mode = "detail"; render(); });
+document.getElementById("btn-ruby").addEventListener("click", () => { ruby = !ruby; render(); });
 
 fetch("bills.json").then(r => r.json()).then(d => {
   data = d;
