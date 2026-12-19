@@ -133,7 +133,12 @@ function renderFilters() {
         : session.bills.filter(b=>c==="すべて"||b.category===c).length;
       const label = src ? (src.themeRuby || src.categoryRuby) : c;
       btn.innerHTML = label + " " + count;
-    } else { btn.textContent = c; }
+    } else {
+      const count = view === "questions"
+        ? (session.questions || []).reduce((n,q)=>n+q.items.filter(i=>c==="すべて"||i.theme===c).length,0)
+        : session.bills.filter(b=>c==="すべて"||b.category===c).length;
+      btn.textContent = c + " " + count;
+    }
     btn.setAttribute("aria-pressed", String(c === category));
     btn.addEventListener("click", () => { category = c; render(); });
     wrap.appendChild(btn);
