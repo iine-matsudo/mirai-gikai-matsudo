@@ -13,10 +13,10 @@
 <meta property="og:image" content="https://mirai-gikai-matsudo.iine-matsudo.workers.dev/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <style>
-  :root { --main:#0f766e; --main-dark:#115e59; --bg:#f7f7f5; --card:#fff; --text:#1f2937; --muted:#4b5563; }
+  :root { --main:#2f5d3a; --main-dark:#23482c; --bg:#f7f5ef; --card:#fff; --text:#1f2937; --muted:#4b5563; }
   * { box-sizing:border-box; }
   body { margin:0; font-family:system-ui,-apple-system,"Hiragino Kaku Gothic ProN",sans-serif; background:var(--bg); color:var(--text); }
-  header { background:linear-gradient(rgba(6,60,55,.45),rgba(6,60,55,.65)), url('/hero.webp') center 40%/cover no-repeat; color:#fff; padding:20px 16px 18px; text-shadow:0 1px 3px rgba(0,0,0,.5); }
+  header { background:linear-gradient(rgba(35,72,44,.45),rgba(35,72,44,.65)), url('/hero.webp') center 40%/cover no-repeat; color:#fff; padding:20px 16px 18px; text-shadow:0 1px 3px rgba(0,0,0,.5); }
   .head-inner { max-width:760px; margin:0 auto; }
   .head-top { display:flex; justify-content:space-between; align-items:flex-start; gap:12px; }
   .switches { display:flex; flex-direction:column; gap:8px; flex:none; }
@@ -46,21 +46,21 @@
   .filters button[aria-pressed="true"] { background:var(--main); border-color:var(--main); color:#fff; }
   button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible { outline:3px solid #f59e0b; outline-offset:2px; }
   .cat-head { margin:22px 0 10px; }
-  .cat-head h2 { margin:0; font-size:19px; border-left:6px solid var(--main); padding-left:10px; }
+  .cat-head h2 { margin:0; font-size:19px; border-left:6px solid #7a4a2b; padding-left:10px; }
   .cat-head p { margin:4px 0 0 16px; font-size:13px; color:var(--muted); }
   .bill { background:var(--card); border-radius:12px; padding:16px; margin-bottom:12px; box-shadow:0 1px 3px rgba(0,0,0,.08); }
   .bill h2 { margin:0 0 6px; font-size:17px; line-height:1.5; }
   .bill .head { display:flex; gap:12px; align-items:flex-start; }
-  .bill .ico { width:52px; height:52px; border-radius:12px; background:#ecfdf5; display:flex; align-items:center; justify-content:center; font-size:26px; flex:none; }
+  .bill .ico { width:52px; height:52px; border-radius:12px; background:#eef4ea; display:flex; align-items:center; justify-content:center; font-size:26px; flex:none; }
   .badge { display:inline-block; font-size:12px; font-weight:700; background:#fef3c7; color:#92400e; border-radius:999px; padding:3px 12px; margin:0 6px 8px 0; }
-  .badge.ok { background:#0f766e; color:#fff; }
+  .badge.ok { background:#2f5d3a; color:#fff; }
   .badge.ng { background:#b91c1c; color:#fff; }
   .badge.wait { background:#f59e0b; color:#fff; }
   #now-status { max-width:760px; margin:12px auto 0; padding:0 16px; }
-  #now-status .box { background:#fff; border:1px solid #d1d5db; border-left:6px solid var(--main); border-radius:10px; padding:12px 16px; display:flex; flex-wrap:wrap; gap:6px 14px; align-items:baseline; }
+  #now-status .box { background:#fff; border:1px solid #d1d5db; border-left:6px solid #7a4a2b; border-radius:10px; padding:12px 16px; display:flex; flex-wrap:wrap; gap:6px 14px; align-items:baseline; }
   #now-status .big { font-size:18px; font-weight:700; }
   #now-status .sub { font-size:13px; color:var(--muted); }
-  .tag { display:inline-block; font-size:12px; background:#ecfdf5; color:#065f46; border-radius:999px; padding:2px 10px; margin:0 4px 8px 0; }
+  .tag { display:inline-block; font-size:12px; background:#eef4ea; color:#2f5d3a; border-radius:999px; padding:2px 10px; margin:0 4px 8px 0; }
   .bill p { margin:0; line-height:1.9; font-size:15px; }
   .source { margin-top:10px; font-size:13px; }
   .chat { margin-top:12px; border-top:1px solid #e5e7eb; padding-top:12px; }
@@ -68,7 +68,7 @@
   .chat input { flex:1; padding:10px; min-height:44px; border:1px solid #9ca3af; border-radius:8px; font-size:15px; min-width:0; }
   .chat button { padding:10px 16px; min-height:44px; border:0; border-radius:8px; background:var(--main); color:#fff; font-size:15px; cursor:pointer; }
   .chat button:disabled { background:#9ca3af; }
-  .answer { margin-top:10px; background:#f0fdfa; border-radius:8px; padding:10px 12px; font-size:14px; line-height:1.7; white-space:pre-wrap; }
+  .answer { margin-top:10px; background:#f3f6ee; border-radius:8px; padding:10px 12px; font-size:14px; line-height:1.7; white-space:pre-wrap; }
   .meta, .changelog { max-width:760px; margin:0 auto; padding:0 16px; font-size:13px; color:var(--muted); line-height:1.8; }
   .changelog h2 { font-size:15px; color:var(--text); margin:16px 0 4px; }
   .changelog ul { margin:0; padding-left:1.2em; }
