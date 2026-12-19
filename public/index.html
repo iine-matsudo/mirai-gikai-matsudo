@@ -196,10 +196,10 @@ document.getElementById("btn-easy").setAttribute("aria-pressed", String(mode ===
       tags.appendChild(s);
     }
     if (ruby && bill.titleRuby) {
-      el.querySelector("h2").innerHTML = `議案第${bill.no}号 ` + bill.titleRuby;
+      el.querySelector("h2").innerHTML = `${bill.kind || "議案"}第${bill.no}号 ` + bill.titleRuby;
       el.querySelector("p").innerHTML = bill[mode + "Ruby"] || bill[mode];
     } else {
-      el.querySelector("h2").textContent = `議案第${bill.no}号 ${bill.title}`;
+      el.querySelector("h2").textContent = `${bill.kind || "議案"}第${bill.no}号 ${bill.title}`;
       el.querySelector("p").textContent = bill[mode];
     }
     const src = el.querySelector(".source a");
@@ -217,7 +217,7 @@ document.getElementById("btn-easy").setAttribute("aria-pressed", String(mode ===
     }
     const input = el.querySelector("input");
     input.placeholder = "この議案について質問する";
-    input.setAttribute("aria-label", `議案第${bill.no}号について質問する`);
+    input.setAttribute("aria-label", `${bill.kind || "議案"}第${bill.no}号について質問する`);
     const button = el.querySelector(".chat button");
     const answer = el.querySelector(".answer");
     async function ask() {
