@@ -16,9 +16,15 @@
   :root { --main:#4e7d55; --main-dark:#3d6544; --bg:#faf8f2; --card:#fff; --text:#1f2937; --muted:#4b5563; }
   * { box-sizing:border-box; }
   body { margin:0; font-family:system-ui,-apple-system,"Hiragino Kaku Gothic ProN",sans-serif; background:var(--bg); color:var(--text); }
-  header { background:var(--main); color:#fff; padding:20px 118px 20px 16px; position:relative; }
-  #rubyBtn { position:absolute; top:12px; right:12px; min-height:40px; padding:8px 14px; border-radius:999px; border:1px solid #fff; background:#fff; color:var(--main-dark); font-size:14px; cursor:pointer; }
-  #rubyBtn[aria-pressed="true"] { background:var(--main-dark); color:#fff; }
+  header { background:linear-gradient(rgba(61,101,68,.40),rgba(61,101,68,.60)), url('/hero.webp') center 40%/cover no-repeat; color:#fff; padding:20px 16px 18px; text-shadow:0 1px 3px rgba(0,0,0,.5); }
+  .head-inner { max-width:760px; margin:0 auto; }
+  .head-top { display:flex; justify-content:space-between; align-items:flex-start; gap:12px; }
+  .switches { display:flex; flex-direction:column; gap:8px; flex:none; }
+  .sw { display:flex; align-items:center; gap:8px; background:rgba(255,255,255,.92); border:0; border-radius:999px; padding:6px 8px 6px 14px; min-height:40px; font-size:13px; font-weight:700; color:var(--main-dark); cursor:pointer; }
+  .sw .knob { width:34px; height:20px; border-radius:999px; background:#d1d5db; position:relative; flex:none; transition:background .2s; }
+  .sw .knob::after { content:""; position:absolute; top:2px; left:2px; width:16px; height:16px; border-radius:50%; background:#fff; transition:left .2s; }
+  .sw[aria-pressed="true"] .knob { background:var(--main); }
+  .sw[aria-pressed="true"] .knob::after { left:16px; }
   header h1 { margin:0 0 4px; font-size:22px; }
   header p { margin:0; font-size:13px; }
   header a { color:#fff; }
@@ -45,15 +51,20 @@
 </head>
 <body>
 <header>
-  <button type="button" id="rubyBtn" aria-pressed="false">ふりがな</button>
-  <h1><span class="rt" data-plain="市議会のしくみ・年間の流れ" data-ruby="&lt;ruby&gt;市&lt;rt&gt;し&lt;/rt&gt;&lt;/ruby&gt;&lt;ruby&gt;議会&lt;rt&gt;ぎかい&lt;/rt&gt;&lt;/ruby&gt;のしくみ・&lt;ruby&gt;年間&lt;rt&gt;ねんかん&lt;/rt&gt;&lt;/ruby&gt;の&lt;ruby&gt;流れ&lt;rt&gt;ながれ&lt;/rt&gt;&lt;/ruby&gt;">市議会のしくみ・年間の流れ</span></h1>
-  <p><a href="/"><span class="rt" data-plain="みらい議会＠松戸市" data-ruby="みらい&lt;ruby&gt;議会&lt;rt&gt;ぎかい&lt;/rt&gt;&lt;/ruby&gt;＠&lt;ruby&gt;松戸&lt;rt&gt;まつど&lt;/rt&gt;&lt;/ruby&gt;&lt;ruby&gt;市&lt;rt&gt;し&lt;/rt&gt;&lt;/ruby&gt;">みらい議会＠松戸市</span></a><span class="rt" data-plain=" ＞ 地方議会のしくみガイド" data-ruby=" ＞ &lt;ruby&gt;地方&lt;rt&gt;ちほう&lt;/rt&gt;&lt;/ruby&gt;&lt;ruby&gt;議会&lt;rt&gt;ぎかい&lt;/rt&gt;&lt;/ruby&gt;のしくみガイド"> ＞ 地方議会のしくみガイド</span></p>
+  <div class="head-inner">
+    <div class="head-top">
+      <div>
+        <h1><span class="rt" data-plain="市議会のしくみ・年間の流れ" data-ruby="&lt;ruby&gt;市&lt;rt&gt;し&lt;/rt&gt;&lt;/ruby&gt;&lt;ruby&gt;議会&lt;rt&gt;ぎかい&lt;/rt&gt;&lt;/ruby&gt;のしくみ・&lt;ruby&gt;年間&lt;rt&gt;ねんかん&lt;/rt&gt;&lt;/ruby&gt;の&lt;ruby&gt;流れ&lt;rt&gt;ながれ&lt;/rt&gt;&lt;/ruby&gt;">市議会のしくみ・年間の流れ</span></h1>
+        <p><a href="/"><span class="rt" data-plain="みらい議会＠松戸市" data-ruby="みらい&lt;ruby&gt;議会&lt;rt&gt;ぎかい&lt;/rt&gt;&lt;/ruby&gt;＠&lt;ruby&gt;松戸&lt;rt&gt;まつど&lt;/rt&gt;&lt;/ruby&gt;&lt;ruby&gt;市&lt;rt&gt;し&lt;/rt&gt;&lt;/ruby&gt;">みらい議会＠松戸市</span></a><span class="rt" data-plain=" ＞ 地方議会のしくみガイド" data-ruby=" ＞ &lt;ruby&gt;地方&lt;rt&gt;ちほう&lt;/rt&gt;&lt;/ruby&gt;&lt;ruby&gt;議会&lt;rt&gt;ぎかい&lt;/rt&gt;&lt;/ruby&gt;のしくみガイド"> ＞ 地方議会のしくみガイド</span></p>
+      </div>
+      <div class="switches">
+        <button type="button" id="rubyBtn" class="sw" aria-pressed="false" aria-label="ふりがなを切り替える"><span>ふりがな</span><span class="knob" aria-hidden="true"></span></button>
+        <button type="button" id="modeBtn" class="sw" aria-pressed="true" aria-label="解説の詳しさを切り替える"><span id="modeLabel">やさしく</span><span class="knob" aria-hidden="true"></span></button>
+      </div>
+    </div>
+  </div>
 </header>
 <main>
-<div class="controls" role="group" aria-label="表示の切り替え">
-<button type="button" data-mode="easy" aria-pressed="true">やさしく</button>
-<button type="button" data-mode="detail" aria-pressed="false">くわしく</button>
-</div>
   <section>
     <h2><span class="rt" data-plain="市議会と市長の役割" data-ruby="&lt;ruby&gt;市&lt;rt&gt;し&lt;/rt&gt;&lt;/ruby&gt;&lt;ruby&gt;議会&lt;rt&gt;ぎかい&lt;/rt&gt;&lt;/ruby&gt;と&lt;ruby&gt;市長&lt;rt&gt;しちょう&lt;/rt&gt;&lt;/ruby&gt;の&lt;ruby&gt;役割&lt;rt&gt;やくわり&lt;/rt&gt;&lt;/ruby&gt;">市議会と市長の役割</span></h2>
 <div class="easy"><svg class="fig" viewBox="0 0 298 74" role="img" aria-label="市民が議員と市長を選ぶ図"><g><rect x="6" y="8" width="72" height="58" rx="12" fill="#4e7d55"/><text class="svg-rt" opacity="0.85" letter-spacing="1" x="42.0" y="26" text-anchor="middle" font-size="10" fill="#fff">しみん</text><text x="42.0" y="50" text-anchor="middle" font-size="15" font-weight="600" fill="#fff">市民</text></g><text x="86" y="45" text-anchor="middle" font-size="16" fill="#9ca3af">→</text><g><rect x="98" y="8" width="72" height="58" rx="12" fill="#4e7d55"/><text class="svg-rt" opacity="0.85" letter-spacing="1" x="134.0" y="26" text-anchor="middle" font-size="10" fill="#fff">せんきょ</text><text x="134.0" y="50" text-anchor="middle" font-size="15" font-weight="600" fill="#fff">選挙</text></g><text x="178" y="45" text-anchor="middle" font-size="16" fill="#9ca3af">→</text><g><rect x="190" y="8" width="102" height="58" rx="12" fill="#4e7d55"/><text class="svg-rt" opacity="0.85" letter-spacing="1" x="241.0" y="26" text-anchor="middle" font-size="10" fill="#fff">ぎいんとしちょう</text><text x="241.0" y="50" text-anchor="middle" font-size="15" font-weight="600" fill="#fff">議員と市長</text></g></svg><p class="easy-text rt" data-plain="市民は選挙で市議会議員と市長を選びます。議会は予算や条例を決め、市長は決まったことに沿って市政を進めます。任期はどちらも4年です。" data-ruby="&lt;ruby&gt;市民&lt;rt&gt;しみん&lt;/rt&gt;&lt;/ruby&gt;は&lt;ruby&gt;選挙&lt;rt&gt;せんきょ&lt;/rt&gt;&lt;/ruby&gt;で&lt;ruby&gt;市&lt;rt&gt;し&lt;/rt&gt;&lt;/ruby&gt;&lt;ruby&gt;議会&lt;rt&gt;ぎかい&lt;/rt&gt;&lt;/ruby&gt;&lt;ruby&gt;議員&lt;rt&gt;ぎいん&lt;/rt&gt;&lt;/ruby&gt;と&lt;ruby&gt;市長&lt;rt&gt;しちょう&lt;/rt&gt;&lt;/ruby&gt;を&lt;ruby&gt;選び&lt;rt&gt;えらび&lt;/rt&gt;&lt;/ruby&gt;ます。&lt;ruby&gt;議会&lt;rt&gt;ぎかい&lt;/rt&gt;&lt;/ruby&gt;は&lt;ruby&gt;予算&lt;rt&gt;よさん&lt;/rt&gt;&lt;/ruby&gt;や&lt;ruby&gt;条例&lt;rt&gt;じょうれい&lt;/rt&gt;&lt;/ruby&gt;を&lt;ruby&gt;決め&lt;rt&gt;きめ&lt;/rt&gt;&lt;/ruby&gt;、&lt;ruby&gt;市長&lt;rt&gt;しちょう&lt;/rt&gt;&lt;/ruby&gt;は&lt;ruby&gt;決ま&lt;rt&gt;きま&lt;/rt&gt;&lt;/ruby&gt;ったことに&lt;ruby&gt;沿って&lt;rt&gt;そって&lt;/rt&gt;&lt;/ruby&gt;&lt;ruby&gt;市政&lt;rt&gt;しせい&lt;/rt&gt;&lt;/ruby&gt;を&lt;ruby&gt;進めます&lt;rt&gt;すすめます&lt;/rt&gt;&lt;/ruby&gt;。&lt;ruby&gt;任期&lt;rt&gt;にんき&lt;/rt&gt;&lt;/ruby&gt;はどちらも4&lt;ruby&gt;年&lt;rt&gt;ねん&lt;/rt&gt;&lt;/ruby&gt;です。">市民は選挙で市議会議員と市長を選びます。議会は予算や条例を決め、市長は決まったことに沿って市政を進めます。任期はどちらも4年です。</p></div>
@@ -150,7 +161,7 @@
       });
     });
   }
-  document.querySelectorAll('[data-mode]').forEach(function(b){b.setAttribute('aria-pressed', b.dataset.mode===mode?'true':'false');});
+  var mb=document.getElementById('modeBtn'); mb.setAttribute('aria-pressed', mode==='easy'?'true':'false'); document.getElementById('modeLabel').textContent=(mode==='easy')?'やさしく':'くわしく';
     document.getElementById('rubyBtn').setAttribute('aria-pressed', rubyOn?'true':'false');
     document.body.classList.toggle('ruby-on', rubyOn);
     compactFigs(rubyOn);
@@ -173,7 +184,7 @@
       });
     });
   }
-  document.querySelectorAll('[data-mode]').forEach(function(b){b.addEventListener('click',function(){mode=b.dataset.mode;apply();});});
+  document.getElementById('modeBtn').addEventListener('click',function(){mode=(mode==='easy')?'detail':'easy';apply();});
   document.getElementById('rubyBtn').addEventListener('click',function(){rubyOn=!rubyOn;apply();});
   apply();
 })();
