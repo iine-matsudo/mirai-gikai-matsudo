@@ -255,8 +255,6 @@ function render() {
 document.getElementById("mode-switch").setAttribute("aria-pressed", String(mode === "easy"));
   const rubyBtn = document.getElementById("btn-ruby");
   rubyBtn.setAttribute("aria-pressed", String(ruby));
-  rubyBtn.style.background = ruby ? "var(--main)" : "#fff";
-  rubyBtn.style.color = ruby ? "#fff" : "var(--main-dark)";
   renderFilters();
   document.getElementById("btn-view-bills").setAttribute("aria-pressed", String(view === "bills"));
   document.getElementById("btn-view-questions").setAttribute("aria-pressed", String(view === "questions"));
