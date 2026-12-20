@@ -264,14 +264,16 @@ function render() {
         if (ruby && item && item.titleRuby) title.innerHTML = item.titleRuby;
         else title.textContent = item ? item.title : "";
         topic.appendChild(title);
-        [["議員", pair.q, false], ["市", pair.a, true]].forEach(([whoText, text, isCity]) => {
+        [["議員", mode==="easy" ? (pair.qEasy||pair.q) : (pair.qDetail||pair.q), false], ["市", mode==="easy" ? (pair.aEasy||pair.a) : (pair.aDetail||pair.a), true]].forEach(([whoText, text, isCity]) => {
           const row = document.createElement("div");
           row.style.cssText = "display:flex;margin-bottom:6px;" + (isCity ? "justify-content:flex-end;" : "justify-content:flex-start;");
           const bubble = document.createElement("div");
           bubble.style.cssText = "max-width:85%;padding:9px 13px;line-height:1.8;font-size:15px;border-radius:16px;" + (isCity ? "background:#dcead2;border-bottom-right-radius:4px;" : "background:#f0f0ea;border-bottom-left-radius:4px;");
           const who = document.createElement("div");
           who.style.cssText = "font-size:11px;color:#666;margin-bottom:2px;";
-          who.textContent = whoText;
+          who.innerHTML = (isCity
+            ? '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#3d6544" stroke-width="2" style="vertical-align:-2px;margin-right:4px"><path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-6h6v6"/></svg>'
+            : '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#666" stroke-width="2" style="vertical-align:-2px;margin-right:4px"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg>') + whoText;
           const body = document.createElement("div");
           if (ruby) body.innerHTML = rubyfy(text); else body.textContent = text;
           bubble.appendChild(who); bubble.appendChild(body);
