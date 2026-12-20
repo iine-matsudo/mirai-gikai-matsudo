@@ -264,6 +264,18 @@ function render() {
         if (ruby && item && item.titleRuby) title.innerHTML = item.titleRuby;
         else title.textContent = item ? item.title : "";
         topic.appendChild(title);
+        const bgText = mode==="easy" ? pair.bgEasy : pair.bgDetail;
+        if (bgText) {
+          const bg = document.createElement("div");
+          bg.style.cssText = "font-size:13px;line-height:1.7;color:#555;background:#faf8f2;border-left:3px solid #a06a42;padding:8px 10px;margin-bottom:8px;border-radius:4px;";
+          const bgLabel = document.createElement("span");
+          bgLabel.style.cssText = "font-weight:bold;color:#a06a42;margin-right:6px;";
+          bgLabel.textContent = "背景";
+          const bgBody = document.createElement("span");
+          if (ruby) bgBody.innerHTML = rubyfy(bgText); else bgBody.textContent = bgText;
+          bg.appendChild(bgLabel); bg.appendChild(bgBody);
+          topic.appendChild(bg);
+        }
         [["議員", mode==="easy" ? (pair.qEasy||pair.q) : (pair.qDetail||pair.q), false], ["市", mode==="easy" ? (pair.aEasy||pair.a) : (pair.aDetail||pair.a), true]].forEach(([whoText, text, isCity]) => {
           const row = document.createElement("div");
           row.style.cssText = "display:flex;margin-bottom:6px;" + (isCity ? "justify-content:flex-end;" : "justify-content:flex-start;");
