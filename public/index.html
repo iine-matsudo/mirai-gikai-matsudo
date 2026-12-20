@@ -253,7 +253,34 @@ function render() {
       ul.appendChild(li);
     }
     el.appendChild(ul);
-    if (q.summaryEasy) {
+    if (q.qa && q.qa.length) {
+      const box = document.createElement("div");
+      box.style.cssText = "margin-top:10px;display:flex;flex-direction:column;gap:14px;";
+      q.qa.forEach((pair, idx) => {
+        const topic = document.createElement("div");
+        const title = document.createElement("div");
+        title.style.cssText = "font-size:13px;font-weight:bold;color:#3d6544;margin-bottom:6px;";
+        const item = q.items[idx];
+        if (ruby && item && item.titleRuby) title.innerHTML = item.titleRuby;
+        else title.textContent = item ? item.title : "";
+        topic.appendChild(title);
+        [["議員", pair.q, false], ["市", pair.a, true]].forEach(([whoText, text, isCity]) => {
+          const row = document.createElement("div");
+          row.style.cssText = "display:flex;margin-bottom:6px;" + (isCity ? "justify-content:flex-end;" : "justify-content:flex-start;");
+          const bubble = document.createElement("div");
+          bubble.style.cssText = "max-width:85%;padding:9px 13px;line-height:1.8;font-size:15px;border-radius:16px;" + (isCity ? "background:#dcead2;border-bottom-right-radius:4px;" : "background:#f0f0ea;border-bottom-left-radius:4px;");
+          const who = document.createElement("div");
+          who.style.cssText = "font-size:11px;color:#666;margin-bottom:2px;";
+          who.textContent = whoText;
+          const body = document.createElement("div");
+          if (ruby) body.innerHTML = rubyfy(text); else body.textContent = text;
+          bubble.appendChild(who); bubble.appendChild(body);
+          row.appendChild(bubble); topic.appendChild(row);
+        });
+        box.appendChild(topic);
+      });
+      el.appendChild(box);
+    } else if (q.summaryEasy) {
       const raw = mode === "easy" ? q.summaryEasy : q.summaryDetail;
       const rawRuby = mode === "easy" ? q.summaryEasyRuby : q.summaryDetailRuby;
       const box = document.createElement("div");
