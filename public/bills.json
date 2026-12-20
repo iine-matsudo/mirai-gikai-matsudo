@@ -4,6 +4,11 @@
  "changelog": [
   {
    "date": "2026-12-21",
+   "text": "会議録リンクを発言単位にし、一般質問の背景を追加しました（鈴木大介・岩瀬麻理議員分）",
+   "textRuby": "<ruby>会議録<rt>かいぎろく</rt></ruby>リンクを<ruby>発言<rt>はつげん</rt></ruby><ruby>単位<rt>たんい</rt></ruby>にし、<ruby>一般質問<rt>いっぱんしつもん</rt></ruby>の<ruby>背景<rt>はいけい</rt></ruby>を<ruby>追加<rt>ついか</rt></ruby>しました（<ruby>鈴木<rt>すずき</rt></ruby><ruby>大介<rt>だいすけ</rt></ruby>・<ruby>岩瀬<rt>いわせ</rt></ruby><ruby>麻理<rt>まり</rt></ruby><ruby>議員<rt>ぎいん</rt></ruby><ruby>分<rt>ふん</rt></ruby>）"
+  },
+  {
+   "date": "2026-12-21",
    "text": "一般質問に質問の背景を追加し始めました（広瀬優斗議員分）",
    "textRuby": "<ruby>一般質問<rt>いっぱんしつもん</rt></ruby>に<ruby>質問<rt>しつもん</rt></ruby>の<ruby>背景<rt>はいけい</rt></ruby>を<ruby>追加<rt>ついか</rt></ruby>し<ruby>始め<rt>はじめ</rt></ruby>ました（<ruby>広瀬<rt>ひろせ</rt></ruby><ruby>優斗<rt>ゆうと</rt></ruby><ruby>議員<rt>ぎいん</rt></ruby><ruby>分<rt>ふん</rt></ruby>）"
   },
@@ -1376,7 +1381,7 @@
      "partyRuby": "<ruby>松戸志政会<rt>まつどしせいかい</rt></ruby>",
      "summaryEasy": "議員「外国人住民の保険料や税金は、ちゃんと納められていますか？学校の雨漏りや、五香・常盤平の浸水対策はどうしますか？」\n市「外国人住民の国民健康保険料の収納率は約78％で、全体の約91％より低いです。学校の体育館や校舎の改修は計画的に進め、浸水対策も段階的に進めます。」",
      "summaryDetail": "議員「外国人住民の国保料や市民税の収納率はどうなっていますか？入国初年度の前納制度は？千葉豪雨の雨漏り被害と対策は？五香・常盤平の浸水対策は？」\n市「国保料は約78％（全体約91％）、個人市民税は約90％（全体約96％）です。前納制度は調査研究します。校舎は小30校・中8校、体育館は小40校・中9校で雨漏りがあり、屋根改修・防水を優先順位を定めて進めます。浸水対策は雨水貯留や下水道分流化の調査を段階的に進めます。」",
-     "minutesUrl": "https://ssp.kaigiroku.net/tenant/matsudo/SpMinuteView.html?tenant_id=392&council_id=492&schedule_id=3",
+     "minutesUrl": "https://ssp.kaigiroku.net/tenant/matsudo/SpMinuteView.html?council_id=492&schedule_id=3&minute_id=6&is_search=true",
      "summaryEasyRuby": "<ruby>議員<rt>ぎいん</rt></ruby>「<ruby>外国人<rt>がいこくじん</rt></ruby><ruby>住民<rt>じゅうみん</rt></ruby>の<ruby>保険料<rt>ほけんりょう</rt></ruby>や<ruby>税金<rt>ぜいきん</rt></ruby>は、ちゃんと<ruby>納め<rt>おさめ</rt></ruby>られていますか？<ruby>学校<rt>がっこう</rt></ruby>の<ruby>雨漏り<rt>あまもり</rt></ruby>や、<ruby>五香<rt>ごこう</rt></ruby>・<ruby>常盤平<rt>ときわだいら</rt></ruby>の<ruby>浸水<rt>しんすい</rt></ruby><ruby>対策<rt>たいさく</rt></ruby>はどうしますか？」\n<ruby>市<rt>し</rt></ruby>「<ruby>外国人<rt>がいこくじん</rt></ruby><ruby>住民<rt>じゅうみん</rt></ruby>の<ruby>国民健康保険<rt>こくみんけんこうほけん</rt></ruby><ruby>料<rt>りょう</rt></ruby>の<ruby>収納<rt>しゅうのう</rt></ruby><ruby>率<rt>りつ</rt></ruby>は<ruby>約<rt>やく</rt></ruby>78％で、<ruby>全体<rt>ぜんたい</rt></ruby>の<ruby>約<rt>やく</rt></ruby>91％より<ruby>低い<rt>ひくい</rt></ruby>です。<ruby>学校<rt>がっこう</rt></ruby>の<ruby>体育館<rt>たいいくかん</rt></ruby>や<ruby>校舎<rt>こうしゃ</rt></ruby>の<ruby>改修<rt>かいしゅう</rt></ruby>は<ruby>計画的<rt>けいかくてき</rt></ruby>に<ruby>進め<rt>すすめ</rt></ruby>、<ruby>浸水<rt>しんすい</rt></ruby><ruby>対策<rt>たいさく</rt></ruby>も<ruby>段階的<rt>だんかいてき</rt></ruby>に<ruby>進め<rt>すすめ</rt></ruby>ます。」",
      "summaryDetailRuby": "<ruby>議員<rt>ぎいん</rt></ruby>「<ruby>外国人<rt>がいこくじん</rt></ruby><ruby>住民<rt>じゅうみん</rt></ruby>の<ruby>国保<rt>こくほ</rt></ruby><ruby>料<rt>りょう</rt></ruby>や<ruby>市民税<rt>しみんぜい</rt></ruby>の<ruby>収納<rt>しゅうのう</rt></ruby><ruby>率<rt>りつ</rt></ruby>はどうなっていますか？<ruby>入国<rt>にゅうこく</rt></ruby><ruby>初年度<rt>しょねんど</rt></ruby>の<ruby>前納<rt>ぜんのう</rt></ruby><ruby>制度<rt>せいど</rt></ruby>は？<ruby>千葉<rt>ちば</rt></ruby><ruby>豪雨<rt>ごうう</rt></ruby>の<ruby>雨漏り<rt>あまもり</rt></ruby><ruby>被害<rt>ひがい</rt></ruby>と<ruby>対策<rt>たいさく</rt></ruby>は？<ruby>五香<rt>ごこう</rt></ruby>・<ruby>常盤平<rt>ときわだいら</rt></ruby>の<ruby>浸水<rt>しんすい</rt></ruby><ruby>対策<rt>たいさく</rt></ruby>は？」\n<ruby>市<rt>し</rt></ruby>「<ruby>国保<rt>こくほ</rt></ruby><ruby>料<rt>りょう</rt></ruby>は<ruby>約<rt>やく</rt></ruby>78％（<ruby>全体<rt>ぜんたい</rt></ruby><ruby>約<rt>やく</rt></ruby>91％）、<ruby>個人<rt>こじん</rt></ruby><ruby>市民税<rt>しみんぜい</rt></ruby>は<ruby>約<rt>やく</rt></ruby>90％（<ruby>全体<rt>ぜんたい</rt></ruby><ruby>約<rt>やく</rt></ruby>96％）です。<ruby>前納<rt>ぜんのう</rt></ruby><ruby>制度<rt>せいど</rt></ruby>は<ruby>調査研究<rt>ちょうさけんきゅう</rt></ruby>します。<ruby>校舎<rt>こうしゃ</rt></ruby>は<ruby>小<rt>しょう</rt></ruby>30<ruby>校<rt>こう</rt></ruby>・<ruby>中<rt>なか</rt></ruby>8<ruby>校<rt>こう</rt></ruby>、<ruby>体育館<rt>たいいくかん</rt></ruby>は<ruby>小<rt>しょう</rt></ruby>40<ruby>校<rt>こう</rt></ruby>・<ruby>中<rt>なか</rt></ruby>9<ruby>校<rt>こう</rt></ruby>で<ruby>雨漏り<rt>あまもり</rt></ruby>があり、<ruby>屋根<rt>やね</rt></ruby><ruby>改修<rt>かいしゅう</rt></ruby>・<ruby>防水<rt>ぼうすい</rt></ruby>を<ruby>優先順位<rt>ゆうせんじゅんい</rt></ruby>を<ruby>定め<rt>さだめ</rt></ruby>て<ruby>進め<rt>すすめ</rt></ruby>ます。<ruby>浸水<rt>しんすい</rt></ruby><ruby>対策<rt>たいさく</rt></ruby>は<ruby>雨水<rt>あまみず</rt></ruby><ruby>貯留<rt>ちょりゅう</rt></ruby>や<ruby>下水道<rt>げすいどう</rt></ruby><ruby>分流<rt>ぶんりゅう</rt></ruby><ruby>化<rt>か</rt></ruby>の<ruby>調査<rt>ちょうさ</rt></ruby>を<ruby>段階的<rt>だんかいてき</rt></ruby>に<ruby>進め<rt>すすめ</rt></ruby>ます。」",
      "qa": [
@@ -1436,7 +1441,7 @@
      "partyRuby": "<ruby>松戸志政会<rt>まつどしせいかい</rt></ruby>",
      "summaryEasy": "議員「PTAの入会手続きが形式ばって負担になっていませんか？外国人住民と一緒に地域を守る取り組みは？」\n市「法令に沿った手続きは必要ですが、学校ごとの良い取り組みは尊重します。ごみ出しルールは6つの言語で知らせ、防災訓練への参加も呼びかけます。」",
      "summaryDetail": "議員「PTAの加入意思確認や個人情報の手続きは負担ではありませんか？外国籍市民の防犯・ごみ出し・防災への参画は？」\n市「手続きは法令上必要です。教育委員会がPTAを統括する立場にはなく、校長会議等で指導・助言します。防犯指導員は現在1名で、ごみ出しは6言語チラシや日本語学校での説明会で周知しています。合同パトロールの新設は明言しませんが、防災では『支える側』としての参画を後押しします。」",
-     "minutesUrl": "https://ssp.kaigiroku.net/tenant/matsudo/SpMinuteView.html?tenant_id=392&council_id=492&schedule_id=3",
+     "minutesUrl": "https://ssp.kaigiroku.net/tenant/matsudo/SpMinuteView.html?council_id=492&schedule_id=3&minute_id=14&is_search=true",
      "summaryEasyRuby": "<ruby>議員<rt>ぎいん</rt></ruby>「PTAの<ruby>入会<rt>にゅうかい</rt></ruby><ruby>手続き<rt>てつづき</rt></ruby>が<ruby>形式<rt>けいしき</rt></ruby>ばって<ruby>負担<rt>ふたん</rt></ruby>になっていませんか？<ruby>外国人<rt>がいこくじん</rt></ruby><ruby>住民<rt>じゅうみん</rt></ruby>と<ruby>一緒に<rt>いっしょに</rt></ruby><ruby>地域<rt>ちいき</rt></ruby>を<ruby>守る<rt>まもる</rt></ruby><ruby>取り組み<rt>とりくみ</rt></ruby>は？」\n<ruby>市<rt>し</rt></ruby>「<ruby>法令<rt>ほうれい</rt></ruby>に<ruby>沿っ<rt>そっ</rt></ruby>た<ruby>手続き<rt>てつづき</rt></ruby>は<ruby>必要<rt>ひつよう</rt></ruby>ですが、<ruby>学校<rt>がっこう</rt></ruby>ごとの<ruby>良い<rt>よい</rt></ruby><ruby>取り組み<rt>とりくみ</rt></ruby>は<ruby>尊重<rt>そんちょう</rt></ruby>します。ごみ<ruby>出し<rt>だし</rt></ruby>ルールは6つの<ruby>言語<rt>げんご</rt></ruby>で<ruby>知らせ<rt>しらせ</rt></ruby>、<ruby>防災訓練<rt>ぼうさいくんれん</rt></ruby>への<ruby>参加<rt>さんか</rt></ruby>も<ruby>呼び<rt>よび</rt></ruby>かけます。」",
      "summaryDetailRuby": "<ruby>議員<rt>ぎいん</rt></ruby>「PTAの<ruby>加入<rt>かにゅう</rt></ruby><ruby>意思<rt>いし</rt></ruby><ruby>確認<rt>かくにん</rt></ruby>や<ruby>個人情報<rt>こじんじょうほう</rt></ruby>の<ruby>手続き<rt>てつづき</rt></ruby>は<ruby>負担<rt>ふたん</rt></ruby>ではありませんか？<ruby>外国籍<rt>がいこくせき</rt></ruby><ruby>市民<rt>しみん</rt></ruby>の<ruby>防犯<rt>ぼうはん</rt></ruby>・ごみ<ruby>出し<rt>だし</rt></ruby>・<ruby>防災<rt>ぼうさい</rt></ruby>への<ruby>参画<rt>さんかく</rt></ruby>は？」\n<ruby>市<rt>し</rt></ruby>「<ruby>手続き<rt>てつづき</rt></ruby>は<ruby>法令<rt>ほうれい</rt></ruby><ruby>上<rt>うえ</rt></ruby><ruby>必要<rt>ひつよう</rt></ruby>です。<ruby>教育委員会<rt>きょういくいいんかい</rt></ruby>がPTAを<ruby>統括<rt>とうかつ</rt></ruby>する<ruby>立場<rt>たちば</rt></ruby>にはなく、<ruby>校長<rt>こうちょう</rt></ruby><ruby>会議<rt>かいぎ</rt></ruby><ruby>等<rt>など</rt></ruby>で<ruby>指導<rt>しどう</rt></ruby>・<ruby>助言<rt>じょげん</rt></ruby>します。<ruby>防犯<rt>ぼうはん</rt></ruby><ruby>指導員<rt>しどういん</rt></ruby>は<ruby>現在<rt>げんざい</rt></ruby>1<ruby>名で<rt>めいで</rt></ruby>、ごみ<ruby>出し<rt>だし</rt></ruby>は6<ruby>言語<rt>げんご</rt></ruby>チラシや<ruby>日本語学<rt>にほんごがく</rt></ruby><ruby>校<rt>こう</rt></ruby>での<ruby>説明会<rt>せつめいかい</rt></ruby>で<ruby>周知<rt>しゅうち</rt></ruby>しています。<ruby>合同<rt>ごうどう</rt></ruby>パトロールの<ruby>新設<rt>しんせつ</rt></ruby>は<ruby>明言<rt>めいげん</rt></ruby>しませんが、<ruby>防災<rt>ぼうさい</rt></ruby>では『<ruby>支え<rt>ささえ</rt></ruby>る<ruby>側<rt>がわ</rt></ruby>』としての<ruby>参画<rt>さんかく</rt></ruby>を<ruby>後押し<rt>あとおし</rt></ruby>します。」",
      "qa": [
@@ -1446,7 +1451,9 @@
        "aDetail": "法令上必要な手続きです。教育委員会は統括する立場ではなく、校長会議等で指導・助言します。",
        "aEasy": "法律で決まった手続きなので必要です。教育委員会がPTAをまとめているわけではないので、校長先生たちの会議で助言します。",
        "qEasy": "PTAに入るときの手続きが面倒になっていませんか？",
-       "qDetail": "PTAの手続きが負担になっていませんか？"
+       "qDetail": "PTAの手続きが負担になっていませんか？",
+       "bgEasy": "全国のPTA協議会は3月末に解散し、PTAをなくす学校も増えています。松戸ではまだPTAが残る学校もあります。子どもを支えるための活動なのに、決まりや形を押し付けるのはおかしいのではないか、という問題意識です。",
+       "bgDetail": "日本PTA全国協議会は3月末に解散しPTA廃止が広がる一方、松戸市PTA連絡協議会は解散せずPTAを続ける学校もある。学校の自主性を尊重しつつ、子どもを支える自発的活動に明文化や固定した形を強いること自体が問題で、大事なのは形より子どもと学校を支える目的だと述べた。"
       },
       {
        "q": "外国人住民と一緒に地域を守る取り組みは？",
@@ -1454,7 +1461,9 @@
        "aDetail": "防犯指導員は1名、ごみ出しは6言語で周知し、防災では支える側としての参画を後押しします。",
        "aEasy": "防犯を手伝う外国籍の人は1人います。ごみの出し方は6つの言葉で伝えています。防災訓練では、助けられる側だけでなく助ける側として参加してもらいたいです。",
        "qEasy": "外国から来た人と一緒に地域を守る取り組みはありますか？",
-       "qDetail": "外国人住民と一緒に地域を守る取り組みは？"
+       "qDetail": "外国人住民と一緒に地域を守る取り組みは？",
+       "bgEasy": "松戸の外国人住民は2025年末で26,784人、1年で約3,000人増えました。ごみの出し方や騒音、自転車などの生活の摩擦に不安を感じる住民もいます。町会など現場で共生に取り組む人たちを市が支えるべきだ、という考えです。",
+       "bgDetail": "外国人人口は令和7年末で26,784人、約3,000人増。ごみ分別、騒音、自転車、交通マナーなど生活摩擦への不安がある一方、大半は善良に暮らしている。地域の社会関係資本や共生の取り組みが限界に近づく中、市が他市と『秩序ある共生』の目標を共有し体制を強め、町会・自治会を支援すべきと述べた。"
       }
      ]
     },
@@ -1488,7 +1497,7 @@
      "partyRuby": "<ruby>無所属<rt>むしょぞく</rt></ruby>",
      "summaryEasy": "議員「市立病院の経営は大丈夫ですか？住宅の耐震化と常盤平団地の再生は？」\n市「病院は民営化せず、病床数や人件費を見直して経営を立て直します。住宅の耐震化率は約94.5％まで上がりました。団地の再生は所有者のURが中心に検討します。」",
      "summaryDetail": "議員「病院事業は毎年約30億円の一般会計繰出や約270億円の負債があります。どう立て直しますか？耐震化率と助成は？常盤平団地は？」\n市「第4次経営計画（令和8〜11年度）で病床数適正化・人件費抑制へ転換し、令和10年度まで最大40億円の支援で収支均衡を目指します。耐震化率は約94.5％で診断・改修助成を続けます。団地の再生手法は所有者URが主体で、市は考えを共有します。」",
-     "minutesUrl": "https://ssp.kaigiroku.net/tenant/matsudo/SpMinuteView.html?tenant_id=392&council_id=492&schedule_id=3",
+     "minutesUrl": "https://ssp.kaigiroku.net/tenant/matsudo/SpMinuteView.html?council_id=492&schedule_id=3&minute_id=21&is_search=true",
      "summaryEasyRuby": "<ruby>議員<rt>ぎいん</rt></ruby>「<ruby>市立<rt>しりつ</rt></ruby><ruby>病院<rt>びょういん</rt></ruby>の<ruby>経営<rt>けいえい</rt></ruby>は<ruby>大丈夫<rt>だいじょうぶ</rt></ruby>ですか？<ruby>住宅<rt>じゅうたく</rt></ruby>の<ruby>耐震<rt>たいしん</rt></ruby><ruby>化<rt>か</rt></ruby>と<ruby>常盤平<rt>ときわだいら</rt></ruby><ruby>団地<rt>だんち</rt></ruby>の<ruby>再生<rt>さいせい</rt></ruby>は？」\n<ruby>市<rt>し</rt></ruby>「<ruby>病院<rt>びょういん</rt></ruby>は<ruby>民営化<rt>みんえいか</rt></ruby>せず、<ruby>病床<rt>びょうしょう</rt></ruby><ruby>数<rt>かず</rt></ruby>や<ruby>人件費<rt>じんけんひ</rt></ruby>を<ruby>見直し<rt>みなおし</rt></ruby>て<ruby>経営<rt>けいえい</rt></ruby>を<ruby>立て直し<rt>たてなおし</rt></ruby>ます。<ruby>住宅<rt>じゅうたく</rt></ruby>の<ruby>耐震<rt>たいしん</rt></ruby><ruby>化<rt>か</rt></ruby><ruby>率<rt>りつ</rt></ruby>は<ruby>約<rt>やく</rt></ruby>94.5％まで<ruby>上が<rt>あが</rt></ruby>りました。<ruby>団地<rt>だんち</rt></ruby>の<ruby>再生<rt>さいせい</rt></ruby>は<ruby>所有者<rt>しょゆうしゃ</rt></ruby>のURが<ruby>中心<rt>ちゅうしん</rt></ruby>に<ruby>検討し<rt>けんとうし</rt></ruby>ます。」",
      "summaryDetailRuby": "<ruby>議員<rt>ぎいん</rt></ruby>「<ruby>病院<rt>びょういん</rt></ruby><ruby>事業<rt>じぎょう</rt></ruby>は<ruby>毎年<rt>まいとし</rt></ruby><ruby>約<rt>やく</rt></ruby>30<ruby>億円<rt>おくえん</rt></ruby>の<ruby>一般会計<rt>いっぱんかいけい</rt></ruby><ruby>繰出<rt>くりだし</rt></ruby>や<ruby>約<rt>やく</rt></ruby>270<ruby>億円<rt>おくえん</rt></ruby>の<ruby>負債<rt>ふさい</rt></ruby>があります。どう<ruby>立て直し<rt>たてなおし</rt></ruby>ますか？<ruby>耐震<rt>たいしん</rt></ruby><ruby>化<rt>か</rt></ruby><ruby>率<rt>りつ</rt></ruby>と<ruby>助成<rt>じょせい</rt></ruby>は？<ruby>常盤平<rt>ときわだいら</rt></ruby><ruby>団地<rt>だんち</rt></ruby>は？」\n<ruby>市<rt>し</rt></ruby>「<ruby>第<rt>だい</rt></ruby>4<ruby>次<rt>つぎ</rt></ruby><ruby>経営<rt>けいえい</rt></ruby><ruby>計画<rt>けいかく</rt></ruby>（<ruby>令和<rt>れいわ</rt></ruby>8〜11<ruby>年度<rt>ねんど</rt></ruby>）で<ruby>病床<rt>びょうしょう</rt></ruby><ruby>数<rt>かず</rt></ruby><ruby>適正化<rt>てきせいか</rt></ruby>・<ruby>人件費<rt>じんけんひ</rt></ruby><ruby>抑制<rt>よくせい</rt></ruby>へ<ruby>転換<rt>てんかん</rt></ruby>し、<ruby>令和<rt>れいわ</rt></ruby>10<ruby>年度<rt>ねんど</rt></ruby>まで<ruby>最大<rt>さいだい</rt></ruby>40<ruby>億円<rt>おくえん</rt></ruby>の<ruby>支援<rt>しえん</rt></ruby>で<ruby>収支<rt>しゅうし</rt></ruby><ruby>均衡<rt>きんこう</rt></ruby>を<ruby>目指し<rt>めざし</rt></ruby>ます。<ruby>耐震<rt>たいしん</rt></ruby><ruby>化<rt>か</rt></ruby><ruby>率<rt>りつ</rt></ruby>は<ruby>約<rt>やく</rt></ruby>94.5％で<ruby>診断<rt>しんだん</rt></ruby>・<ruby>改修<rt>かいしゅう</rt></ruby><ruby>助成<rt>じょせい</rt></ruby>を<ruby>続け<rt>つづけ</rt></ruby>ます。<ruby>団地<rt>だんち</rt></ruby>の<ruby>再生<rt>さいせい</rt></ruby><ruby>手法<rt>しゅほう</rt></ruby>は<ruby>所有者<rt>しょゆうしゃ</rt></ruby>URが<ruby>主体<rt>しゅたい</rt></ruby>で、<ruby>市<rt>し</rt></ruby>は<ruby>考え<rt>かんがえ</rt></ruby>を<ruby>共有<rt>きょうゆう</rt></ruby>します。」",
      "qa": [
@@ -1566,7 +1575,7 @@
      "partyRuby": "<ruby>公明党<rt>こうめいとう</rt></ruby>",
      "summaryEasy": "議員「子どもたちの体験活動、学校の火災対策、高齢者の見守り、生活保護、仮庁舎のバリアフリー、新規就農はどうなっていますか？」\n市「お金の使い方を学ぶ金融教育を30校で実施します。学校の火災訓練の想定を見直し、仮庁舎の車椅子設置を協議します。」",
      "summaryDetail": "議員「金融教育の実施状況は？はしご車が入れない学校の火災対策は？生活保護の廃止理由や金銭管理支援は？仮庁舎の車椅子と駐車場は？」\n市「金融教育は今年度65校中30校で実施し拡大予定です。消防設備点検は年2回、4階建て以上49校のうちはしご車が入れない学校は10校で、想定外の出火場所も含めた訓練見直しを指導します。生活保護の前向きな理由による廃止割合は27.8％（全国24.7％）、金銭管理支援は上限60世帯で44世帯が導入待ちです。仮庁舎の車椅子は未常備で設置を協議し、障がい者用駐車場は計8台確保します。」",
-     "minutesUrl": "https://ssp.kaigiroku.net/tenant/matsudo/SpMinuteView.html?tenant_id=392&council_id=492&schedule_id=3",
+     "minutesUrl": "https://ssp.kaigiroku.net/tenant/matsudo/SpMinuteView.html?council_id=492&schedule_id=3&minute_id=29&is_search=true",
      "summaryEasyRuby": "<ruby>議員<rt>ぎいん</rt></ruby>「<ruby>子ども<rt>こども</rt></ruby>たちの<ruby>体験<rt>たいけん</rt></ruby><ruby>活動<rt>かつどう</rt></ruby>、<ruby>学校<rt>がっこう</rt></ruby>の<ruby>火災<rt>かさい</rt></ruby><ruby>対策<rt>たいさく</rt></ruby>、<ruby>高齢者<rt>こうれいしゃ</rt></ruby>の<ruby>見守り<rt>みまもり</rt></ruby>、<ruby>生活<rt>せいかつ</rt></ruby><ruby>保護<rt>ほご</rt></ruby>、<ruby>仮<rt>かり</rt></ruby><ruby>庁舎<rt>ちょうしゃ</rt></ruby>のバリアフリー、<ruby>新規<rt>しんき</rt></ruby><ruby>就農<rt>しゅうのう</rt></ruby>はどうなっていますか？」\n<ruby>市<rt>し</rt></ruby>「お<ruby>金<rt>きん</rt></ruby>の<ruby>使い方<rt>つかいかた</rt></ruby>を<ruby>学ぶ<rt>まなぶ</rt></ruby><ruby>金融<rt>きんゆう</rt></ruby><ruby>教育<rt>きょういく</rt></ruby>を30<ruby>校<rt>こう</rt></ruby>で<ruby>実施<rt>じっし</rt></ruby>します。<ruby>学校<rt>がっこう</rt></ruby>の<ruby>火災<rt>かさい</rt></ruby><ruby>訓練<rt>くんれん</rt></ruby>の<ruby>想定<rt>そうてい</rt></ruby>を<ruby>見直し<rt>みなおし</rt></ruby>、<ruby>仮<rt>かり</rt></ruby><ruby>庁舎<rt>ちょうしゃ</rt></ruby>の<ruby>車椅子<rt>くるまいす</rt></ruby><ruby>設置<rt>せっち</rt></ruby>を<ruby>協議<rt>きょうぎ</rt></ruby>します。」",
      "summaryDetailRuby": "<ruby>議員<rt>ぎいん</rt></ruby>「<ruby>金融<rt>きんゆう</rt></ruby><ruby>教育<rt>きょういく</rt></ruby>の<ruby>実施<rt>じっし</rt></ruby><ruby>状況<rt>じょうきょう</rt></ruby>は？はしご<ruby>車<rt>くるま</rt></ruby>が<ruby>入れ<rt>いれ</rt></ruby>ない<ruby>学校<rt>がっこう</rt></ruby>の<ruby>火災<rt>かさい</rt></ruby><ruby>対策<rt>たいさく</rt></ruby>は？<ruby>生活<rt>せいかつ</rt></ruby><ruby>保護<rt>ほご</rt></ruby>の<ruby>廃止<rt>はいし</rt></ruby><ruby>理由<rt>りゆう</rt></ruby>や<ruby>金銭<rt>きんせん</rt></ruby><ruby>管理<rt>かんり</rt></ruby><ruby>支援<rt>しえん</rt></ruby>は？<ruby>仮<rt>かり</rt></ruby><ruby>庁舎<rt>ちょうしゃ</rt></ruby>の<ruby>車椅子<rt>くるまいす</rt></ruby>と<ruby>駐車場<rt>ちゅうしゃじょう</rt></ruby>は？」\n<ruby>市<rt>し</rt></ruby>「<ruby>金融<rt>きんゆう</rt></ruby><ruby>教育<rt>きょういく</rt></ruby>は<ruby>今年度<rt>こんねんど</rt></ruby>65<ruby>校<rt>こう</rt></ruby><ruby>中<rt>なか</rt></ruby>30<ruby>校<rt>こう</rt></ruby>で<ruby>実施<rt>じっし</rt></ruby>し<ruby>拡大<rt>かくだい</rt></ruby><ruby>予定<rt>よてい</rt></ruby>です。<ruby>消防<rt>しょうぼう</rt></ruby><ruby>設備<rt>せつび</rt></ruby><ruby>点検<rt>てんけん</rt></ruby>は<ruby>年<rt>ねん</rt></ruby>2<ruby>回<rt>かい</rt></ruby>、4<ruby>階建<rt>かいだて</rt></ruby>て<ruby>以上<rt>いじょう</rt></ruby>49<ruby>校<rt>こう</rt></ruby>のうちはしご<ruby>車<rt>くるま</rt></ruby>が<ruby>入れ<rt>いれ</rt></ruby>ない<ruby>学校<rt>がっこう</rt></ruby>は10<ruby>校<rt>こう</rt></ruby>で、<ruby>想定<rt>そうてい</rt></ruby><ruby>外<rt>そと</rt></ruby>の<ruby>出火<rt>しゅっか</rt></ruby><ruby>場所<rt>ばしょ</rt></ruby>も<ruby>含め<rt>ふくめ</rt></ruby>た<ruby>訓練<rt>くんれん</rt></ruby><ruby>見直し<rt>みなおし</rt></ruby>を<ruby>指導<rt>しどう</rt></ruby>します。<ruby>生活<rt>せいかつ</rt></ruby><ruby>保護<rt>ほご</rt></ruby>の<ruby>前向き<rt>まえむき</rt></ruby>な<ruby>理由<rt>りゆう</rt></ruby>による<ruby>廃止<rt>はいし</rt></ruby><ruby>割合<rt>わりあい</rt></ruby>は27.8％（<ruby>全国<rt>ぜんこく</rt></ruby>24.7％）、<ruby>金銭<rt>きんせん</rt></ruby><ruby>管理<rt>かんり</rt></ruby><ruby>支援<rt>しえん</rt></ruby>は<ruby>上限<rt>じょうげん</rt></ruby>60<ruby>世帯<rt>せたい</rt></ruby>で44<ruby>世帯<rt>せたい</rt></ruby>が<ruby>導入<rt>どうにゅう</rt></ruby><ruby>待ち<rt>まち</rt></ruby>です。<ruby>仮<rt>かり</rt></ruby><ruby>庁舎<rt>ちょうしゃ</rt></ruby>の<ruby>車椅子<rt>くるまいす</rt></ruby>は<ruby>未<rt>ひつじ</rt></ruby><ruby>常備<rt>じょうび</rt></ruby>で<ruby>設置<rt>せっち</rt></ruby>を<ruby>協議<rt>きょうぎ</rt></ruby>し、<ruby>障<rt>しょう</rt></ruby>がい<ruby>者<rt>もの</rt></ruby><ruby>用<rt>よう</rt></ruby><ruby>駐車場<rt>ちゅうしゃじょう</rt></ruby>は<ruby>計<rt>けい</rt></ruby>8<ruby>台<rt>だい</rt></ruby><ruby>確保<rt>かくほ</rt></ruby>します。」",
      "qa": [
@@ -1656,7 +1665,7 @@
      "partyRuby": "<ruby>公明党<rt>こうめいとう</rt></ruby>",
      "summaryEasy": "議員「千葉豪雨の教訓、救急医療のデジタル化、公園の草刈り、通学路の安全は？」\n市「災害ごみの出し方の周知が足りなかったと認めます。公園の草刈りは年3回程度行い、ゾーン30の拡大には地域の理解が必要です。」",
      "summaryDetail": "議員「災害ごみの対応と周知は？救急の搬送困難と医療DXは？公園の草刈り要望は？ゾーン30拡充は？」\n市「仮置き場を開設せず集積所排出としましたが周知不足を認め、災害廃棄物処理計画の改定と仮置き場の追加確保を検討します。搬送困難事案は令和7年520件で前年より減少し、医療DXは調査研究します。都市公園406か所の草刈りは年3回程度、要望約3,000件中260件が草刈り関係です。ゾーン30拡充は地域理解が前提です。」",
-     "minutesUrl": "https://ssp.kaigiroku.net/tenant/matsudo/SpMinuteView.html?tenant_id=392&council_id=492&schedule_id=3",
+     "minutesUrl": "https://ssp.kaigiroku.net/tenant/matsudo/SpMinuteView.html?council_id=492&schedule_id=3&minute_id=45&is_search=true",
      "summaryEasyRuby": "<ruby>議員<rt>ぎいん</rt></ruby>「<ruby>千葉<rt>ちば</rt></ruby><ruby>豪雨<rt>ごうう</rt></ruby>の<ruby>教訓<rt>きょうくん</rt></ruby>、<ruby>救急医療<rt>きゅうきゅういりょう</rt></ruby>のデジタル<ruby>化<rt>か</rt></ruby>、<ruby>公園<rt>こうえん</rt></ruby>の<ruby>草刈り<rt>くさかり</rt></ruby>、<ruby>通学路<rt>つうがくろ</rt></ruby>の<ruby>安全<rt>あんぜん</rt></ruby>は？」\n<ruby>市<rt>し</rt></ruby>「<ruby>災害<rt>さいがい</rt></ruby>ごみの<ruby>出し方<rt>だしかた</rt></ruby>の<ruby>周知<rt>しゅうち</rt></ruby>が<ruby>足り<rt>たり</rt></ruby>なかったと<ruby>認め<rt>みとめ</rt></ruby>ます。<ruby>公園<rt>こうえん</rt></ruby>の<ruby>草刈り<rt>くさかり</rt></ruby>は<ruby>年<rt>ねん</rt></ruby>3<ruby>回<rt>かい</rt></ruby><ruby>程度<rt>ていど</rt></ruby><ruby>行い<rt>おこない</rt></ruby>、ゾーン30の<ruby>拡大<rt>かくだい</rt></ruby>には<ruby>地域<rt>ちいき</rt></ruby>の<ruby>理解<rt>りかい</rt></ruby>が<ruby>必要<rt>ひつよう</rt></ruby>です。」",
      "summaryDetailRuby": "<ruby>議員<rt>ぎいん</rt></ruby>「<ruby>災害<rt>さいがい</rt></ruby>ごみの<ruby>対応<rt>たいおう</rt></ruby>と<ruby>周知<rt>しゅうち</rt></ruby>は？<ruby>救急<rt>きゅうきゅう</rt></ruby>の<ruby>搬送<rt>はんそう</rt></ruby><ruby>困難<rt>こんなん</rt></ruby>と<ruby>医療<rt>いりょう</rt></ruby>DXは？<ruby>公園<rt>こうえん</rt></ruby>の<ruby>草刈り<rt>くさかり</rt></ruby><ruby>要望<rt>ようぼう</rt></ruby>は？ゾーン30<ruby>拡充<rt>かくじゅう</rt></ruby>は？」\n<ruby>市<rt>し</rt></ruby>「<ruby>仮<rt>かり</rt></ruby><ruby>置き場<rt>おきば</rt></ruby>を<ruby>開設せ<rt>かいせつせ</rt></ruby>ず<ruby>集積<rt>しゅうせき</rt></ruby><ruby>所<rt>ところ</rt></ruby><ruby>排出<rt>はいしゅつ</rt></ruby>としましたが<ruby>周知<rt>しゅうち</rt></ruby><ruby>不足<rt>ふそく</rt></ruby>を<ruby>認め<rt>みとめ</rt></ruby>、<ruby>災害<rt>さいがい</rt></ruby><ruby>廃棄物<rt>はいきぶつ</rt></ruby><ruby>処理<rt>しょり</rt></ruby><ruby>計画<rt>けいかく</rt></ruby>の<ruby>改定<rt>かいてい</rt></ruby>と<ruby>仮<rt>かり</rt></ruby><ruby>置き場<rt>おきば</rt></ruby>の<ruby>追加<rt>ついか</rt></ruby><ruby>確保<rt>かくほ</rt></ruby>を<ruby>検討し<rt>けんとうし</rt></ruby>ます。<ruby>搬送<rt>はんそう</rt></ruby><ruby>困難<rt>こんなん</rt></ruby><ruby>事案<rt>じあん</rt></ruby>は<ruby>令和<rt>れいわ</rt></ruby>7<ruby>年<rt>ねん</rt></ruby>520<ruby>件<rt>けん</rt></ruby>で<ruby>前年<rt>ぜんねん</rt></ruby>より<ruby>減少<rt>げんしょう</rt></ruby>し、<ruby>医療<rt>いりょう</rt></ruby>DXは<ruby>調査研究<rt>ちょうさけんきゅう</rt></ruby>します。<ruby>都市<rt>とし</rt></ruby><ruby>公園<rt>こうえん</rt></ruby>406か<ruby>所<rt>ところ</rt></ruby>の<ruby>草刈り<rt>くさかり</rt></ruby>は<ruby>年<rt>ねん</rt></ruby>3<ruby>回<rt>かい</rt></ruby><ruby>程度<rt>ていど</rt></ruby>、<ruby>要望<rt>ようぼう</rt></ruby><ruby>約<rt>やく</rt></ruby>3,000<ruby>件<rt>けん</rt></ruby><ruby>中<rt>なか</rt></ruby>260<ruby>件<rt>けん</rt></ruby>が<ruby>草刈り<rt>くさかり</rt></ruby><ruby>関係<rt>かんけい</rt></ruby>です。ゾーン30<ruby>拡充<rt>かくじゅう</rt></ruby>は<ruby>地域<rt>ちいき</rt></ruby><ruby>理解<rt>りかい</rt></ruby>が<ruby>前提<rt>ぜんてい</rt></ruby>です。」",
      "qa": [
@@ -1742,7 +1751,7 @@
      "partyRuby": "<ruby>清風<rt>せいふう</rt></ruby>まつど",
      "summaryEasy": "議員「終活の民間連携、死後事務の支援、建築行政、罹災証明書、個人情報保護、ペット同行避難は？」\n市「終活連携は今年度進めて次年度以降に継続を検討します。罹災証明書は申請358件のうち308件を発行しました。ペット同行避難の受け入れ方法は見直しが必要です。」",
      "summaryDetail": "議員「終活連携協定と死後事務支援の基準は？罹災証明書の発行状況は？ペット同行避難の実績と今後は？」\n市「終活連携は見送らず今年度実施し、次年度以降の継続を検討します。死後事務支援は料金30万円以内の登録基準で名簿を公開し、市の推奨・保証ではないと明示します。罹災証明書は9月1日時点で申請358件・発行308件です。ペット同行避難は豪雨時に3組が来て2組が帰宅、犬1頭を受け入れました。専門団体との協定を検討します。」",
-     "minutesUrl": "https://ssp.kaigiroku.net/tenant/matsudo/SpMinuteView.html?tenant_id=392&council_id=492&schedule_id=3",
+     "minutesUrl": "https://ssp.kaigiroku.net/tenant/matsudo/SpMinuteView.html?council_id=492&schedule_id=3&minute_id=53&is_search=true",
      "summaryEasyRuby": "<ruby>議員<rt>ぎいん</rt></ruby>「<ruby>終<rt>おわり</rt></ruby><ruby>活<rt>かつ</rt></ruby>の<ruby>民間<rt>みんかん</rt></ruby><ruby>連携<rt>れんけい</rt></ruby>、<ruby>死後<rt>しご</rt></ruby><ruby>事務<rt>じむ</rt></ruby>の<ruby>支援<rt>しえん</rt></ruby>、<ruby>建築<rt>けんちく</rt></ruby><ruby>行政<rt>ぎょうせい</rt></ruby>、<ruby>罹災<rt>りさい</rt></ruby><ruby>証明書<rt>しょうめいしょ</rt></ruby>、<ruby>個人情報<rt>こじんじょうほう</rt></ruby><ruby>保護<rt>ほご</rt></ruby>、ペット<ruby>同行<rt>どうこう</rt></ruby><ruby>避難<rt>ひなん</rt></ruby>は？」\n<ruby>市<rt>し</rt></ruby>「<ruby>終<rt>おわり</rt></ruby><ruby>活<rt>かつ</rt></ruby><ruby>連携<rt>れんけい</rt></ruby>は<ruby>今年度<rt>こんねんど</rt></ruby><ruby>進め<rt>すすめ</rt></ruby>て<ruby>次年度<rt>じねんど</rt></ruby><ruby>以降<rt>いこう</rt></ruby>に<ruby>継続<rt>けいぞく</rt></ruby>を<ruby>検討し<rt>けんとうし</rt></ruby>ます。<ruby>罹災<rt>りさい</rt></ruby><ruby>証明書<rt>しょうめいしょ</rt></ruby>は<ruby>申請<rt>しんせい</rt></ruby>358<ruby>件<rt>けん</rt></ruby>のうち308<ruby>件<rt>けん</rt></ruby>を<ruby>発行し<rt>はっこうし</rt></ruby>ました。ペット<ruby>同行<rt>どうこう</rt></ruby><ruby>避難<rt>ひなん</rt></ruby>の<ruby>受け入れ<rt>うけいれ</rt></ruby><ruby>方法<rt>ほうほう</rt></ruby>は<ruby>見直し<rt>みなおし</rt></ruby>が<ruby>必要<rt>ひつよう</rt></ruby>です。」",
      "summaryDetailRuby": "<ruby>議員<rt>ぎいん</rt></ruby>「<ruby>終<rt>おわり</rt></ruby><ruby>活<rt>かつ</rt></ruby><ruby>連携<rt>れんけい</rt></ruby><ruby>協定<rt>きょうてい</rt></ruby>と<ruby>死後<rt>しご</rt></ruby><ruby>事務<rt>じむ</rt></ruby><ruby>支援<rt>しえん</rt></ruby>の<ruby>基準<rt>きじゅん</rt></ruby>は？<ruby>罹災<rt>りさい</rt></ruby><ruby>証明書<rt>しょうめいしょ</rt></ruby>の<ruby>発行状況<rt>はっこうじょうきょう</rt></ruby>は？ペット<ruby>同行<rt>どうこう</rt></ruby><ruby>避難<rt>ひなん</rt></ruby>の<ruby>実績<rt>じっせき</rt></ruby>と<ruby>今後<rt>こんご</rt></ruby>は？」\n<ruby>市<rt>し</rt></ruby>「<ruby>終<rt>おわり</rt></ruby><ruby>活<rt>かつ</rt></ruby><ruby>連携<rt>れんけい</rt></ruby>は<ruby>見送ら<rt>みおくら</rt></ruby>ず<ruby>今年度<rt>こんねんど</rt></ruby><ruby>実施<rt>じっし</rt></ruby>し、<ruby>次年度<rt>じねんど</rt></ruby><ruby>以降<rt>いこう</rt></ruby>の<ruby>継続<rt>けいぞく</rt></ruby>を<ruby>検討し<rt>けんとうし</rt></ruby>ます。<ruby>死後<rt>しご</rt></ruby><ruby>事務<rt>じむ</rt></ruby><ruby>支援<rt>しえん</rt></ruby>は<ruby>料金<rt>りょうきん</rt></ruby>30<ruby>万円<rt>まんえん</rt></ruby><ruby>以内<rt>いない</rt></ruby>の<ruby>登録<rt>とうろく</rt></ruby><ruby>基準<rt>きじゅん</rt></ruby>で<ruby>名簿<rt>めいぼ</rt></ruby>を<ruby>公開<rt>こうかい</rt></ruby>し、<ruby>市<rt>し</rt></ruby>の<ruby>推奨<rt>すいしょう</rt></ruby>・<ruby>保証<rt>ほしょう</rt></ruby>ではないと<ruby>明示<rt>めいじ</rt></ruby>します。<ruby>罹災<rt>りさい</rt></ruby><ruby>証明書<rt>しょうめいしょ</rt></ruby>は9<ruby>月<rt>がつ</rt></ruby>1<ruby>日時<rt>にちじ</rt></ruby><ruby>点<rt>てん</rt></ruby>で<ruby>申請<rt>しんせい</rt></ruby>358<ruby>件<rt>けん</rt></ruby>・<ruby>発行<rt>はっこう</rt></ruby>308<ruby>件<rt>けん</rt></ruby>です。ペット<ruby>同行<rt>どうこう</rt></ruby><ruby>避難<rt>ひなん</rt></ruby>は<ruby>豪雨<rt>ごうう</rt></ruby><ruby>時に<rt>ときに</rt></ruby>3<ruby>組<rt>くみ</rt></ruby>が<ruby>来て<rt>きて</rt></ruby>2<ruby>組<rt>くみ</rt></ruby>が<ruby>帰宅<rt>きたく</rt></ruby>、<ruby>犬<rt>いぬ</rt></ruby>1<ruby>頭<rt>あたま</rt></ruby>を<ruby>受け入れ<rt>うけいれ</rt></ruby>ました。<ruby>専門団体<rt>せんもんだんたい</rt></ruby>との<ruby>協定<rt>きょうてい</rt></ruby>を<ruby>検討し<rt>けんとうし</rt></ruby>ます。」",
      "qa": [
@@ -1838,7 +1847,7 @@
      "partyRuby": "<ruby>公明党<rt>こうめいとう</rt></ruby>",
      "summaryEasy": "議員「アンダーパスの冠水対策、テニスコートの整備、リンパ浮腫の相談、水辺の拠点づくり、子どもの性暴力防止は？」\n市「冠水したアンダーパスに遮断機を無視して入った車が2台ありました。テニスコート増設の必要性は強く認識しています。性暴力防止法への準備は全庁で進めています。」",
      "summaryDetail": "議員「アンダーパスの遮断機と豪雨当日の状況は？新松戸庭球場の水道とコート増設は？リンパ浮腫の相談窓口と水辺の拠点は？」\n市「6か所のうち冠水実績のある4か所にエアー遮断機を設置し、当日は4か所を通行止めにしました。忠仲では遮断機を無視した2車両が進入しましたが人的被害はありませんでした。新松戸庭球場は井戸水のみで水道整備を検討中、コート増設も検討します。リンパ浮腫の専門相談窓口は設置を見据えて検討し、水辺の拠点はモンベルと連携して民間参入を促します。」",
-     "minutesUrl": "https://ssp.kaigiroku.net/tenant/matsudo/SpMinuteView.html?tenant_id=392&council_id=492&schedule_id=3",
+     "minutesUrl": "https://ssp.kaigiroku.net/tenant/matsudo/SpMinuteView.html?council_id=492&schedule_id=3&minute_id=65&is_search=true",
      "summaryEasyRuby": "<ruby>議員<rt>ぎいん</rt></ruby>「アンダーパスの<ruby>冠水<rt>かんすい</rt></ruby><ruby>対策<rt>たいさく</rt></ruby>、テニスコートの<ruby>整備<rt>せいび</rt></ruby>、リンパ<ruby>浮腫<rt>ふしゅ</rt></ruby>の<ruby>相談<rt>そうだん</rt></ruby>、<ruby>水辺<rt>すいへん</rt></ruby>の<ruby>拠点<rt>きょてん</rt></ruby>づくり、<ruby>子ども<rt>こども</rt></ruby>の<ruby>性<rt>せい</rt></ruby><ruby>暴力<rt>ぼうりょく</rt></ruby><ruby>防止<rt>ぼうし</rt></ruby>は？」\n<ruby>市<rt>し</rt></ruby>「<ruby>冠水<rt>かんすい</rt></ruby>したアンダーパスに<ruby>遮断機<rt>しゃだんき</rt></ruby>を<ruby>無視し<rt>むしし</rt></ruby>て<ruby>入っ<rt>いっっ</rt></ruby>た<ruby>車<rt>くるま</rt></ruby>が2<ruby>台<rt>だい</rt></ruby>ありました。テニスコート<ruby>増設<rt>ぞうせつ</rt></ruby>の<ruby>必要性<rt>ひつようせい</rt></ruby>は<ruby>強く<rt>つよく</rt></ruby><ruby>認識<rt>にんしき</rt></ruby>しています。<ruby>性<rt>せい</rt></ruby><ruby>暴力<rt>ぼうりょく</rt></ruby><ruby>防止法<rt>ぼうしほう</rt></ruby>への<ruby>準備<rt>じゅんび</rt></ruby>は<ruby>全庁<rt>ぜんちょう</rt></ruby>で<ruby>進め<rt>すすめ</rt></ruby>ています。」",
      "summaryDetailRuby": "<ruby>議員<rt>ぎいん</rt></ruby>「アンダーパスの<ruby>遮断機<rt>しゃだんき</rt></ruby>と<ruby>豪雨<rt>ごうう</rt></ruby><ruby>当日<rt>とうじつ</rt></ruby>の<ruby>状況<rt>じょうきょう</rt></ruby>は？<ruby>新松戸<rt>しんまつど</rt></ruby><ruby>庭球<rt>ていきゅう</rt></ruby><ruby>場<rt>ば</rt></ruby>の<ruby>水道<rt>すいどう</rt></ruby>とコート<ruby>増設<rt>ぞうせつ</rt></ruby>は？リンパ<ruby>浮腫<rt>ふしゅ</rt></ruby>の<ruby>相談窓口<rt>そうだんまどぐち</rt></ruby>と<ruby>水辺<rt>すいへん</rt></ruby>の<ruby>拠点<rt>きょてん</rt></ruby>は？」\n<ruby>市<rt>し</rt></ruby>「6か<ruby>所<rt>ところ</rt></ruby>のうち<ruby>冠水<rt>かんすい</rt></ruby><ruby>実績<rt>じっせき</rt></ruby>のある4か<ruby>所<rt>ところ</rt></ruby>にエアー<ruby>遮断機<rt>しゃだんき</rt></ruby>を<ruby>設置<rt>せっち</rt></ruby>し、<ruby>当日<rt>とうじつ</rt></ruby>は4か<ruby>所<rt>ところ</rt></ruby>を<ruby>通行止<rt>つうこうどめ</rt></ruby>めにしました。<ruby>忠<rt>ただし</rt></ruby><ruby>仲<rt>なか</rt></ruby>では<ruby>遮断機<rt>しゃだんき</rt></ruby>を<ruby>無視し<rt>むしし</rt></ruby>た2<ruby>車両<rt>しゃりょう</rt></ruby>が<ruby>進入<rt>しんにゅう</rt></ruby>しましたが<ruby>人的<rt>じんてき</rt></ruby><ruby>被害<rt>ひがい</rt></ruby>はありませんでした。<ruby>新松戸<rt>しんまつど</rt></ruby><ruby>庭球<rt>ていきゅう</rt></ruby><ruby>場<rt>ば</rt></ruby>は<ruby>井戸<rt>いど</rt></ruby><ruby>水<rt>みず</rt></ruby>のみで<ruby>水道<rt>すいどう</rt></ruby><ruby>整備<rt>せいび</rt></ruby>を<ruby>検討中<rt>けんとうちゅう</rt></ruby>、コート<ruby>増設<rt>ぞうせつ</rt></ruby>も<ruby>検討し<rt>けんとうし</rt></ruby>ます。リンパ<ruby>浮腫<rt>ふしゅ</rt></ruby>の<ruby>専門<rt>せんもん</rt></ruby><ruby>相談窓口<rt>そうだんまどぐち</rt></ruby>は<ruby>設置<rt>せっち</rt></ruby>を<ruby>見据え<rt>みすえ</rt></ruby>て<ruby>検討し<rt>けんとうし</rt></ruby>、<ruby>水辺<rt>すいへん</rt></ruby>の<ruby>拠点<rt>きょてん</rt></ruby>はモンベルと<ruby>連携<rt>れんけい</rt></ruby>して<ruby>民間<rt>みんかん</rt></ruby><ruby>参入<rt>さんにゅう</rt></ruby>を<ruby>促し<rt>うながし</rt></ruby>ます。」",
      "qa": [
@@ -1848,7 +1857,9 @@
        "aDetail": "冠水実績のある4か所に遮断機を設置し、当日は通行止めにしました。無視した車が2台ありましたが人的被害はありませんでした。",
        "aEasy": "水がたまったことのある4か所に遮断機を付けました。当日は通行止めにしましたが、無視して入った車が2台ありました。けが人はいませんでした。",
        "qEasy": "道路の下をくぐる場所が水で埋まる対策は？",
-       "qDetail": "アンダーパスの冠水対策は？"
+       "qDetail": "アンダーパスの冠水対策は？",
+       "bgEasy": "アンダーパスは道路より低く、水がたまりやすい場所です。全国で車が水没する事故が繰り返されています。松戸の忠仲アンダーパスでも、遮断機が動いたのに車2台が入って水没したと聞いたそうです。",
+       "bgDetail": "記録的豪雨でアンダーパスでの車両水没事故が全国で繰り返されている。千葉市中央区では停電で非常用発電機が起動せず排水できなかった事例も。松戸の忠仲アンダーパスではエア遮断機が作動したのに車2台が進入し水没したと聞き、排水能力と周知の改善を問うた。"
       },
       {
        "q": "新松戸庭球場の整備は？",
@@ -1856,7 +1867,9 @@
        "aDetail": "井戸水のみで水道整備を検討中。コート増設も検討します。",
        "aEasy": "今は井戸水だけなので、水道を引くことを考えています。コートを増やすことも考えます。",
        "qEasy": "新松戸のテニスコートは直しますか？",
-       "qDetail": "新松戸庭球場の整備は？"
+       "qDetail": "新松戸庭球場の整備は？",
+       "bgEasy": "新松戸庭球場は水道がなく井戸水だけなので飲めず、手を洗うのもためらうそうです。夏の熱中症対策としても安全の問題です。コートを増やしてほしいという声も繰り返し出ています。",
+       "bgDetail": "新松戸庭球場は上水道がなく井戸水のみで飲用できず、濁って見える水で手を洗うのもためらうとの利用者の強い要望。夏の熱中症予防の面でも安全の問題。令和6年9月のスポーツ施設方針では旧新松戸終末処理場南側用地でコート増設とされ、増設要望も繰り返し出ている。"
       },
       {
        "q": "リンパ浮腫の相談は？",
@@ -1864,7 +1877,9 @@
        "aDetail": "専門相談窓口は設置を見据えて検討します。",
        "aEasy": "専門の相談窓口を作ることを考えています。",
        "qEasy": "リンパ浮腫の相談はできますか？",
-       "qDetail": "リンパ浮腫の相談は？"
+       "qDetail": "リンパ浮腫の相談は？",
+       "bgEasy": "乳がんや子宮頸がんの手術のあとに起こるリンパ浮腫は、生活の質を大きく下げます。弾性ストッキングなどの補助には上限があり、自己負担も少なくありません。どこに相談すればいいか分からないという声もあります。",
+       "bgDetail": "乳がん・子宮頸がん術後のリンパ浮腫はQOLを大きく下げる。子宮頸がん手術後にふくらはぎが腫れて靴が履けず痛む市民の相談も。弾性ストッキング等は償還上限（ストッキング28,000円）があり自己負担も小さくない。相談先が分からない、続けられないという声から、総合医療センターのがん相談支援センターでの専門相談を問うた。"
       },
       {
        "q": "水辺の拠点事業は？",
@@ -1872,7 +1887,9 @@
        "aDetail": "モンベルと連携し、民間参入を促します。",
        "aEasy": "モンベルと一緒に、民間の会社が参加しやすくします。",
        "qEasy": "川辺の拠点づくりは？",
-       "qDetail": "水辺の拠点事業は？"
+       "qDetail": "水辺の拠点事業は？",
+       "bgEasy": "江戸川の河川敷は、フラワーラインまつりや花火大会が行われる市の大切な場所です。千葉大学とのワークショップも進んでいますが、10年後にどうしたいかという市の姿が見えない、という問題意識です。",
+       "bgDetail": "江戸川河川敷はフラワーラインまつり、花火大会、豊かな野鳥の場で市の資産。2017年12月定例会で国のミズベリング事業活用を提案。千葉大学とのワークショップ、1月のシンポジウムでの学生提案、今年度748万3千円の予算がある一方、10年後の水辺像やブランド戦略での位置づけが示されていないと問うた。"
       },
       {
        "q": "こども性暴力防止法への準備は？",
@@ -1880,7 +1897,9 @@
        "aDetail": "全庁で準備を進めています。",
        "aEasy": "市役所全体で準備を進めています。",
        "qEasy": "子どもへの性暴力を防ぐ法律への準備は？",
-       "qDetail": "こども性暴力防止法への準備は？"
+       "qDetail": "こども性暴力防止法への準備は？",
+       "bgEasy": "子どもの性被害は表に出にくく、長く深刻な影響を残します。国は2024年に日本版DBSを作り、2026年12月から本格運用の予定です。学校だけでなく塾やスポーツ団体も対象なので、市の準備が間に合うか聞きました。",
+       "bgDetail": "子どもの性暴力は表面化しにくく長期に深刻な被害を残す。国は2024年に日本版DBSを創設し2026年12月から本格運用予定。学校・保育・児童福祉だけでなく塾やスポーツ団体など民間も対象のため、犯罪歴確認と情報管理の統一マニュアル、教育委員会・子ども部・総務部を横断する体制が必要と問うた。"
       }
      ]
     },
