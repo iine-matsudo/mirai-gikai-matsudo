@@ -139,6 +139,7 @@ let mode = __params.get("mode") === "detail" ? "detail" : "easy";
 let ruby = __params.get("ruby") === "1";
 let view = __params.get("view") === "questions" ? "questions" : "bills";
 let category = __params.get("cat") || "すべて";
+let item = __params.get("item") || "";
 function syncUrl() {
   const q = new URLSearchParams();
   if (session) q.set("session", session.id);
@@ -146,8 +147,24 @@ function syncUrl() {
   if (category !== "すべて") q.set("cat", category);
   if (mode !== "easy") q.set("mode", mode);
   if (ruby) q.set("ruby", "1");
+  if (item) q.set("item", item);
   const qs = q.toString();
   history.replaceState(null, "", location.pathname + (qs ? "?" + qs : ""));
+}
+function shareBtn(id, label) {
+  const b = document.createElement("button");
+  b.type = "button"; b.textContent = "🔗 シェア";
+  b.style.cssText = "font-size:12px;padding:4px 10px;border:1px solid #cbd5c0;border-radius:999px;background:#f0f5ec;color:#3d6544;cursor:pointer;margin-left:8px;vertical-align:middle;";
+  b.addEventListener("click", async () => {
+    const url = location.origin + location.pathname + "?session=" + session.id + (view==="questions" ? "&view=questions" : "") + "&item=" + encodeURIComponent(id);
+    if (navigator.share) { try { await navigator.share({title: label, url}); return; } catch(e) {} }
+    try { await navigator.clipboard.writeText(url); b.textContent = "コピーしました"; setTimeout(()=>b.textContent="🔗 シェア",2000); } catch(e) { prompt("このURLをコピーしてください", url); }
+  });
+  return b;
+}
+function scrollToItem() {
+  if (!item) return;
+  setTimeout(() => { const t = document.getElementById(item); if (t) { t.scrollIntoView({block:"start"}); t.style.outline = "3px solid #a06a42"; } }, 100);
 }
 let data = null;
 let session = null;
@@ -235,9 +252,11 @@ function render() {
   for (const q of shown) {
     const el = document.createElement("section");
     el.className = "bill";
+    el.id = "q" + q.order;
     const h2 = document.createElement("h2");
     if (ruby && q.nameRuby) { h2.innerHTML = `${q.nameRuby}（${q.partyRuby}）`; }
     else { h2.textContent = `${q.name}（${q.party}）`; }
+    h2.appendChild(shareBtn("q"+q.order, q.name+"議員の一般質問"));
     el.appendChild(h2);
     const ul = document.createElement("ul");
     ul.style.cssText = "margin:0;padding-left:1.2em;line-height:1.9;font-size:15px;";
@@ -338,6 +357,7 @@ function render() {
     el.appendChild(src);
     wrap.appendChild(el);
   }
+  scrollToItem();
 }
 
 document.getElementById("mode-switch").setAttribute("aria-pressed", String(mode === "easy"));
@@ -346,7 +366,7 @@ document.getElementById("mode-switch").setAttribute("aria-pressed", String(mode 
   renderFilters();
   document.getElementById("btn-view-bills").setAttribute("aria-pressed", String(view === "bills"));
   document.getElementById("btn-view-questions").setAttribute("aria-pressed", String(view === "questions"));
-  if (view === "questions") { renderQuestions(); return; }
+  if (view === "questions") { renderQuestions(); scrollToItem(); return; }
   const CATORDER = ["予算","決算認定","条例・制度","契約","指定管理","人事","その他"];
   const bills = session.bills.filter(b => category === "すべて" || b.category === category)
     .slice().sort((a,b) => (CATORDER.indexOf(a.category)-CATORDER.indexOf(b.category)) || (a.no-b.no));
@@ -371,6 +391,7 @@ document.getElementById("mode-switch").setAttribute("aria-pressed", String(mode 
     }
     const el = document.createElement("section");
     el.className = "bill";
+    el.id = "b" + bill.no;
     const ICONS = {"予算":"💰","決算認定":"🧾","条例・制度":"📜","契約":"🤝","指定管理":"🏢","人事":"👤","その他":"📌"};
     el.innerHTML = `
       <div class="head"><div class="ico" aria-hidden="true">${ICONS[bill.category] || "📌"}</div>
@@ -405,6 +426,7 @@ document.getElementById("mode-switch").setAttribute("aria-pressed", String(mode 
       el.querySelector("h2").textContent = `${bill.kind || "議案"}第${bill.no}号 ${bill.title}`;
       el.querySelector("p").textContent = bill[mode];
     }
+    el.querySelector("h2").appendChild(shareBtn("b"+bill.no, (bill.kind||"議案")+"第"+bill.no+"号 "+bill.title));
     const src = el.querySelector(".source a");
     src.href = bill.sourceUrl;
     if (ruby && bill.sourceLabelRuby) { src.innerHTML = bill.sourceLabelRuby; }
@@ -452,6 +474,7 @@ document.getElementById("mode-switch").setAttribute("aria-pressed", String(mode 
     input.addEventListener("keydown", (e) => { if (e.key === "Enter") ask(); });
     wrap.appendChild(el);
   }
+  scrollToItem();
 }
 
 document.getElementById("mode-switch").addEventListener("click", () => { mode = mode === "easy" ? "detail" : "easy"; render(); });
