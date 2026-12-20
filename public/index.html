@@ -242,13 +242,29 @@ function render() {
     }
     el.appendChild(ul);
     if (q.summaryEasy) {
-      const sum = document.createElement("p");
-      sum.style.cssText = "margin-top:10px;background:#f4f7f0;border-radius:8px;padding:10px 12px;line-height:1.9;font-size:15px;";
-      const label = mode === "easy" ? "質疑の概要: " : "質疑の詳細: ";
-      const labelRuby = mode === "easy" ? "<ruby>質疑<rt>しつぎ</rt></ruby>の<ruby>概要<rt>がいよう</rt></ruby>: " : "<ruby>質疑<rt>しつぎ</rt></ruby>の<ruby>詳細<rt>しょうさい</rt></ruby>: ";
-      if (ruby) { sum.innerHTML = labelRuby + (mode === "easy" ? q.summaryEasyRuby : q.summaryDetailRuby); }
-      else { sum.textContent = label + (mode === "easy" ? q.summaryEasy : q.summaryDetail); }
-      el.appendChild(sum);
+      const raw = mode === "easy" ? q.summaryEasy : q.summaryDetail;
+      const rawRuby = mode === "easy" ? q.summaryEasyRuby : q.summaryDetailRuby;
+      const box = document.createElement("div");
+      box.style.cssText = "margin-top:10px;display:flex;flex-direction:column;gap:8px;";
+      const parts = raw.split("\n");
+      const partsRuby = (rawRuby || raw).split("\n");
+      parts.forEach((part, i) => {
+        const isCity = part.startsWith("市「");
+        const text = part.replace(/^(議員|市)「/, "").replace(/」$/, "");
+        const textRuby = (partsRuby[i] || part).replace(/^(<ruby>議員<rt>[^<]*<\/rt><\/ruby>|議員|市)「/, "").replace(/」$/, "");
+        const row = document.createElement("div");
+        row.style.cssText = "display:flex;" + (isCity ? "justify-content:flex-end;" : "justify-content:flex-start;");
+        const bubble = document.createElement("div");
+        bubble.style.cssText = "max-width:85%;padding:9px 13px;line-height:1.8;font-size:15px;border-radius:16px;" + (isCity ? "background:#dcead2;border-bottom-right-radius:4px;" : "background:#f0f0ea;border-bottom-left-radius:4px;");
+        const who = document.createElement("div");
+        who.style.cssText = "font-size:11px;color:#666;margin-bottom:2px;";
+        who.textContent = isCity ? "市" : "議員";
+        const body = document.createElement("div");
+        if (ruby) { body.innerHTML = textRuby; } else { body.textContent = text; }
+        bubble.appendChild(who); bubble.appendChild(body);
+        row.appendChild(bubble); box.appendChild(row);
+      });
+      el.appendChild(box);
     }
     const src = document.createElement("div");
     src.className = "source";
