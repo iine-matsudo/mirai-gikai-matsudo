@@ -283,6 +283,14 @@ function render() {
         if (ruby && item && item.titleRuby) title.innerHTML = item.titleRuby;
         else title.textContent = item ? item.title : "";
         topic.appendChild(title);
+        if (q.minutesUrl) {
+          const ql = document.createElement("div");
+          ql.style.cssText = "text-align:left;font-size:12px;margin-bottom:6px;";
+          const qa2 = document.createElement("a");
+          qa2.href = q.minutesUrl; qa2.target = "_blank"; qa2.rel = "noopener";
+          qa2.textContent = "質問を会議録で読む ↗";
+          ql.appendChild(qa2); topic.appendChild(ql);
+        }
         const bgText = mode==="easy" ? pair.bgEasy : pair.bgDetail;
         if (bgText) {
           const bg = document.createElement("div");
