@@ -295,7 +295,16 @@ function render() {
           bg.appendChild(bgLabel); bg.appendChild(bgBody);
           topic.appendChild(bg);
         }
-        [["議員", mode==="easy" ? (pair.qEasy||pair.q) : (pair.qDetail||pair.q), false], ["市", mode==="easy" ? (pair.aEasy||pair.a) : (pair.aDetail||pair.a), true]].forEach(([whoText, text, isCity]) => {
+        const aText = mode==="easy" ? (pair.aEasy||pair.a) : (pair.aDetail||pair.a);
+        const isPlaceholder = /会議録で(ご)?確認してください/.test(aText);
+        [["議員", mode==="easy" ? (pair.qEasy||pair.q) : (pair.qDetail||pair.q), false], ["市", aText, true]].forEach(([whoText, text, isCity]) => {
+          if (isCity && isPlaceholder) {
+            const note = document.createElement("div");
+            note.style.cssText = "font-size:12px;color:#888;text-align:right;margin-bottom:6px;";
+            note.textContent = "（市の回答はAIでうまく取得できませんでした。質疑の詳細は会議録でご確認ください）";
+            topic.appendChild(note);
+            return;
+          }
           const row = document.createElement("div");
           row.style.cssText = "display:flex;margin-bottom:6px;" + (isCity ? "justify-content:flex-end;" : "justify-content:flex-start;");
           const bubble = document.createElement("div");
@@ -310,6 +319,14 @@ function render() {
           bubble.appendChild(who); bubble.appendChild(body);
           row.appendChild(bubble); topic.appendChild(row);
         });
+        if (q.minutesUrl) {
+          const ml = document.createElement("div");
+          ml.style.cssText = "text-align:right;font-size:12px;margin-bottom:2px;";
+          const ma = document.createElement("a");
+          ma.href = pair.minutesUrl || q.minutesUrl; ma.target = "_blank"; ma.rel = "noopener";
+          ma.textContent = "この質疑を会議録で読む ↗";
+          ml.appendChild(ma); topic.appendChild(ml);
+        }
         box.appendChild(topic);
       });
       el.appendChild(box);
