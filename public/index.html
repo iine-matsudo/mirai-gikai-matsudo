@@ -134,10 +134,21 @@
   ソースコード: <a href="https://github.com/iine-matsudo/mirai-gikai-matsudo" target="_blank" rel="noopener">iine-matsudo/mirai-gikai-matsudo</a>（AGPL-3.0）
 </footer>
 <script>
-let mode = "easy";
-let ruby = false;
-let view = 'bills';
-let category = "すべて";
+const __params = new URLSearchParams(location.search);
+let mode = __params.get("mode") === "detail" ? "detail" : "easy";
+let ruby = __params.get("ruby") === "1";
+let view = __params.get("view") === "questions" ? "questions" : "bills";
+let category = __params.get("cat") || "すべて";
+function syncUrl() {
+  const q = new URLSearchParams();
+  if (session) q.set("session", session.id);
+  if (view !== "bills") q.set("view", view);
+  if (category !== "すべて") q.set("cat", category);
+  if (mode !== "easy") q.set("mode", mode);
+  if (ruby) q.set("ruby", "1");
+  const qs = q.toString();
+  history.replaceState(null, "", location.pathname + (qs ? "?" + qs : ""));
+}
 let data = null;
 let session = null;
 
@@ -198,6 +209,7 @@ function renderNowStatus(sessions) {
     '<div class="box"><span class="big">' + big + '</span><span class="sub">' + sub + '</span></div>';
 }
 function render() {
+  syncUrl();
   document.querySelectorAll('.rt').forEach(e => { e.innerHTML = ruby ? e.dataset.ruby : e.dataset.plain; });
   if (window.__renderSessionButtons) window.__renderSessionButtons();
   if (data) {
@@ -464,7 +476,8 @@ fetch("bills.json").then(r => r.json()).then(d => {
     document.getElementById("result").href = session.resultUrl;
     render();
   });
-  session = d.sessions[0];
+  session = d.sessions.find(s => s.id === __params.get("session")) || d.sessions[0];
+  if (view === "questions" && !(session.questions || []).length) view = "bills";
   renderNowStatus(d.sessions);
   document.getElementById("source").href = session.sourceUrl;
   document.getElementById("result").href = session.resultUrl;
