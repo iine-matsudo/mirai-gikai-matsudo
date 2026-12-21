@@ -80,12 +80,16 @@ function render(){localStorage.setItem("mg-mode",mode);localStorage.setItem("mg-
 }
 
 function withAnchor(fn){
-  const els=[...document.querySelectorAll("section, .card, article")];
-  const y=window.scrollY;
-  const el=els.find(e=>e.getBoundingClientRect().bottom>80) || els[0];
+  const els=[...document.querySelectorAll(".bill, section")];
+  const el=els.find(e=>e.getBoundingClientRect().bottom>80);
+  const key=el?(el.id||el.querySelector("h2")?.textContent||""):"";
   const before=el?el.getBoundingClientRect().top:0;
   fn();
-  if(el){ const after=el.getBoundingClientRect().top; window.scrollBy(0, after-before); }
+  if(key){
+    const els2=[...document.querySelectorAll(".bill, section")];
+    const el2=els2.find(e=>(e.id||e.querySelector("h2")?.textContent||"")===key);
+    if(el2) window.scrollBy(0, el2.getBoundingClientRect().top-before);
+  }
 }
 document.getElementById("mode-switch").addEventListener("click",()=>withAnchor(()=>{mode=mode==="easy"?"detail":"easy";render()}));
 document.getElementById("btn-ruby").addEventListener("click",()=>withAnchor(()=>{ruby=!ruby;render()}));
