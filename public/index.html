@@ -451,6 +451,11 @@ document.getElementById("mode-switch").setAttribute("aria-pressed", String(mode 
       el.querySelector("p").textContent = bill[mode];
     }
     el.querySelector("h2").appendChild(shareBtn("b"+bill.no, (bill.kind||"議案")+"第"+bill.no+"号 "+bill.title));
+    const detailLink = document.createElement("a");
+    detailLink.href = "/bill.html?session=" + session.id + "&item=b" + bill.no;
+    detailLink.textContent = "くわしい解説 →";
+    detailLink.style.cssText = "font-size:12px;margin-left:8px;white-space:nowrap;";
+    el.querySelector("h2").appendChild(detailLink);
     const src = el.querySelector(".source a");
     src.href = bill.sourceUrl;
     if (ruby && bill.sourceLabelRuby) { src.innerHTML = bill.sourceLabelRuby; }

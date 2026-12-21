@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>議案の解説｜みらい議会＠松戸市</title>
+<meta name="description" content="松戸市議会の議案を、なぜ必要か・何が変わるかで解説します。">
+<style>
+:root{--main:#4e7d55;--main-dark:#3d6544;--bg:#faf8f2;--card:#fff;--text:#1f2937;--muted:#4b5563}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Hiragino Kaku Gothic ProN",sans-serif;background:var(--bg);color:var(--text)}
+header{background:linear-gradient(rgba(61,101,68,.40),rgba(61,101,68,.60)),url('/hero.webp') center 40%/cover no-repeat;color:#fff;padding:20px 16px 18px;text-shadow:0 1px 3px rgba(0,0,0,.5)}
+.head-inner{max-width:760px;margin:0 auto}header h1{margin:0 0 4px;font-size:22px}header a{color:#fff}
+main{max-width:760px;margin:0 auto;padding:16px;line-height:1.8;font-size:15px}
+section{background:var(--card);border-radius:12px;padding:16px;margin-bottom:12px;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+h2{margin:0 0 8px;font-size:17px;color:var(--main-dark)}p{margin:0 0 8px}
+.badge{display:inline-block;padding:2px 10px;border-radius:999px;background:#fef3c7;color:#92400e;font-size:12px;font-weight:700}
+.badge.ok{background:#dcfce7;color:#166534}.badge.ng{background:#fee2e2;color:#991b1b}
+.tag{display:inline-block;padding:2px 8px;border-radius:999px;background:#f0f5ec;color:var(--main-dark);font-size:12px;margin-left:6px}
+.note{font-size:13px;color:var(--muted)}a{color:var(--main-dark)}
+.switches{display:flex;flex-direction:column;gap:8px;position:fixed;bottom:14px;right:12px;z-index:50;filter:drop-shadow(0 2px 8px rgba(0,0,0,.25))}
+.sw{display:flex;align-items:center;gap:8px;background:rgba(255,255,255,.92);border:0;border-radius:999px;padding:6px 8px 6px 14px;min-height:40px;font-size:13px;font-weight:700;color:var(--main-dark);cursor:pointer}
+.sw .knob{width:34px;height:20px;border-radius:999px;background:#d1d5db;position:relative;flex:none}
+.sw .knob::after{content:"";position:absolute;top:2px;left:2px;width:16px;height:16px;border-radius:50%;background:#fff}
+.sw[aria-pressed="true"] .knob{background:var(--main)}.sw[aria-pressed="true"] .knob::after{left:16px}
+rt{font-size:.55em;color:inherit}
+footer{max-width:760px;margin:0 auto;padding:8px 16px 32px;font-size:12px;color:var(--muted);line-height:1.8}
+</style>
+</head>
+<body>
+<header><div class="head-inner">
+<p style="margin:0 0 6px;font-size:13px"><a href="/">← みらい議会＠松戸市 トップへ</a></p>
+<h1 id="title">議案の解説</h1>
+<p id="meta" style="margin:0;font-size:13px"></p>
+</div></header>
+<main id="main"><section><p>読み込んでいます…</p></section></main>
+<div class="switches">
+<button class="sw" id="mode-switch" type="button" aria-pressed="true"><span>やさしく</span><span class="knob"></span></button>
+<button class="sw" id="btn-ruby" type="button" aria-pressed="false"><span>ふりがな</span><span class="knob"></span></button>
+</div>
+<footer>このページの解説はAIによる要約です。正確な内容は原典でご確認ください。非公式の市民有志サイトです。</footer>
+<script>
+const params=new URLSearchParams(location.search);
+let mode=params.get("mode")==="detail"?"detail":"easy";
+let ruby=params.get("ruby")==="1";
+const sessionId=params.get("session")||"2026-12";
+const no=parseInt((params.get("item")||"").replace(/^b/,""),10);
+let bill=null,session=null;
+function esc(s){return s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))}
+function render(){
+  document.getElementById("mode-switch").setAttribute("aria-pressed",String(mode==="easy"));
+  document.getElementById("btn-ruby").setAttribute("aria-pressed",String(ruby));
+  if(!bill)return;
+  const kind=bill.kind||"議案";
+  document.title=`${kind}第${bill.no}号 ${bill.title}｜みらい議会＠松戸市`;
+  const titleEl=document.getElementById("title");
+  if(ruby&&bill.titleRuby)titleEl.innerHTML=`${bill.kindRuby||"<ruby>議案<rt>ぎあん</rt></ruby>"}<ruby>第<rt>だい</rt></ruby>${bill.no}<ruby>号<rt>ごう</rt></ruby> `+bill.titleRuby;
+  else titleEl.textContent=`${kind}第${bill.no}号 ${bill.title}`;
+  document.getElementById("meta").textContent=session.label+"・"+bill.category;
+  const badgeCls=/可決|同意|認定|承認|採択/.test(bill.status)?"ok":/否決|不採択/.test(bill.status)?"ng":"";
+  const body=(ruby&&bill[mode+"Ruby"])?bill[mode+"Ruby"]:esc(bill[mode]);
+  const why=bill.why?(mode==="easy"?(bill.whyEasy||bill.why):bill.why):null;
+  const change=bill.change?(mode==="easy"?(bill.changeEasy||bill.change):bill.change):null;
+  const ifnot=bill.ifnot?(mode==="easy"?(bill.ifnotEasy||bill.ifnot):bill.ifnot):null;
+  let html=`<section><span class="badge ${badgeCls}">${esc(bill.status)}</span>${(bill.tags||[]).map(t=>`<span class="tag">${esc(t)}</span>`).join("")}
+  <p style="margin-top:10px">${body}</p></section>`;
+  if(why)html+=`<section><h2>なぜ必要か</h2><p>${esc(why)}</p></section>`;
+  if(change)html+=`<section><h2>何が変わるか</h2><p>${esc(change)}</p></section>`;
+  if(ifnot)html+=`<section><h2>決まらなかったら</h2><p>${esc(ifnot)}</p></section>`;
+  if(!why&&!change)html+=`<section><p class="note">「なぜ必要か・何が変わるか」の解説は準備中です。</p></section>`;
+  html+=`<section><h2>原典</h2><p><a href="${bill.sourceUrl}" target="_blank" rel="noopener">${esc(bill.sourceLabel)}</a>${bill.extraSourceUrl?` ／ <a href="${bill.extraSourceUrl}" target="_blank" rel="noopener">${esc(bill.extraSourceLabel||"関連資料")}</a>`:""}</p>
+  <p class="note"><a href="/?session=${session.id}&item=b${bill.no}">← 議案一覧のこのカードへ戻る</a></p></section>`;
+  document.getElementById("main").innerHTML=html;
+  const q=new URLSearchParams();q.set("session",sessionId);q.set("item","b"+no);
+  if(mode!=="easy")q.set("mode",mode);if(ruby)q.set("ruby","1");
+  history.replaceState(null,"",location.pathname+"?"+q.toString());
+}
+document.getElementById("mode-switch").addEventListener("click",()=>{mode=mode==="easy"?"detail":"easy";render()});
+document.getElementById("btn-ruby").addEventListener("click",()=>{ruby=!ruby;render()});
+fetch("/bills.json").then(r=>r.json()).then(data=>{
+  session=data.sessions.find(s=>s.id===sessionId)||data.sessions[0];
+  bill=session.bills.find(b=>b.no===no);
+  if(!bill){document.getElementById("main").innerHTML="<section><p>議案が見つかりませんでした。</p></section>";return}
+  render();
+});
+</script>
+</body>
+</html>
