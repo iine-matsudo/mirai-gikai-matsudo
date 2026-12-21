@@ -55,7 +55,7 @@ function render(){localStorage.setItem("mg-mode",mode);localStorage.setItem("mg-
   const titleEl=document.getElementById("title");
   if(ruby&&bill.titleRuby)titleEl.innerHTML=`${bill.kindRuby||"<ruby>議案<rt>ぎあん</rt></ruby>"}<ruby>第<rt>だい</rt></ruby>${bill.no}<ruby>号<rt>ごう</rt></ruby> `+bill.titleRuby;
   else titleEl.textContent=`${kind}第${bill.no}号 ${bill.title}`;
-  document.getElementById("meta").textContent=session.label+"・"+bill.category;
+  const metaEl=document.getElementById("meta"); if(ruby)metaEl.innerHTML=(session.labelRuby||session.label)+"・"+(bill.categoryRuby||bill.category); else metaEl.textContent=session.label+"・"+bill.category;
   const badgeCls=/可決|同意|認定|承認|採択/.test(bill.status)?"ok":/否決|不採択/.test(bill.status)?"ng":"";
   const body=(ruby&&bill[mode+"Ruby"])?bill[mode+"Ruby"]:esc(bill[mode]);
   const pick=(a,b)=>{const t=mode==="easy"?(bill[a]||bill[b]):bill[b];const r=mode==="easy"?(bill[a+"Ruby"]||bill[b+"Ruby"]):bill[b+"Ruby"];return t?((ruby&&r)?r:esc(t)):null};

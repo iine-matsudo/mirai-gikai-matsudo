@@ -222,11 +222,14 @@ function renderNowStatus(sessions) {
     big = "本日は閉会中";
     sub = "次の定例会の日程は公式ページでご確認ください";
   }
+  const bigR = big==="本日は会期中" ? "<ruby>本日<rt>ほんじつ</rt></ruby>は<ruby>会期中<rt>かいきちゅう</rt></ruby>" : "<ruby>本日<rt>ほんじつ</rt></ruby>は<ruby>閉会中<rt>へいかいちゅう</rt></ruby>";
+  const subR = sub.replace("令和8年12月定例会","<ruby>令和<rt>れいわ</rt></ruby>8<ruby>年<rt>ねん</rt></ruby>12<ruby>月<rt>がつ</rt></ruby><ruby>定例会<rt>ていれいかい</rt></ruby>").replace("令和9年3月定例会","<ruby>令和<rt>れいわ</rt></ruby>9<ruby>年<rt>ねん</rt></ruby>3<ruby>月<rt>がつ</rt></ruby><ruby>定例会<rt>ていれいかい</rt></ruby>").replace("採決は","<ruby>採決<rt>さいけつ</rt></ruby>は").replace("予定","<ruby>予定<rt>よてい</rt></ruby>").replace("次は","<ruby>次<rt>つぎ</rt></ruby>は").replace("次の定例会の日程は公式ページでご確認ください","<ruby>次<rt>つぎ</rt></ruby>の<ruby>定例会<rt>ていれいかい</rt></ruby>の<ruby>日程<rt>にってい</rt></ruby>は<ruby>公式<rt>こうしき</rt></ruby>ページでご<ruby>確認<rt>かくにん</rt></ruby>ください");
   document.getElementById("now-status").innerHTML =
-    '<div class="box"><span class="big">' + big + '</span><span class="sub">' + sub + '</span></div>';
+    '<div class="box"><span class="big">' + (ruby?bigR:big) + '</span><span class="sub">' + (ruby?subR:sub) + '</span></div>';
 }
 function render() {
   syncUrl();
+  if (window.__sessions) renderNowStatus(window.__sessions);
   document.querySelectorAll('.rt').forEach(e => { e.innerHTML = ruby ? e.dataset.ruby : e.dataset.plain; });
   if (window.__renderSessionButtons) window.__renderSessionButtons();
   if (data) {
@@ -571,7 +574,7 @@ fetch("bills.json").then(r => r.json()).then(d => {
   });
   session = d.sessions.find(s => s.id === __params.get("session")) || d.sessions[0];
   if (view === "questions" && !(session.questions || []).length) view = "bills";
-  renderNowStatus(d.sessions);
+  window.__sessions=d.sessions; renderNowStatus(d.sessions);
   document.getElementById("source").href = session.sourceUrl;
   document.getElementById("result").href = session.resultUrl;
   window.__checked = d.sourceChecked;
