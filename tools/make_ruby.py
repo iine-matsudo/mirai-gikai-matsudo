@@ -53,6 +53,8 @@ for path in (root / 'data/bills.json', root / 'public/bills.json'):
             b['titleRuby'] = ruby(b['title'])
             b['easyRuby'] = ruby(b['easy'])
             b['detailRuby'] = ruby(b['detail'])
+            for f in ('why','whyEasy','change','changeEasy','ifnot','ifnotEasy'):
+                if b.get(f): b[f+'Ruby'] = ruby(b[f])
             b['categoryRuby'] = ruby(b['category'])
             b['statusRuby'] = ruby(b['status'])
             b['tagsRuby'] = [ruby(t) for t in b.get('tags', [])]
