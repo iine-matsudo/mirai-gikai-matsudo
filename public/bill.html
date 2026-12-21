@@ -28,7 +28,7 @@ footer{max-width:760px;margin:0 auto;padding:8px 16px 32px;font-size:12px;color:
 </head>
 <body>
 <header><div class="head-inner">
-<p style="margin:0 0 6px;font-size:13px"><a href="/">← みらい議会＠松戸市 トップへ</a></p>
+<p style="margin:0 0 6px;font-size:13px"><a id="back-top" href="/">← みらい議会＠松戸市 トップへ</a></p>
 <h1 id="title">議案の解説</h1>
 <p id="meta" style="margin:0;font-size:13px"></p>
 </div></header>
@@ -69,8 +69,11 @@ function render(){
   if(ifnot)html+=`<section><h2>${ruby?"<ruby>決<rt>き</rt></ruby>まらなかったら":"決まらなかったら"}</h2><p>${ifnot}</p></section>`;
   if(!why&&!change)html+=`<section><p class="note">「なぜ必要か・何が変わるか」の解説は準備中です。</p></section>`;
   html+=`<section><h2>${ruby?"<ruby>原典<rt>げんてん</rt></ruby>":"原典"}</h2><p><a href="${bill.sourceUrl}" target="_blank" rel="noopener">${esc(bill.sourceLabel)}</a>${bill.extraSourceUrl?` ／ <a href="${bill.extraSourceUrl}" target="_blank" rel="noopener">${esc(bill.extraSourceLabel||"関連資料")}</a>`:""}</p>
-  <p class="note"><a href="/?session=${session.id}&item=b${bill.no}">← 議案一覧のこのカードへ戻る</a></p></section>`;
+  <p class="note"><a id="back-card" href="/?session=${session.id}&item=b${bill.no}">← 議案一覧のこのカードへ戻る</a></p></section>`;
   document.getElementById("main").innerHTML=html;
+  const state=(mode!=="easy"?"&mode="+mode:"")+(ruby?"&ruby=1":"");
+  document.getElementById("back-top").href="/?session="+sessionId+state;
+  const backCard=document.getElementById("back-card"); if(backCard)backCard.href="/?session="+session.id+"&item=b"+bill.no+state;
   const q=new URLSearchParams();q.set("session",sessionId);q.set("item","b"+no);
   if(mode!=="easy")q.set("mode",mode);if(ruby)q.set("ruby","1");
   history.replaceState(null,"",location.pathname+"?"+q.toString());
