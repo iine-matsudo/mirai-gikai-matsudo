@@ -237,7 +237,7 @@ function render() {
   }
   function renderQuestions() {
   const qs = session.questions || [];
-  const shown = qs.map(q => ({...q, items: q.items.filter(i => category === "すべて" || i.theme === category)}))
+  const shown = qs.map(q => ({...q, items: q.items.map((it,idx)=>({...it,_idx:idx})).filter(i => category === "すべて" || i.theme === category)}))
                   .filter(q => q.items.length);
   const total = shown.reduce((n, q) => n + q.items.length, 0);
   const sessEl = document.getElementById("session");
@@ -275,11 +275,10 @@ function render() {
     if (q.qa && q.qa.length) {
       const box = document.createElement("div");
       box.style.cssText = "margin-top:10px;display:flex;flex-direction:column;gap:14px;";
-      q.qa.forEach((pair, idx) => {
+      q.items.forEach(item => { const pair = q.qa[item._idx]; if (!pair) return; const idx = item._idx;
         const topic = document.createElement("div");
         const title = document.createElement("div");
         title.style.cssText = "font-size:13px;font-weight:bold;color:#3d6544;margin-bottom:6px;";
-        const item = q.items[idx];
         if (ruby && item && item.titleRuby) title.innerHTML = item.titleRuby;
         else title.textContent = item ? item.title : "";
         topic.appendChild(title);
