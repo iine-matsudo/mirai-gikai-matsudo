@@ -135,12 +135,12 @@
 </footer>
 <script>
 const __params = new URLSearchParams(location.search);
-let mode = __params.get("mode") === "detail" ? "detail" : "easy";
-let ruby = __params.get("ruby") === "1";
+let mode = __params.has("mode") ? (__params.get("mode")==="detail"?"detail":"easy") : (localStorage.getItem("mg-mode")==="detail"?"detail":"easy");
+let ruby = __params.has("ruby") ? __params.get("ruby")==="1" : localStorage.getItem("mg-ruby")==="1";
 let view = __params.get("view") === "questions" ? "questions" : "bills";
 let category = __params.get("cat") || "すべて";
 let item = __params.get("item") || "";
-function syncUrl() {
+function syncUrl() { localStorage.setItem("mg-mode",mode); localStorage.setItem("mg-ruby",ruby?"1":"0");
   const q = new URLSearchParams();
   if (session) q.set("session", session.id);
   if (view !== "bills") q.set("view", view);

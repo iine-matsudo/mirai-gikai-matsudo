@@ -40,13 +40,13 @@ footer{max-width:760px;margin:0 auto;padding:8px 16px 32px;font-size:12px;color:
 <footer>このページの解説はAIによる要約です。正確な内容は原典でご確認ください。非公式の市民有志サイトです。</footer>
 <script>
 const params=new URLSearchParams(location.search);
-let mode=params.get("mode")==="detail"?"detail":"easy";
-let ruby=params.get("ruby")==="1";
+let mode=params.has("mode")?(params.get("mode")==="detail"?"detail":"easy"):(localStorage.getItem("mg-mode")==="detail"?"detail":"easy");
+let ruby=params.has("ruby")?params.get("ruby")==="1":localStorage.getItem("mg-ruby")==="1";
 const sessionId=params.get("session")||"2026-12";
 const no=parseInt((params.get("item")||"").replace(/^b/,""),10);
 let bill=null,session=null;
 function esc(s){return s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))}
-function render(){
+function render(){localStorage.setItem("mg-mode",mode);localStorage.setItem("mg-ruby",ruby?"1":"0");
   document.getElementById("mode-switch").setAttribute("aria-pressed",String(mode==="easy"));
   document.getElementById("btn-ruby").setAttribute("aria-pressed",String(ruby));
   if(!bill)return;

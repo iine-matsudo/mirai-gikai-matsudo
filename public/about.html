@@ -126,7 +126,7 @@
 
 <script>
 (function(){
-  var mode='easy', rubyOn=false;
+  var _p=new URLSearchParams(location.search); var mode=_p.has('mode')?(_p.get('mode')==='detail'?'detail':'easy'):(localStorage.getItem('mg-mode')==='detail'?'detail':'easy'); var rubyOn=_p.has('ruby')?_p.get('ruby')==='1':localStorage.getItem('mg-ruby')==='1';
   function apply(){
     document.querySelectorAll('.easy').forEach(function(e){e.style.display=(mode==='easy')?'':'none';});
     document.querySelectorAll('.detail').forEach(function(e){e.style.display=(mode==='detail')?'':'none';});
@@ -170,8 +170,8 @@
       });
     });
   }
-  document.getElementById('modeBtn').addEventListener('click',function(){mode=(mode==='easy')?'detail':'easy';apply();});
-  document.getElementById('rubyBtn').addEventListener('click',function(){rubyOn=!rubyOn;apply();});
+  document.getElementById('modeBtn').addEventListener('click',function(){mode=(mode==='easy')?'detail':'easy';localStorage.setItem('mg-mode',mode);apply();});
+  document.getElementById('rubyBtn').addEventListener('click',function(){rubyOn=!rubyOn;localStorage.setItem('mg-ruby',rubyOn?'1':'0');apply();});
   apply();
 })();
 </script>
