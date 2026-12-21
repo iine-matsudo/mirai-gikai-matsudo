@@ -156,7 +156,16 @@
       });
     });
   }
-  var mb=document.getElementById('modeBtn'); mb.setAttribute('aria-pressed', mode==='easy'?'true':'false');
+  var mb=
+function withAnchor(fn){
+  const els=[...document.querySelectorAll("section, .card, article")];
+  const y=window.scrollY;
+  const el=els.find(e=>e.getBoundingClientRect().bottom>80) || els[0];
+  const before=el?el.getBoundingClientRect().top:0;
+  fn();
+  if(el){ const after=el.getBoundingClientRect().top; window.scrollBy(0, after-before); }
+}
+document.getElementById('modeBtn'); mb.setAttribute('aria-pressed', mode==='easy'?'true':'false');
     document.getElementById('rubyBtn').setAttribute('aria-pressed', rubyOn?'true':'false');
     document.body.classList.toggle('ruby-on', rubyOn);
     compactFigs(rubyOn);
@@ -179,8 +188,8 @@
       });
     });
   }
-  document.getElementById('modeBtn').addEventListener('click',function(){mode=(mode==='easy')?'detail':'easy';localStorage.setItem('mg-mode',mode);apply();});
-  document.getElementById('rubyBtn').addEventListener('click',function(){rubyOn=!rubyOn;localStorage.setItem('mg-ruby',rubyOn?'1':'0');apply();});
+  document.getElementById('modeBtn').addEventListener('click',function(){withAnchor(function(){mode=(mode==='easy')?'detail':'easy';localStorage.setItem('mg-mode',mode);apply();});});
+  document.getElementById('rubyBtn').addEventListener('click',function(){withAnchor(function(){rubyOn=!rubyOn;localStorage.setItem('mg-ruby',rubyOn?'1':'0');apply();});});
   apply();
 })();
 </script>

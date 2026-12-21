@@ -78,8 +78,17 @@ function render(){localStorage.setItem("mg-mode",mode);localStorage.setItem("mg-
   if(mode!=="easy")q.set("mode",mode);if(ruby)q.set("ruby","1");
   history.replaceState(null,"",location.pathname+"?"+q.toString());
 }
-document.getElementById("mode-switch").addEventListener("click",()=>{mode=mode==="easy"?"detail":"easy";render()});
-document.getElementById("btn-ruby").addEventListener("click",()=>{ruby=!ruby;render()});
+
+function withAnchor(fn){
+  const els=[...document.querySelectorAll("section, .card, article")];
+  const y=window.scrollY;
+  const el=els.find(e=>e.getBoundingClientRect().bottom>80) || els[0];
+  const before=el?el.getBoundingClientRect().top:0;
+  fn();
+  if(el){ const after=el.getBoundingClientRect().top; window.scrollBy(0, after-before); }
+}
+document.getElementById("mode-switch").addEventListener("click",()=>withAnchor(()=>{mode=mode==="easy"?"detail":"easy";render()}));
+document.getElementById("btn-ruby").addEventListener("click",()=>withAnchor(()=>{ruby=!ruby;render()}));
 fetch("/bills.json").then(r=>r.json()).then(data=>{
   session=data.sessions.find(s=>s.id===sessionId)||data.sessions[0];
   bill=session.bills.find(b=>b.no===no);

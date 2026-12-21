@@ -509,10 +509,19 @@ document.getElementById("mode-switch").setAttribute("aria-pressed", String(mode 
   scrollToItem();
 }
 
-document.getElementById("mode-switch").addEventListener("click", () => { mode = mode === "easy" ? "detail" : "easy"; render(); });
+
+function withAnchor(fn){
+  const els=[...document.querySelectorAll("section, .card, article")];
+  const y=window.scrollY;
+  const el=els.find(e=>e.getBoundingClientRect().bottom>80) || els[0];
+  const before=el?el.getBoundingClientRect().top:0;
+  fn();
+  if(el){ const after=el.getBoundingClientRect().top; window.scrollBy(0, after-before); }
+}
+document.getElementById("mode-switch").addEventListener("click", () => { withAnchor(()=>{ mode = mode === "easy" ? "detail" : "easy"; render(); }); });
 document.getElementById("btn-view-bills").addEventListener("click", () => { view = "bills"; category = "すべて"; render(); });
 document.getElementById("btn-view-questions").addEventListener("click", () => { view = "questions"; category = "すべて"; render(); });
-document.getElementById("btn-ruby").addEventListener("click", () => { ruby = !ruby; render(); });
+document.getElementById("btn-ruby").addEventListener("click", () => { withAnchor(()=>{ ruby = !ruby; render(); }); });
 
 let rubyMap = null;
 function buildRubyMap() {
