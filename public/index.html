@@ -439,13 +439,7 @@ document.getElementById("mode-switch").setAttribute("aria-pressed", String(mode 
       <h2></h2></div></div>
       <p></p>
       <div class="source">原典: <a target="_blank" rel="noopener"></a><span class="extra"></span></div>
-      <div class="chat">
-        <div class="row">
-          <input type="text" maxlength="500">
-          <button type="button">💬 聞く</button>
-        </div>
-        <div class="answer" hidden></div>
-      </div>`;
+`;
     el.style.cursor="pointer";
     el.addEventListener("click", e=>{
       if (e.target.closest("a,button,input,.chat")) return;
@@ -494,34 +488,6 @@ document.getElementById("mode-switch").setAttribute("aria-pressed", String(mode 
       else { a.textContent = bill.extraSourceLabel; }
       extra.appendChild(a);
     }
-    const input = el.querySelector("input");
-    input.placeholder = "この議案について質問する";
-    input.setAttribute("aria-label", `${bill.kind || "議案"}第${bill.no}号について質問する`);
-    const button = el.querySelector(".chat button");
-    const answer = el.querySelector(".answer");
-    async function ask() {
-      const question = input.value.trim();
-      if (!question) return;
-      button.disabled = true;
-      answer.hidden = false;
-      answer.textContent = "考え中…";
-      try {
-        const res = await fetch("/api/chat", {
-          method: "POST",
-          headers: { "content-type": "application/json" },
-          body: JSON.stringify({ bill, question, mode }),
-        });
-        const body = await res.json();
-        const text = body.answer || "回答を取得できませんでした。";
-        if (ruby) { answer.innerHTML = rubyfy(text); } else { answer.textContent = text; }
-      } catch {
-        answer.textContent = "チャットに接続できませんでした。議案の解説はそのまま読めます。";
-      } finally {
-        button.disabled = false;
-      }
-    }
-    button.addEventListener("click", ask);
-    input.addEventListener("keydown", (e) => { if (e.key === "Enter") ask(); });
     wrap.appendChild(el);
   }
   scrollToItem();

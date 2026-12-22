@@ -37,6 +37,16 @@ footer{max-width:760px;margin:0 auto;padding:8px 16px 32px;font-size:12px;color:
 <button class="sw" id="btn-ruby" type="button" aria-pressed="false"><span>ふりがな</span><span class="knob"></span></button>
 <button class="sw" id="mode-switch" type="button" aria-pressed="true"><span>やさしく</span><span class="knob"></span></button>
 </div>
+<section><h2>💬 AIに聞く</h2><div style="display:flex;gap:8px"><input id="q" type="text" maxlength="500" placeholder="この議案について質問する" style="flex:1;padding:10px;border:1px solid #9ca3af;border-radius:8px"><button id="ask" type="button" style="padding:10px 16px;border:0;border-radius:8px;background:#4e7d55;color:#fff">💬 聞く</button></div><div id="ans" hidden style="margin-top:10px;line-height:1.9"></div></section>
+<script>
+document.getElementById("ask").addEventListener("click",async()=>{
+ const q=document.getElementById("q").value.trim(); if(!q)return;
+ const ans=document.getElementById("ans"); ans.hidden=false; ans.textContent="考え中…";
+ try{const r=await fetch("/api/chat",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({bill:window.__bill,question:q,mode:window.__mode})});
+ const j=await r.json(); ans.textContent=j.answer||"回答を取得できませんでした。";}
+ catch{ans.textContent="チャットに接続できませんでした。";}
+});
+</script>
 <footer>このページの解説はAIによる要約です。正確な内容は原典でご確認ください。非公式の市民有志サイトです。</footer>
 <script>
 const params=new URLSearchParams(location.search);
@@ -49,7 +59,7 @@ function esc(s){return s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;
 function render(){localStorage.setItem("mg-mode",mode);localStorage.setItem("mg-ruby",ruby?"1":"0");
   document.getElementById("mode-switch").setAttribute("aria-pressed",String(mode==="easy"));
   document.getElementById("btn-ruby").setAttribute("aria-pressed",String(ruby));
-  if(!bill)return;
+  if(!bill)return; window.__bill=bill; window.__mode=mode;
   const kind=bill.kind||"議案";
   document.title=`${kind}第${bill.no}号 ${bill.title}｜みらい議会＠松戸市`;
   const titleEl=document.getElementById("title");
