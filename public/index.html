@@ -407,7 +407,7 @@ document.getElementById("mode-switch").setAttribute("aria-pressed", String(mode 
     const feat = session.bills.filter(b=>b.featured);
     if (feat.length) {
       const fh = document.createElement("div"); fh.className="cat-head";
-      fh.innerHTML = ruby ? `<h2><ruby>注目<rt>ちゅうもく</rt></ruby>の<ruby>議案<rt>ぎあん</rt></ruby></h2>` : `<h2>注目の議案</h2>`;
+      fh.innerHTML = ruby ? `<h2><ruby>注目<rt>ちゅうもく</rt></ruby>の<ruby>議案<rt>ぎあん</rt></ruby>🔥</h2>` : `<h2>注目の議案🔥</h2>`;
       wrap.appendChild(fh);
       for (const b of feat) {
         const c=document.createElement("section"); c.className="bill";
