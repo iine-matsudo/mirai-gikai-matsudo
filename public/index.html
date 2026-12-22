@@ -153,12 +153,12 @@ function syncUrl() { localStorage.setItem("mg-mode",mode); localStorage.setItem(
 }
 function shareBtn(id, label) {
   const b = document.createElement("button");
-  b.type = "button"; b.textContent = "🔗 シェア";
+  b.type = "button"; b.innerHTML = '<img src="/icons/ios-share.svg" alt="" style="width:14px;vertical-align:-2px"> シェア';
   b.style.cssText = "font-size:12px;padding:4px 10px;border:1px solid #cbd5c0;border-radius:999px;background:#f0f5ec;color:#3d6544;cursor:pointer;margin-left:8px;vertical-align:middle;";
   b.addEventListener("click", async () => {
     const url = location.origin + location.pathname + "?session=" + session.id + (view==="questions" ? "&view=questions" : "") + "&item=" + encodeURIComponent(id);
     if (navigator.share) { try { await navigator.share({title: label, url}); return; } catch(e) {} }
-    try { await navigator.clipboard.writeText(url); b.textContent = "コピーしました"; setTimeout(()=>b.textContent="🔗 シェア",2000); } catch(e) { prompt("このURLをコピーしてください", url); }
+    try { await navigator.clipboard.writeText(url); b.textContent = "コピーしました"; setTimeout(()=>b.innerHTML='<img src="/icons/ios-share.svg" alt="" style="width:14px;vertical-align:-2px"> シェア',2000); } catch(e) { prompt("このURLをコピーしてください", url); }
   });
   return b;
 }
