@@ -196,10 +196,10 @@ function renderFilters() {
       const count = view === "questions"
         ? (session.questions || []).reduce((n,q)=>n+q.items.filter(i=>c==="すべて"||i.theme===c).length,0)
         : session.bills.filter(b=>c==="すべて"||b.category===c).length;
-      btn.textContent = c + " " + count;
+      const FICON={"すべて":"📋","予算":"💰","決算認定":"🧾","条例・制度":"📜","契約":"🤝","指定管理":"🏢","人事":"👤","その他":"📌"}; btn.textContent = (FICON[c]||"") + " " + c + " " + count;
     }
     btn.setAttribute("aria-pressed", String(c === category));
-    btn.addEventListener("click", () => { category = c; render(); });
+    btn.addEventListener("click", () => { category = c; item = null; render(); });
     wrap.appendChild(btn);
   }
 }
