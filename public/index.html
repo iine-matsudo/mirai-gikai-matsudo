@@ -425,8 +425,8 @@ document.getElementById("mode-switch").setAttribute("aria-pressed", String(mode 
       head.className = "cat-head";
       const count = bills.filter(b=>b.category===bill.category).length;
       head.innerHTML = ruby
-        ? `<h2>${info.nameRuby} ${count}<ruby>件<rt>けん</rt></ruby></h2><p>${info.descRuby}</p>`
-        : `<h2>${bill.category} ${count}件</h2><p>${info.desc}</p>`;
+        ? `<h2>${({"予算":"💰","決算認定":"🧾","条例・制度":"📜","契約":"🤝","指定管理":"🏢","人事":"👤","その他":"📌"})[bill.category]||""}${info.nameRuby} ${count}<ruby>件<rt>けん</rt></ruby></h2><p>${info.descRuby}</p>`
+        : `<h2>${bill.category}${({"予算":"💰","決算認定":"🧾","条例・制度":"📜","契約":"🤝","指定管理":"🏢","人事":"👤","その他":"📌"})[bill.category]||""} ${count}件</h2><p>${info.desc}</p>`;
       wrap.appendChild(head);
     }
     const el = document.createElement("section");
