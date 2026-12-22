@@ -52,9 +52,9 @@
   .bill h2 { margin:0 0 6px; font-size:17px; line-height:1.5; }
   .bill .head { display:flex; gap:12px; align-items:flex-start; }
   .bill .ico { width:52px; height:52px; border-radius:12px; background:#f0f5ec; display:flex; align-items:center; justify-content:center; font-size:26px; flex:none; }
-  .badge { display:inline-block; font-size:12px; font-weight:700; background:#fef3c7; color:#92400e; border-radius:999px; padding:3px 12px; margin:0 6px 8px 0; }
-  .badge.ok { background:#4e7d55; color:#fff; }
-  .badge.ng { background:#b91c1c; color:#fff; }
+  .badge { display:inline-block; font-size:12px; font-weight:700; background:#fff; color:#92400e; border:1.5px solid #f59e0b; border-radius:6px; padding:2px 10px; margin:0 6px 8px 0; }
+  .badge.ok { background:#fff; color:#3d6544; border-color:#4e7d55; }
+  .badge.ng { background:#fff; color:#b91c1c; border-color:#b91c1c; }
   .badge.wait { background:#f59e0b; color:#fff; }
   #now-status { max-width:760px; margin:12px auto 0; padding:0 16px; }
   #now-status .box { background:#fff; border:1px solid #d1d5db; border-left:6px solid #a06a42; border-radius:10px; padding:12px 16px; display:flex; flex-wrap:wrap; gap:6px 14px; align-items:baseline; }
@@ -411,7 +411,7 @@ document.getElementById("mode-switch").setAttribute("aria-pressed", String(mode 
       wrap.appendChild(fh);
       for (const b of feat) {
         const c=document.createElement("section"); c.className="bill";
-        c.innerHTML=`<h2>${ruby?(b.titleRuby||b.title):b.title}</h2><p>${ruby?(mode==="easy"?(b.easyRuby||b.easy):(b.detailRuby||b.detail)):(mode==="easy"?b.easy:b.detail)}</p><p><a href="/bill.html?session=${session.id}&item=b${b.no}">くわしい解説 →</a></p>`;
+        c.innerHTML=`<span class="badge ${/可決|同意|認定/.test(b.status)?"ok":""}">${b.status.split("・")[0].split("（")[0]}</span><h2>${ruby?(b.titleRuby||b.title):b.title}</h2><p>${ruby?(mode==="easy"?(b.easyRuby||b.easy):(b.detailRuby||b.detail)):(mode==="easy"?b.easy:b.detail)}</p><p><a href="/bill.html?session=${session.id}&item=b${b.no}">くわしい解説 →</a></p>`;
         wrap.appendChild(c);
       }
     }
@@ -453,7 +453,7 @@ document.getElementById("mode-switch").setAttribute("aria-pressed", String(mode 
     });
     const badge = el.querySelector(".badge");
     if (ruby && bill.statusRuby) { badge.innerHTML = bill.statusRuby; }
-    else { badge.textContent = bill.status; }
+    else { badge.textContent = bill.status.split("・")[0].split("（")[0]; }
     badge.classList.toggle("ok", /可決|同意|認定|承認|採択/.test(bill.status));
     badge.classList.toggle("ng", /否決|不採択/.test(bill.status));
     badge.classList.toggle("wait", /審議中|予定/.test(bill.status));
