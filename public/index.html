@@ -446,6 +446,11 @@ document.getElementById("mode-switch").setAttribute("aria-pressed", String(mode 
         </div>
         <div class="answer" hidden></div>
       </div>`;
+    el.style.cursor="pointer";
+    el.addEventListener("click", e=>{
+      if (e.target.closest("a,button,input,.chat")) return;
+      location.href = `/bill.html?session=${session.id}&item=b${bill.no}`;
+    });
     const badge = el.querySelector(".badge");
     if (ruby && bill.statusRuby) { badge.innerHTML = bill.statusRuby; }
     else { badge.textContent = bill.status; }
