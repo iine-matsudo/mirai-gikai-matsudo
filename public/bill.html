@@ -47,6 +47,8 @@ document.getElementById("ask").addEventListener("click",async()=>{
  catch{ans.textContent="チャットに接続できませんでした。";}
 });
 </script>
+<p><button id="share" type="button" style="padding:8px 16px;border:1px solid #4e7d55;border-radius:999px;background:#fff;color:#3d6544"><img src="/icons/ios-share.svg" alt="" style="width:14px;vertical-align:-2px"> シェア</button></p>
+<script>document.getElementById("share").addEventListener("click",async()=>{const url=location.href;if(navigator.share){try{await navigator.share({title:document.title,url});return}catch(e){}}try{await navigator.clipboard.writeText(url);alert("コピーしました")}catch(e){prompt("このURLをコピーしてください",url)}});</script>
 <footer>このページの解説はAIによる要約です。正確な内容は原典でご確認ください。非公式の市民有志サイトです。</footer>
 <script>
 const params=new URLSearchParams(location.search);

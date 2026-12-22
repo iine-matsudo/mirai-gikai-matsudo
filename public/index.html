@@ -465,7 +465,6 @@ document.getElementById("mode-switch").setAttribute("aria-pressed", String(mode 
       el.querySelector("h2").textContent = `${bill.kind || "議案"}第${bill.no}号 ${bill.title}`;
       el.querySelector("p").textContent = bill[mode];
     }
-    el.querySelector("h2").appendChild(shareBtn("b"+bill.no, (bill.kind||"議案")+"第"+bill.no+"号 "+bill.title));
     const detailLink = document.createElement("a");
     detailLink.href = "/bill.html?session=" + session.id + "&item=b" + bill.no + (mode!=="easy"?"&mode="+mode:"") + (ruby?"&ruby=1":"");
     detailLink.textContent = "くわしい解説 →";
