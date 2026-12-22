@@ -403,6 +403,19 @@ document.getElementById("mode-switch").setAttribute("aria-pressed", String(mode 
   const wrap = document.getElementById("bills");
   wrap.innerHTML = "";
   const CATINFO = {"予算": {"desc": "市の予算の追加や変更に関する議案", "descRuby": "<ruby>市<rt>し</rt></ruby>の<ruby>予算<rt>よさん</rt></ruby>の<ruby>追加<rt>ついか</rt></ruby>や<ruby>変更<rt>へんこう</rt></ruby>に<ruby>関す<rt>かんす</rt></ruby>る<ruby>議案<rt>ぎあん</rt></ruby>", "nameRuby": "<ruby>予算<rt>よさん</rt></ruby>"}, "条例・制度": {"desc": "市のルールや制度の変更に関する議案", "descRuby": "<ruby>市<rt>し</rt></ruby>のルールや<ruby>制度<rt>せいど</rt></ruby>の<ruby>変更<rt>へんこう</rt></ruby>に<ruby>関す<rt>かんす</rt></ruby>る<ruby>議案<rt>ぎあん</rt></ruby>", "nameRuby": "<ruby>条例<rt>じょうれい</rt></ruby>・<ruby>制度<rt>せいど</rt></ruby>"}, "契約": {"desc": "工事や土地など大きな契約に関する議案", "descRuby": "<ruby>工事<rt>こうじ</rt></ruby>や<ruby>土地<rt>とち</rt></ruby>など<ruby>大き<rt>おおき</rt></ruby>な<ruby>契約<rt>けいやく</rt></ruby>に<ruby>関す<rt>かんす</rt></ruby>る<ruby>議案<rt>ぎあん</rt></ruby>", "nameRuby": "<ruby>契約<rt>けいやく</rt></ruby>"}, "指定管理": {"desc": "公共施設の運営を任せる相手を決める議案", "descRuby": "<ruby>公共施設<rt>こうきょうしせつ</rt></ruby>の<ruby>運営<rt>うんえい</rt></ruby>を<ruby>任せ<rt>まかせ</rt></ruby>る<ruby>相手<rt>あいて</rt></ruby>を<ruby>決め<rt>きめ</rt></ruby>る<ruby>議案<rt>ぎあん</rt></ruby>", "nameRuby": "<ruby>指定<rt>してい</rt></ruby><ruby>管理<rt>かんり</rt></ruby>"}, "人事": {"desc": "委員などの任命に同意する議案", "descRuby": "<ruby>委員<rt>いいん</rt></ruby>などの<ruby>任命<rt>にんめい</rt></ruby>に<ruby>同意<rt>どうい</rt></ruby>する<ruby>議案<rt>ぎあん</rt></ruby>", "nameRuby": "<ruby>人事<rt>じんじ</rt></ruby>"}, "決算認定": {"desc": "前年度の決算を確認する議案", "descRuby": "<ruby>前年度<rt>ぜんねんど</rt></ruby>の<ruby>決算<rt>けっさん</rt></ruby>を<ruby>確認す<rt>かくにんす</rt></ruby>る<ruby>議案<rt>ぎあん</rt></ruby>", "nameRuby": "<ruby>決算<rt>けっさん</rt></ruby><ruby>認定<rt>にんてい</rt></ruby>"}, "その他": {"desc": "その他の議案", "descRuby": "その<ruby>他の<rt>ほかの</rt></ruby><ruby>議案<rt>ぎあん</rt></ruby>", "nameRuby": "その<ruby>他<rt>ほか</rt></ruby>"}};
+  if (category === "すべて") {
+    const feat = session.bills.filter(b=>b.featured);
+    if (feat.length) {
+      const fh = document.createElement("div"); fh.className="cat-head";
+      fh.innerHTML = ruby ? `<h2><ruby>注目<rt>ちゅうもく</rt></ruby>の<ruby>議案<rt>ぎあん</rt></ruby></h2>` : `<h2>注目の議案</h2>`;
+      wrap.appendChild(fh);
+      for (const b of feat) {
+        const c=document.createElement("section"); c.className="bill";
+        c.innerHTML=`<h2>${ruby?(b.titleRuby||b.title):b.title}</h2><p>${ruby?(mode==="easy"?(b.easyRuby||b.easy):(b.detailRuby||b.detail)):(mode==="easy"?b.easy:b.detail)}</p><p><a href="/bill.html?session=${session.id}&item=b${b.no}">くわしい解説 →</a></p>`;
+        wrap.appendChild(c);
+      }
+    }
+  }
   let lastCat = null;
   for (const bill of bills) {
     if (bill.category !== lastCat) {
