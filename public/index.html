@@ -411,7 +411,7 @@ document.getElementById("mode-switch").setAttribute("aria-pressed", String(mode 
       wrap.appendChild(fh);
       for (const b of feat) {
         const c=document.createElement("section"); c.className="bill";
-        c.innerHTML=`<span class="badge ${/可決|同意|認定/.test(b.status)?"ok":""}">${b.status.split("・")[0].split("（")[0]}</span><h2>${ruby?(b.titleRuby||b.title):b.title}</h2><p>${ruby?(mode==="easy"?(b.easyRuby||b.easy):(b.detailRuby||b.detail)):(mode==="easy"?b.easy:b.detail)}</p><p><a href="/bill.html?session=${session.id}&item=b${b.no}">くわしい解説 →</a></p>`;
+        c.innerHTML=`<span class="badge ${/可決|同意|認定|承認|採択/.test(b.status)?"ok":/否決|不採択/.test(b.status)?"ng":/審議中|予定/.test(b.status)?"wait":""}">${ruby&&b.statusRuby?b.statusRuby.split("・")[0].split("（")[0]:b.status.split("・")[0].split("（")[0]}</span><h2>${ruby?`${b.kindRuby||"<ruby>議案<rt>ぎあん</rt></ruby>"}<ruby>第<rt>だい</rt></ruby>${b.no}<ruby>号<rt>ごう</rt></ruby> `+(b.titleRuby||b.title):`${b.kind||"議案"}第${b.no}号 ${b.title}`}</h2><p>${ruby?(mode==="easy"?(b.easyRuby||b.easy):(b.detailRuby||b.detail)):(mode==="easy"?b.easy:b.detail)}</p><p><a href="/bill.html?session=${session.id}&item=b${b.no}">くわしい解説 →</a></p>`;
         wrap.appendChild(c);
       }
     }
@@ -446,7 +446,7 @@ document.getElementById("mode-switch").setAttribute("aria-pressed", String(mode 
       location.href = `/bill.html?session=${session.id}&item=b${bill.no}`;
     });
     const badge = el.querySelector(".badge");
-    if (ruby && bill.statusRuby) { badge.innerHTML = bill.statusRuby; }
+    if (ruby && bill.statusRuby) { badge.innerHTML = bill.statusRuby.split("・")[0].split("（")[0]; }
     else { badge.textContent = bill.status.split("・")[0].split("（")[0]; }
     badge.classList.toggle("ok", /可決|同意|認定|承認|採択/.test(bill.status));
     badge.classList.toggle("ng", /否決|不採択/.test(bill.status));
