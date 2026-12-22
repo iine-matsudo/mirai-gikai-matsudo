@@ -82,7 +82,7 @@ function render(){localStorage.setItem("mg-mode",mode);localStorage.setItem("mg-
     const groups={};
     bill.votes.forEach(v=>{(groups[v.party]=groups[v.party]||[]).push(v)});
     const yes=bill.votes.filter(v=>v.vote==="賛成").length, no2=bill.votes.filter(v=>v.vote==="反対").length;
-    html+=`<section><h2>議員別・会派別の賛否</h2><p>賛成${yes}・反対${no2}（議長は採決に加わりません）</p>`+
+    html+=`<section><h2>🗳️議員別・会派別の賛否</h2><p>賛成${yes}・反対${no2}（議長は採決に加わりません）</p>`+
       Object.entries(groups).map(([p,vs])=>`<p style="margin:6px 0"><strong>${esc(p)}</strong><br>`+
         vs.map(v=>`${esc(v.name)} <span style="color:${v.vote==="賛成"?"#166534":v.vote==="反対"?"#991b1b":"#666"};font-weight:700">${v.vote==="賛成"?'<img src="/icons/stance-for.png" alt="賛成" style="width:16px;vertical-align:-3px">':v.vote==="反対"?'<img src="/icons/stance-against.png" alt="反対" style="width:16px;vertical-align:-3px">':"議長"}</span>`).join("　")+"</p>").join("")+
       `<p class="note">出典: <a href="${bill.votesSource}" target="_blank" rel="noopener">松戸市議会「議員個人の賛否」PDF</a>／賛否が分かれた議案のみ公開されています</p></section>`;
