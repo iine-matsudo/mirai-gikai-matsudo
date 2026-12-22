@@ -68,6 +68,15 @@ function render(){localStorage.setItem("mg-mode",mode);localStorage.setItem("mg-
   if(change)html+=`<section><h2>${ruby?"<ruby>何<rt>なに</rt></ruby>が<ruby>変<rt>か</rt></ruby>わるか":"何が変わるか"}</h2><p>${change}</p></section>`;
   if(ifnot)html+=`<section><h2>${ruby?"<ruby>決<rt>き</rt></ruby>まらなかったら":"決まらなかったら"}</h2><p>${ifnot}</p></section>`;
   if(!why&&!change)html+=`<section><p class="note">「なぜ必要か・何が変わるか」の解説は準備中です。</p></section>`;
+  if(bill.votes){
+    const groups={};
+    bill.votes.forEach(v=>{(groups[v.party]=groups[v.party]||[]).push(v)});
+    const yes=bill.votes.filter(v=>v.vote==="賛成").length, no2=bill.votes.filter(v=>v.vote==="反対").length;
+    html+=`<section><h2>議員別・会派別の賛否</h2><p>賛成${yes}・反対${no2}（議長は採決に加わりません）</p>`+
+      Object.entries(groups).map(([p,vs])=>`<p style="margin:6px 0"><strong>${esc(p)}</strong><br>`+
+        vs.map(v=>`${esc(v.name)} <span style="color:${v.vote==="賛成"?"#166534":v.vote==="反対"?"#991b1b":"#666"};font-weight:700">${v.vote==="賛成"?"○":v.vote==="反対"?"×":"議長"}</span>`).join("　")+"</p>").join("")+
+      `<p class="note">出典: <a href="${bill.votesSource}" target="_blank" rel="noopener">松戸市議会「議員個人の賛否」PDF</a>／賛否が分かれた議案のみ公開されています</p></section>`;
+  }
   html+=`<section><h2>${ruby?"<ruby>原典<rt>げんてん</rt></ruby>":"原典"}</h2><p><a href="${bill.sourceUrl}" target="_blank" rel="noopener">${esc(bill.sourceLabel)}</a>${bill.extraSourceUrl?` ／ <a href="${bill.extraSourceUrl}" target="_blank" rel="noopener">${esc(bill.extraSourceLabel||"関連資料")}</a>`:""}</p>
   <p class="note"><a id="back-card" href="/?session=${session.id}&item=b${bill.no}">← 議案一覧のこのカードへ戻る</a></p></section>`;
   document.getElementById("main").innerHTML=html;

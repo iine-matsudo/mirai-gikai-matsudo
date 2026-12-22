@@ -3,6 +3,11 @@
  "sourceChecked": "2026-12-19",
  "changelog": [
   {
+   "date": "2026-12-23",
+   "text": "9月定例会の賛否が分かれた議案に議員別・会派別の賛否を追加しました",
+   "textRuby": "9<ruby>月<rt>がつ</rt></ruby><ruby>定例会<rt>ていれいかい</rt></ruby>の<ruby>賛否<rt>さんぴ</rt></ruby>が<ruby>分か<rt>わか</rt></ruby>れた<ruby>議案<rt>ぎあん</rt></ruby>に<ruby>議員<rt>ぎいん</rt></ruby><ruby>別<rt>べつ</rt></ruby>・<ruby>会派<rt>かいは</rt></ruby><ruby>別の<rt>べつの</rt></ruby><ruby>賛否<rt>さんぴ</rt></ruby>を<ruby>追加<rt>ついか</rt></ruby>しました"
+  },
+  {
    "date": "2026-12-22",
    "text": "12月定例会の全議案に個別ページの解説を追加しました",
    "textRuby": "12<ruby>月<rt>がつ</rt></ruby><ruby>定例会<rt>ていれいかい</rt></ruby>の<ruby>全<rt>ぜん</rt></ruby><ruby>議案<rt>ぎあん</rt></ruby>に<ruby>個別<rt>こべつ</rt></ruby>ページの<ruby>解説<rt>かいせつ</rt></ruby>を<ruby>追加<rt>ついか</rt></ruby>しました"
@@ -928,7 +933,220 @@
       "<ruby>一般会計<rt>いっぱんかいけい</rt></ruby>"
      ],
      "sourceLabelRuby": "<ruby>議案<rt>ぎあん</rt></ruby><ruby>集<rt>しゅう</rt></ruby>PDF 5<ruby>頁<rt>ぺーじ</rt></ruby>",
-     "kindRuby": "<ruby>認定<rt>にんてい</rt></ruby>"
+     "kindRuby": "<ruby>認定<rt>にんてい</rt></ruby>",
+     "votes": [
+      {
+       "name": "飯箸公明",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "高橋伸之",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "芦田満春",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "丹呉顕子",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "井出昌子",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "鈴木智明",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "岩瀬麻理",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "松尾尚",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "伊東英一",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "織原正幸",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "市川恵一",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "大橋博",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "田中睦生",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "石塚裕",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "大和山太郎",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "岡本優子",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "中村典子",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "渋谷剛士",
+       "party": "松戸志政会",
+       "vote": "議長"
+      },
+      {
+       "name": "杉山由祥",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "末松裕人",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "石井勇",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "西田善昭",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "広瀬優斗",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "大塚健児",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "大谷茂範",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "鈴木大介",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "深山能一",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "増田薫",
+       "party": "政策実現フォーラム・社民",
+       "vote": "賛成"
+      },
+      {
+       "name": "原裕二",
+       "party": "政策実現フォーラム・社民",
+       "vote": "賛成"
+      },
+      {
+       "name": "竹内幸枝",
+       "party": "政策実現フォーラム・社民",
+       "vote": "賛成"
+      },
+      {
+       "name": "DELI",
+       "party": "政策実現フォーラム・社民",
+       "vote": "賛成"
+      },
+      {
+       "name": "工藤鈴子",
+       "party": "政策実現フォーラム・社民",
+       "vote": "賛成"
+      },
+      {
+       "name": "ミール計恵",
+       "party": "日本共産党",
+       "vote": "反対"
+      },
+      {
+       "name": "宇津野史行",
+       "party": "日本共産党",
+       "vote": "反対"
+      },
+      {
+       "name": "嶋村新一",
+       "party": "日本共産党",
+       "vote": "反対"
+      },
+      {
+       "name": "山口正子",
+       "party": "日本共産党",
+       "vote": "反対"
+      },
+      {
+       "name": "湯浅文",
+       "party": "無所属",
+       "vote": "賛成"
+      },
+      {
+       "name": "柿沼光利",
+       "party": "無所属",
+       "vote": "賛成"
+      },
+      {
+       "name": "鴫原舞",
+       "party": "無所属",
+       "vote": "賛成"
+      },
+      {
+       "name": "戸張友子",
+       "party": "無所属",
+       "vote": "賛成"
+      },
+      {
+       "name": "鴈野聡",
+       "party": "無所属",
+       "vote": "賛成"
+      },
+      {
+       "name": "二階堂剛",
+       "party": "無所属",
+       "vote": "賛成"
+      }
+     ],
+     "votesSource": "https://www.city.matsudo.chiba.jp/gikai/kaigi_kekka/sanpikoukai/2026_9_sanpi.files/202609sanpi.pdf"
     },
     {
      "no": 2,
@@ -954,7 +1172,220 @@
       "<ruby>国民健康保険<rt>こくみんけんこうほけん</rt></ruby>"
      ],
      "sourceLabelRuby": "<ruby>議案<rt>ぎあん</rt></ruby><ruby>集<rt>しゅう</rt></ruby>PDF 6<ruby>頁<rt>ぺーじ</rt></ruby>",
-     "kindRuby": "<ruby>認定<rt>にんてい</rt></ruby>"
+     "kindRuby": "<ruby>認定<rt>にんてい</rt></ruby>",
+     "votes": [
+      {
+       "name": "飯箸公明",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "高橋伸之",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "芦田満春",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "丹呉顕子",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "井出昌子",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "鈴木智明",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "岩瀬麻理",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "松尾尚",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "伊東英一",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "織原正幸",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "市川恵一",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "大橋博",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "田中睦生",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "石塚裕",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "大和山太郎",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "岡本優子",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "中村典子",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "渋谷剛士",
+       "party": "松戸志政会",
+       "vote": "議長"
+      },
+      {
+       "name": "杉山由祥",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "末松裕人",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "石井勇",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "西田善昭",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "広瀬優斗",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "大塚健児",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "大谷茂範",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "鈴木大介",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "深山能一",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "増田薫",
+       "party": "政策実現フォーラム・社民",
+       "vote": "反対"
+      },
+      {
+       "name": "原裕二",
+       "party": "政策実現フォーラム・社民",
+       "vote": "賛成"
+      },
+      {
+       "name": "竹内幸枝",
+       "party": "政策実現フォーラム・社民",
+       "vote": "反対"
+      },
+      {
+       "name": "DELI",
+       "party": "政策実現フォーラム・社民",
+       "vote": "賛成"
+      },
+      {
+       "name": "工藤鈴子",
+       "party": "政策実現フォーラム・社民",
+       "vote": "反対"
+      },
+      {
+       "name": "ミール計恵",
+       "party": "日本共産党",
+       "vote": "反対"
+      },
+      {
+       "name": "宇津野史行",
+       "party": "日本共産党",
+       "vote": "反対"
+      },
+      {
+       "name": "嶋村新一",
+       "party": "日本共産党",
+       "vote": "反対"
+      },
+      {
+       "name": "山口正子",
+       "party": "日本共産党",
+       "vote": "反対"
+      },
+      {
+       "name": "湯浅文",
+       "party": "無所属",
+       "vote": "賛成"
+      },
+      {
+       "name": "柿沼光利",
+       "party": "無所属",
+       "vote": "賛成"
+      },
+      {
+       "name": "鴫原舞",
+       "party": "無所属",
+       "vote": "賛成"
+      },
+      {
+       "name": "戸張友子",
+       "party": "無所属",
+       "vote": "賛成"
+      },
+      {
+       "name": "鴈野聡",
+       "party": "無所属",
+       "vote": "賛成"
+      },
+      {
+       "name": "二階堂剛",
+       "party": "無所属",
+       "vote": "賛成"
+      }
+     ],
+     "votesSource": "https://www.city.matsudo.chiba.jp/gikai/kaigi_kekka/sanpikoukai/2026_9_sanpi.files/202609sanpi.pdf"
     },
     {
      "no": 3,
@@ -980,7 +1411,220 @@
       "<ruby>競輪<rt>けいりん</rt></ruby>"
      ],
      "sourceLabelRuby": "<ruby>議案<rt>ぎあん</rt></ruby><ruby>集<rt>しゅう</rt></ruby>PDF 7<ruby>頁<rt>ぺーじ</rt></ruby>",
-     "kindRuby": "<ruby>認定<rt>にんてい</rt></ruby>"
+     "kindRuby": "<ruby>認定<rt>にんてい</rt></ruby>",
+     "votes": [
+      {
+       "name": "飯箸公明",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "高橋伸之",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "芦田満春",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "丹呉顕子",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "井出昌子",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "鈴木智明",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "岩瀬麻理",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "松尾尚",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "伊東英一",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "織原正幸",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "市川恵一",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "大橋博",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "田中睦生",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "石塚裕",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "大和山太郎",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "岡本優子",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "中村典子",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "渋谷剛士",
+       "party": "松戸志政会",
+       "vote": "議長"
+      },
+      {
+       "name": "杉山由祥",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "末松裕人",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "石井勇",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "西田善昭",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "広瀬優斗",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "大塚健児",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "大谷茂範",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "鈴木大介",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "深山能一",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "増田薫",
+       "party": "政策実現フォーラム・社民",
+       "vote": "反対"
+      },
+      {
+       "name": "原裕二",
+       "party": "政策実現フォーラム・社民",
+       "vote": "賛成"
+      },
+      {
+       "name": "竹内幸枝",
+       "party": "政策実現フォーラム・社民",
+       "vote": "反対"
+      },
+      {
+       "name": "DELI",
+       "party": "政策実現フォーラム・社民",
+       "vote": "賛成"
+      },
+      {
+       "name": "工藤鈴子",
+       "party": "政策実現フォーラム・社民",
+       "vote": "賛成"
+      },
+      {
+       "name": "ミール計恵",
+       "party": "日本共産党",
+       "vote": "反対"
+      },
+      {
+       "name": "宇津野史行",
+       "party": "日本共産党",
+       "vote": "反対"
+      },
+      {
+       "name": "嶋村新一",
+       "party": "日本共産党",
+       "vote": "反対"
+      },
+      {
+       "name": "山口正子",
+       "party": "日本共産党",
+       "vote": "反対"
+      },
+      {
+       "name": "湯浅文",
+       "party": "無所属",
+       "vote": "反対"
+      },
+      {
+       "name": "柿沼光利",
+       "party": "無所属",
+       "vote": "賛成"
+      },
+      {
+       "name": "鴫原舞",
+       "party": "無所属",
+       "vote": "賛成"
+      },
+      {
+       "name": "戸張友子",
+       "party": "無所属",
+       "vote": "賛成"
+      },
+      {
+       "name": "鴈野聡",
+       "party": "無所属",
+       "vote": "賛成"
+      },
+      {
+       "name": "二階堂剛",
+       "party": "無所属",
+       "vote": "賛成"
+      }
+     ],
+     "votesSource": "https://www.city.matsudo.chiba.jp/gikai/kaigi_kekka/sanpikoukai/2026_9_sanpi.files/202609sanpi.pdf"
     },
     {
      "no": 4,
@@ -1058,7 +1702,220 @@
       "<ruby>介護<rt>かいご</rt></ruby>"
      ],
      "sourceLabelRuby": "<ruby>議案<rt>ぎあん</rt></ruby><ruby>集<rt>しゅう</rt></ruby>PDF 10<ruby>頁<rt>ぺーじ</rt></ruby>",
-     "kindRuby": "<ruby>認定<rt>にんてい</rt></ruby>"
+     "kindRuby": "<ruby>認定<rt>にんてい</rt></ruby>",
+     "votes": [
+      {
+       "name": "飯箸公明",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "高橋伸之",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "芦田満春",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "丹呉顕子",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "井出昌子",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "鈴木智明",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "岩瀬麻理",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "松尾尚",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "伊東英一",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "織原正幸",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "市川恵一",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "大橋博",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "田中睦生",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "石塚裕",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "大和山太郎",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "岡本優子",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "中村典子",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "渋谷剛士",
+       "party": "松戸志政会",
+       "vote": "議長"
+      },
+      {
+       "name": "杉山由祥",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "末松裕人",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "石井勇",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "西田善昭",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "広瀬優斗",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "大塚健児",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "大谷茂範",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "鈴木大介",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "深山能一",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "増田薫",
+       "party": "政策実現フォーラム・社民",
+       "vote": "反対"
+      },
+      {
+       "name": "原裕二",
+       "party": "政策実現フォーラム・社民",
+       "vote": "賛成"
+      },
+      {
+       "name": "竹内幸枝",
+       "party": "政策実現フォーラム・社民",
+       "vote": "反対"
+      },
+      {
+       "name": "DELI",
+       "party": "政策実現フォーラム・社民",
+       "vote": "賛成"
+      },
+      {
+       "name": "工藤鈴子",
+       "party": "政策実現フォーラム・社民",
+       "vote": "反対"
+      },
+      {
+       "name": "ミール計恵",
+       "party": "日本共産党",
+       "vote": "反対"
+      },
+      {
+       "name": "宇津野史行",
+       "party": "日本共産党",
+       "vote": "反対"
+      },
+      {
+       "name": "嶋村新一",
+       "party": "日本共産党",
+       "vote": "反対"
+      },
+      {
+       "name": "山口正子",
+       "party": "日本共産党",
+       "vote": "反対"
+      },
+      {
+       "name": "湯浅文",
+       "party": "無所属",
+       "vote": "賛成"
+      },
+      {
+       "name": "柿沼光利",
+       "party": "無所属",
+       "vote": "賛成"
+      },
+      {
+       "name": "鴫原舞",
+       "party": "無所属",
+       "vote": "賛成"
+      },
+      {
+       "name": "戸張友子",
+       "party": "無所属",
+       "vote": "賛成"
+      },
+      {
+       "name": "鴈野聡",
+       "party": "無所属",
+       "vote": "賛成"
+      },
+      {
+       "name": "二階堂剛",
+       "party": "無所属",
+       "vote": "賛成"
+      }
+     ],
+     "votesSource": "https://www.city.matsudo.chiba.jp/gikai/kaigi_kekka/sanpikoukai/2026_9_sanpi.files/202609sanpi.pdf"
     },
     {
      "no": 7,
@@ -1084,7 +1941,220 @@
       "<ruby>後期<rt>こうき</rt></ruby><ruby>高齢者<rt>こうれいしゃ</rt></ruby><ruby>医療<rt>いりょう</rt></ruby>"
      ],
      "sourceLabelRuby": "<ruby>議案<rt>ぎあん</rt></ruby><ruby>集<rt>しゅう</rt></ruby>PDF 11<ruby>頁<rt>ぺーじ</rt></ruby>",
-     "kindRuby": "<ruby>認定<rt>にんてい</rt></ruby>"
+     "kindRuby": "<ruby>認定<rt>にんてい</rt></ruby>",
+     "votes": [
+      {
+       "name": "飯箸公明",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "高橋伸之",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "芦田満春",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "丹呉顕子",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "井出昌子",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "鈴木智明",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "岩瀬麻理",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "松尾尚",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "伊東英一",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "織原正幸",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "市川恵一",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "大橋博",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "田中睦生",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "石塚裕",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "大和山太郎",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "岡本優子",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "中村典子",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "渋谷剛士",
+       "party": "松戸志政会",
+       "vote": "議長"
+      },
+      {
+       "name": "杉山由祥",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "末松裕人",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "石井勇",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "西田善昭",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "広瀬優斗",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "大塚健児",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "大谷茂範",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "鈴木大介",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "深山能一",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "増田薫",
+       "party": "政策実現フォーラム・社民",
+       "vote": "反対"
+      },
+      {
+       "name": "原裕二",
+       "party": "政策実現フォーラム・社民",
+       "vote": "賛成"
+      },
+      {
+       "name": "竹内幸枝",
+       "party": "政策実現フォーラム・社民",
+       "vote": "反対"
+      },
+      {
+       "name": "DELI",
+       "party": "政策実現フォーラム・社民",
+       "vote": "賛成"
+      },
+      {
+       "name": "工藤鈴子",
+       "party": "政策実現フォーラム・社民",
+       "vote": "反対"
+      },
+      {
+       "name": "ミール計恵",
+       "party": "日本共産党",
+       "vote": "反対"
+      },
+      {
+       "name": "宇津野史行",
+       "party": "日本共産党",
+       "vote": "反対"
+      },
+      {
+       "name": "嶋村新一",
+       "party": "日本共産党",
+       "vote": "反対"
+      },
+      {
+       "name": "山口正子",
+       "party": "日本共産党",
+       "vote": "反対"
+      },
+      {
+       "name": "湯浅文",
+       "party": "無所属",
+       "vote": "賛成"
+      },
+      {
+       "name": "柿沼光利",
+       "party": "無所属",
+       "vote": "賛成"
+      },
+      {
+       "name": "鴫原舞",
+       "party": "無所属",
+       "vote": "賛成"
+      },
+      {
+       "name": "戸張友子",
+       "party": "無所属",
+       "vote": "賛成"
+      },
+      {
+       "name": "鴈野聡",
+       "party": "無所属",
+       "vote": "賛成"
+      },
+      {
+       "name": "二階堂剛",
+       "party": "無所属",
+       "vote": "賛成"
+      }
+     ],
+     "votesSource": "https://www.city.matsudo.chiba.jp/gikai/kaigi_kekka/sanpikoukai/2026_9_sanpi.files/202609sanpi.pdf"
     },
     {
      "no": 8,
@@ -1110,7 +2180,220 @@
       "<ruby>区画<rt>くかく</rt></ruby><ruby>整理<rt>せいり</rt></ruby>"
      ],
      "sourceLabelRuby": "<ruby>議案<rt>ぎあん</rt></ruby><ruby>集<rt>しゅう</rt></ruby>PDF 12<ruby>頁<rt>ぺーじ</rt></ruby>",
-     "kindRuby": "<ruby>認定<rt>にんてい</rt></ruby>"
+     "kindRuby": "<ruby>認定<rt>にんてい</rt></ruby>",
+     "votes": [
+      {
+       "name": "飯箸公明",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "高橋伸之",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "芦田満春",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "丹呉顕子",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "井出昌子",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "鈴木智明",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "岩瀬麻理",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "松尾尚",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "伊東英一",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "織原正幸",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "市川恵一",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "大橋博",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "田中睦生",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "石塚裕",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "大和山太郎",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "岡本優子",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "中村典子",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "渋谷剛士",
+       "party": "松戸志政会",
+       "vote": "議長"
+      },
+      {
+       "name": "杉山由祥",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "末松裕人",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "石井勇",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "西田善昭",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "広瀬優斗",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "大塚健児",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "大谷茂範",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "鈴木大介",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "深山能一",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "増田薫",
+       "party": "政策実現フォーラム・社民",
+       "vote": "反対"
+      },
+      {
+       "name": "原裕二",
+       "party": "政策実現フォーラム・社民",
+       "vote": "反対"
+      },
+      {
+       "name": "竹内幸枝",
+       "party": "政策実現フォーラム・社民",
+       "vote": "反対"
+      },
+      {
+       "name": "DELI",
+       "party": "政策実現フォーラム・社民",
+       "vote": "反対"
+      },
+      {
+       "name": "工藤鈴子",
+       "party": "政策実現フォーラム・社民",
+       "vote": "反対"
+      },
+      {
+       "name": "ミール計恵",
+       "party": "日本共産党",
+       "vote": "反対"
+      },
+      {
+       "name": "宇津野史行",
+       "party": "日本共産党",
+       "vote": "反対"
+      },
+      {
+       "name": "嶋村新一",
+       "party": "日本共産党",
+       "vote": "反対"
+      },
+      {
+       "name": "山口正子",
+       "party": "日本共産党",
+       "vote": "反対"
+      },
+      {
+       "name": "湯浅文",
+       "party": "無所属",
+       "vote": "反対"
+      },
+      {
+       "name": "柿沼光利",
+       "party": "無所属",
+       "vote": "賛成"
+      },
+      {
+       "name": "鴫原舞",
+       "party": "無所属",
+       "vote": "賛成"
+      },
+      {
+       "name": "戸張友子",
+       "party": "無所属",
+       "vote": "反対"
+      },
+      {
+       "name": "鴈野聡",
+       "party": "無所属",
+       "vote": "賛成"
+      },
+      {
+       "name": "二階堂剛",
+       "party": "無所属",
+       "vote": "反対"
+      }
+     ],
+     "votesSource": "https://www.city.matsudo.chiba.jp/gikai/kaigi_kekka/sanpikoukai/2026_9_sanpi.files/202609sanpi.pdf"
     },
     {
      "no": 9,
@@ -1136,7 +2419,220 @@
       "<ruby>区画<rt>くかく</rt></ruby><ruby>整理<rt>せいり</rt></ruby>"
      ],
      "sourceLabelRuby": "<ruby>議案<rt>ぎあん</rt></ruby><ruby>集<rt>しゅう</rt></ruby>PDF 13<ruby>頁<rt>ぺーじ</rt></ruby>",
-     "kindRuby": "<ruby>認定<rt>にんてい</rt></ruby>"
+     "kindRuby": "<ruby>認定<rt>にんてい</rt></ruby>",
+     "votes": [
+      {
+       "name": "飯箸公明",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "高橋伸之",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "芦田満春",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "丹呉顕子",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "井出昌子",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "鈴木智明",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "岩瀬麻理",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "松尾尚",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "伊東英一",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "織原正幸",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "市川恵一",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "大橋博",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "田中睦生",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "石塚裕",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "大和山太郎",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "岡本優子",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "中村典子",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "渋谷剛士",
+       "party": "松戸志政会",
+       "vote": "議長"
+      },
+      {
+       "name": "杉山由祥",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "末松裕人",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "石井勇",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "西田善昭",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "広瀬優斗",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "大塚健児",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "大谷茂範",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "鈴木大介",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "深山能一",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "増田薫",
+       "party": "政策実現フォーラム・社民",
+       "vote": "賛成"
+      },
+      {
+       "name": "原裕二",
+       "party": "政策実現フォーラム・社民",
+       "vote": "賛成"
+      },
+      {
+       "name": "竹内幸枝",
+       "party": "政策実現フォーラム・社民",
+       "vote": "賛成"
+      },
+      {
+       "name": "DELI",
+       "party": "政策実現フォーラム・社民",
+       "vote": "賛成"
+      },
+      {
+       "name": "工藤鈴子",
+       "party": "政策実現フォーラム・社民",
+       "vote": "賛成"
+      },
+      {
+       "name": "ミール計恵",
+       "party": "日本共産党",
+       "vote": "反対"
+      },
+      {
+       "name": "宇津野史行",
+       "party": "日本共産党",
+       "vote": "反対"
+      },
+      {
+       "name": "嶋村新一",
+       "party": "日本共産党",
+       "vote": "反対"
+      },
+      {
+       "name": "山口正子",
+       "party": "日本共産党",
+       "vote": "反対"
+      },
+      {
+       "name": "湯浅文",
+       "party": "無所属",
+       "vote": "賛成"
+      },
+      {
+       "name": "柿沼光利",
+       "party": "無所属",
+       "vote": "賛成"
+      },
+      {
+       "name": "鴫原舞",
+       "party": "無所属",
+       "vote": "賛成"
+      },
+      {
+       "name": "戸張友子",
+       "party": "無所属",
+       "vote": "賛成"
+      },
+      {
+       "name": "鴈野聡",
+       "party": "無所属",
+       "vote": "賛成"
+      },
+      {
+       "name": "二階堂剛",
+       "party": "無所属",
+       "vote": "賛成"
+      }
+     ],
+     "votesSource": "https://www.city.matsudo.chiba.jp/gikai/kaigi_kekka/sanpikoukai/2026_9_sanpi.files/202609sanpi.pdf"
     },
     {
      "no": 10,
@@ -1162,7 +2658,220 @@
       "<ruby>水道<rt>すいどう</rt></ruby>"
      ],
      "sourceLabelRuby": "<ruby>議案<rt>ぎあん</rt></ruby><ruby>集<rt>しゅう</rt></ruby>PDF 14<ruby>頁<rt>ぺーじ</rt></ruby>",
-     "kindRuby": "<ruby>認定<rt>にんてい</rt></ruby>"
+     "kindRuby": "<ruby>認定<rt>にんてい</rt></ruby>",
+     "votes": [
+      {
+       "name": "飯箸公明",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "高橋伸之",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "芦田満春",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "丹呉顕子",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "井出昌子",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "鈴木智明",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "岩瀬麻理",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "松尾尚",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "伊東英一",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "織原正幸",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "市川恵一",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "大橋博",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "田中睦生",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "石塚裕",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "大和山太郎",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "岡本優子",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "中村典子",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "渋谷剛士",
+       "party": "松戸志政会",
+       "vote": "議長"
+      },
+      {
+       "name": "杉山由祥",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "末松裕人",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "石井勇",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "西田善昭",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "広瀬優斗",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "大塚健児",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "大谷茂範",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "鈴木大介",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "深山能一",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "増田薫",
+       "party": "政策実現フォーラム・社民",
+       "vote": "賛成"
+      },
+      {
+       "name": "原裕二",
+       "party": "政策実現フォーラム・社民",
+       "vote": "賛成"
+      },
+      {
+       "name": "竹内幸枝",
+       "party": "政策実現フォーラム・社民",
+       "vote": "賛成"
+      },
+      {
+       "name": "DELI",
+       "party": "政策実現フォーラム・社民",
+       "vote": "賛成"
+      },
+      {
+       "name": "工藤鈴子",
+       "party": "政策実現フォーラム・社民",
+       "vote": "賛成"
+      },
+      {
+       "name": "ミール計恵",
+       "party": "日本共産党",
+       "vote": "反対"
+      },
+      {
+       "name": "宇津野史行",
+       "party": "日本共産党",
+       "vote": "反対"
+      },
+      {
+       "name": "嶋村新一",
+       "party": "日本共産党",
+       "vote": "反対"
+      },
+      {
+       "name": "山口正子",
+       "party": "日本共産党",
+       "vote": "反対"
+      },
+      {
+       "name": "湯浅文",
+       "party": "無所属",
+       "vote": "賛成"
+      },
+      {
+       "name": "柿沼光利",
+       "party": "無所属",
+       "vote": "賛成"
+      },
+      {
+       "name": "鴫原舞",
+       "party": "無所属",
+       "vote": "賛成"
+      },
+      {
+       "name": "戸張友子",
+       "party": "無所属",
+       "vote": "賛成"
+      },
+      {
+       "name": "鴈野聡",
+       "party": "無所属",
+       "vote": "賛成"
+      },
+      {
+       "name": "二階堂剛",
+       "party": "無所属",
+       "vote": "賛成"
+      }
+     ],
+     "votesSource": "https://www.city.matsudo.chiba.jp/gikai/kaigi_kekka/sanpikoukai/2026_9_sanpi.files/202609sanpi.pdf"
     },
     {
      "no": 11,
@@ -1188,7 +2897,220 @@
       "<ruby>医療<rt>いりょう</rt></ruby>"
      ],
      "sourceLabelRuby": "<ruby>議案<rt>ぎあん</rt></ruby><ruby>集<rt>しゅう</rt></ruby>PDF 15<ruby>頁<rt>ぺーじ</rt></ruby>",
-     "kindRuby": "<ruby>認定<rt>にんてい</rt></ruby>"
+     "kindRuby": "<ruby>認定<rt>にんてい</rt></ruby>",
+     "votes": [
+      {
+       "name": "飯箸公明",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "高橋伸之",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "芦田満春",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "丹呉顕子",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "井出昌子",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "鈴木智明",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "岩瀬麻理",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "松尾尚",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "伊東英一",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "織原正幸",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "市川恵一",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "大橋博",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "田中睦生",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "石塚裕",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "大和山太郎",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "岡本優子",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "中村典子",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "渋谷剛士",
+       "party": "松戸志政会",
+       "vote": "議長"
+      },
+      {
+       "name": "杉山由祥",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "末松裕人",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "石井勇",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "西田善昭",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "広瀬優斗",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "大塚健児",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "大谷茂範",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "鈴木大介",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "深山能一",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "増田薫",
+       "party": "政策実現フォーラム・社民",
+       "vote": "賛成"
+      },
+      {
+       "name": "原裕二",
+       "party": "政策実現フォーラム・社民",
+       "vote": "賛成"
+      },
+      {
+       "name": "竹内幸枝",
+       "party": "政策実現フォーラム・社民",
+       "vote": "賛成"
+      },
+      {
+       "name": "DELI",
+       "party": "政策実現フォーラム・社民",
+       "vote": "賛成"
+      },
+      {
+       "name": "工藤鈴子",
+       "party": "政策実現フォーラム・社民",
+       "vote": "賛成"
+      },
+      {
+       "name": "ミール計恵",
+       "party": "日本共産党",
+       "vote": "反対"
+      },
+      {
+       "name": "宇津野史行",
+       "party": "日本共産党",
+       "vote": "反対"
+      },
+      {
+       "name": "嶋村新一",
+       "party": "日本共産党",
+       "vote": "反対"
+      },
+      {
+       "name": "山口正子",
+       "party": "日本共産党",
+       "vote": "反対"
+      },
+      {
+       "name": "湯浅文",
+       "party": "無所属",
+       "vote": "賛成"
+      },
+      {
+       "name": "柿沼光利",
+       "party": "無所属",
+       "vote": "賛成"
+      },
+      {
+       "name": "鴫原舞",
+       "party": "無所属",
+       "vote": "賛成"
+      },
+      {
+       "name": "戸張友子",
+       "party": "無所属",
+       "vote": "賛成"
+      },
+      {
+       "name": "鴈野聡",
+       "party": "無所属",
+       "vote": "賛成"
+      },
+      {
+       "name": "二階堂剛",
+       "party": "無所属",
+       "vote": "賛成"
+      }
+     ],
+     "votesSource": "https://www.city.matsudo.chiba.jp/gikai/kaigi_kekka/sanpikoukai/2026_9_sanpi.files/202609sanpi.pdf"
     },
     {
      "no": 12,
@@ -1238,7 +3160,220 @@
       "<ruby>予算<rt>よさん</rt></ruby>",
       "<ruby>子育て<rt>こそだて</rt></ruby>"
      ],
-     "sourceLabelRuby": "<ruby>補正予算<rt>ほせいよさん</rt></ruby><ruby>書<rt>かき</rt></ruby>（<ruby>第<rt>だい</rt></ruby>3<ruby>回<rt>かい</rt></ruby>）PDF"
+     "sourceLabelRuby": "<ruby>補正予算<rt>ほせいよさん</rt></ruby><ruby>書<rt>かき</rt></ruby>（<ruby>第<rt>だい</rt></ruby>3<ruby>回<rt>かい</rt></ruby>）PDF",
+     "votes": [
+      {
+       "name": "飯箸公明",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "高橋伸之",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "芦田満春",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "丹呉顕子",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "井出昌子",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "鈴木智明",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "岩瀬麻理",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "松尾尚",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "伊東英一",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "織原正幸",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "市川恵一",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "大橋博",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "田中睦生",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "石塚裕",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "大和山太郎",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "岡本優子",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "中村典子",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "渋谷剛士",
+       "party": "松戸志政会",
+       "vote": "議長"
+      },
+      {
+       "name": "杉山由祥",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "末松裕人",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "石井勇",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "西田善昭",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "広瀬優斗",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "大塚健児",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "大谷茂範",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "鈴木大介",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "深山能一",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "増田薫",
+       "party": "政策実現フォーラム・社民",
+       "vote": "賛成"
+      },
+      {
+       "name": "原裕二",
+       "party": "政策実現フォーラム・社民",
+       "vote": "賛成"
+      },
+      {
+       "name": "竹内幸枝",
+       "party": "政策実現フォーラム・社民",
+       "vote": "賛成"
+      },
+      {
+       "name": "DELI",
+       "party": "政策実現フォーラム・社民",
+       "vote": "賛成"
+      },
+      {
+       "name": "工藤鈴子",
+       "party": "政策実現フォーラム・社民",
+       "vote": "賛成"
+      },
+      {
+       "name": "ミール計恵",
+       "party": "日本共産党",
+       "vote": "反対"
+      },
+      {
+       "name": "宇津野史行",
+       "party": "日本共産党",
+       "vote": "反対"
+      },
+      {
+       "name": "嶋村新一",
+       "party": "日本共産党",
+       "vote": "反対"
+      },
+      {
+       "name": "山口正子",
+       "party": "日本共産党",
+       "vote": "反対"
+      },
+      {
+       "name": "湯浅文",
+       "party": "無所属",
+       "vote": "賛成"
+      },
+      {
+       "name": "柿沼光利",
+       "party": "無所属",
+       "vote": "賛成"
+      },
+      {
+       "name": "鴫原舞",
+       "party": "無所属",
+       "vote": "賛成"
+      },
+      {
+       "name": "戸張友子",
+       "party": "無所属",
+       "vote": "賛成"
+      },
+      {
+       "name": "鴈野聡",
+       "party": "無所属",
+       "vote": "賛成"
+      },
+      {
+       "name": "二階堂剛",
+       "party": "無所属",
+       "vote": "賛成"
+      }
+     ],
+     "votesSource": "https://www.city.matsudo.chiba.jp/gikai/kaigi_kekka/sanpikoukai/2026_9_sanpi.files/202609sanpi.pdf"
     },
     {
      "no": 15,
@@ -1284,7 +3419,220 @@
       "<ruby>予算<rt>よさん</rt></ruby>",
       "<ruby>介護<rt>かいご</rt></ruby>"
      ],
-     "sourceLabelRuby": "<ruby>補正予算<rt>ほせいよさん</rt></ruby><ruby>書<rt>かき</rt></ruby>（<ruby>介護<rt>かいご</rt></ruby><ruby>保険<rt>ほけん</rt></ruby>）PDF 55<ruby>頁<rt>ぺーじ</rt></ruby>"
+     "sourceLabelRuby": "<ruby>補正予算<rt>ほせいよさん</rt></ruby><ruby>書<rt>かき</rt></ruby>（<ruby>介護<rt>かいご</rt></ruby><ruby>保険<rt>ほけん</rt></ruby>）PDF 55<ruby>頁<rt>ぺーじ</rt></ruby>",
+     "votes": [
+      {
+       "name": "飯箸公明",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "高橋伸之",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "芦田満春",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "丹呉顕子",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "井出昌子",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "鈴木智明",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "岩瀬麻理",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "松尾尚",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "伊東英一",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "織原正幸",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "市川恵一",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "大橋博",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "田中睦生",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "石塚裕",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "大和山太郎",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "岡本優子",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "中村典子",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "渋谷剛士",
+       "party": "松戸志政会",
+       "vote": "議長"
+      },
+      {
+       "name": "杉山由祥",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "末松裕人",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "石井勇",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "西田善昭",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "広瀬優斗",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "大塚健児",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "大谷茂範",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "鈴木大介",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "深山能一",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "増田薫",
+       "party": "政策実現フォーラム・社民",
+       "vote": "賛成"
+      },
+      {
+       "name": "原裕二",
+       "party": "政策実現フォーラム・社民",
+       "vote": "賛成"
+      },
+      {
+       "name": "竹内幸枝",
+       "party": "政策実現フォーラム・社民",
+       "vote": "賛成"
+      },
+      {
+       "name": "DELI",
+       "party": "政策実現フォーラム・社民",
+       "vote": "賛成"
+      },
+      {
+       "name": "工藤鈴子",
+       "party": "政策実現フォーラム・社民",
+       "vote": "賛成"
+      },
+      {
+       "name": "ミール計恵",
+       "party": "日本共産党",
+       "vote": "反対"
+      },
+      {
+       "name": "宇津野史行",
+       "party": "日本共産党",
+       "vote": "反対"
+      },
+      {
+       "name": "嶋村新一",
+       "party": "日本共産党",
+       "vote": "反対"
+      },
+      {
+       "name": "山口正子",
+       "party": "日本共産党",
+       "vote": "反対"
+      },
+      {
+       "name": "湯浅文",
+       "party": "無所属",
+       "vote": "賛成"
+      },
+      {
+       "name": "柿沼光利",
+       "party": "無所属",
+       "vote": "賛成"
+      },
+      {
+       "name": "鴫原舞",
+       "party": "無所属",
+       "vote": "賛成"
+      },
+      {
+       "name": "戸張友子",
+       "party": "無所属",
+       "vote": "賛成"
+      },
+      {
+       "name": "鴈野聡",
+       "party": "無所属",
+       "vote": "賛成"
+      },
+      {
+       "name": "二階堂剛",
+       "party": "無所属",
+       "vote": "賛成"
+      }
+     ],
+     "votesSource": "https://www.city.matsudo.chiba.jp/gikai/kaigi_kekka/sanpikoukai/2026_9_sanpi.files/202609sanpi.pdf"
     },
     {
      "no": 17,
@@ -1308,7 +3656,220 @@
       "<ruby>予算<rt>よさん</rt></ruby>",
       "<ruby>医療<rt>いりょう</rt></ruby>"
      ],
-     "sourceLabelRuby": "<ruby>病院<rt>びょういん</rt></ruby><ruby>事業<rt>じぎょう</rt></ruby><ruby>補正予算<rt>ほせいよさん</rt></ruby><ruby>書<rt>かき</rt></ruby>PDF"
+     "sourceLabelRuby": "<ruby>病院<rt>びょういん</rt></ruby><ruby>事業<rt>じぎょう</rt></ruby><ruby>補正予算<rt>ほせいよさん</rt></ruby><ruby>書<rt>かき</rt></ruby>PDF",
+     "votes": [
+      {
+       "name": "飯箸公明",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "高橋伸之",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "芦田満春",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "丹呉顕子",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "井出昌子",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "鈴木智明",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "岩瀬麻理",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "松尾尚",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "伊東英一",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "織原正幸",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "市川恵一",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "大橋博",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "田中睦生",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "石塚裕",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "大和山太郎",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "岡本優子",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "中村典子",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "渋谷剛士",
+       "party": "松戸志政会",
+       "vote": "議長"
+      },
+      {
+       "name": "杉山由祥",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "末松裕人",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "石井勇",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "西田善昭",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "広瀬優斗",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "大塚健児",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "大谷茂範",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "鈴木大介",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "深山能一",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "増田薫",
+       "party": "政策実現フォーラム・社民",
+       "vote": "賛成"
+      },
+      {
+       "name": "原裕二",
+       "party": "政策実現フォーラム・社民",
+       "vote": "賛成"
+      },
+      {
+       "name": "竹内幸枝",
+       "party": "政策実現フォーラム・社民",
+       "vote": "賛成"
+      },
+      {
+       "name": "DELI",
+       "party": "政策実現フォーラム・社民",
+       "vote": "賛成"
+      },
+      {
+       "name": "工藤鈴子",
+       "party": "政策実現フォーラム・社民",
+       "vote": "賛成"
+      },
+      {
+       "name": "ミール計恵",
+       "party": "日本共産党",
+       "vote": "反対"
+      },
+      {
+       "name": "宇津野史行",
+       "party": "日本共産党",
+       "vote": "反対"
+      },
+      {
+       "name": "嶋村新一",
+       "party": "日本共産党",
+       "vote": "反対"
+      },
+      {
+       "name": "山口正子",
+       "party": "日本共産党",
+       "vote": "反対"
+      },
+      {
+       "name": "湯浅文",
+       "party": "無所属",
+       "vote": "賛成"
+      },
+      {
+       "name": "柿沼光利",
+       "party": "無所属",
+       "vote": "賛成"
+      },
+      {
+       "name": "鴫原舞",
+       "party": "無所属",
+       "vote": "賛成"
+      },
+      {
+       "name": "戸張友子",
+       "party": "無所属",
+       "vote": "賛成"
+      },
+      {
+       "name": "鴈野聡",
+       "party": "無所属",
+       "vote": "賛成"
+      },
+      {
+       "name": "二階堂剛",
+       "party": "無所属",
+       "vote": "賛成"
+      }
+     ],
+     "votesSource": "https://www.city.matsudo.chiba.jp/gikai/kaigi_kekka/sanpikoukai/2026_9_sanpi.files/202609sanpi.pdf"
     },
     {
      "no": 18,
@@ -1454,7 +4015,220 @@
       "<ruby>自転車<rt>じてんしゃ</rt></ruby>",
       "<ruby>料金<rt>りょうきん</rt></ruby>"
      ],
-     "sourceLabelRuby": "<ruby>議案<rt>ぎあん</rt></ruby><ruby>集<rt>しゅう</rt></ruby>PDF 46<ruby>頁<rt>ぺーじ</rt></ruby>"
+     "sourceLabelRuby": "<ruby>議案<rt>ぎあん</rt></ruby><ruby>集<rt>しゅう</rt></ruby>PDF 46<ruby>頁<rt>ぺーじ</rt></ruby>",
+     "votes": [
+      {
+       "name": "飯箸公明",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "高橋伸之",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "芦田満春",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "丹呉顕子",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "井出昌子",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "鈴木智明",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "岩瀬麻理",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "松尾尚",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "伊東英一",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "織原正幸",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "市川恵一",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "大橋博",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "田中睦生",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "石塚裕",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "大和山太郎",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "岡本優子",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "中村典子",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "渋谷剛士",
+       "party": "松戸志政会",
+       "vote": "議長"
+      },
+      {
+       "name": "杉山由祥",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "末松裕人",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "石井勇",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "西田善昭",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "広瀬優斗",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "大塚健児",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "大谷茂範",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "鈴木大介",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "深山能一",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "増田薫",
+       "party": "政策実現フォーラム・社民",
+       "vote": "反対"
+      },
+      {
+       "name": "原裕二",
+       "party": "政策実現フォーラム・社民",
+       "vote": "反対"
+      },
+      {
+       "name": "竹内幸枝",
+       "party": "政策実現フォーラム・社民",
+       "vote": "反対"
+      },
+      {
+       "name": "DELI",
+       "party": "政策実現フォーラム・社民",
+       "vote": "反対"
+      },
+      {
+       "name": "工藤鈴子",
+       "party": "政策実現フォーラム・社民",
+       "vote": "反対"
+      },
+      {
+       "name": "ミール計恵",
+       "party": "日本共産党",
+       "vote": "反対"
+      },
+      {
+       "name": "宇津野史行",
+       "party": "日本共産党",
+       "vote": "反対"
+      },
+      {
+       "name": "嶋村新一",
+       "party": "日本共産党",
+       "vote": "反対"
+      },
+      {
+       "name": "山口正子",
+       "party": "日本共産党",
+       "vote": "反対"
+      },
+      {
+       "name": "湯浅文",
+       "party": "無所属",
+       "vote": "反対"
+      },
+      {
+       "name": "柿沼光利",
+       "party": "無所属",
+       "vote": "賛成"
+      },
+      {
+       "name": "鴫原舞",
+       "party": "無所属",
+       "vote": "賛成"
+      },
+      {
+       "name": "戸張友子",
+       "party": "無所属",
+       "vote": "反対"
+      },
+      {
+       "name": "鴈野聡",
+       "party": "無所属",
+       "vote": "賛成"
+      },
+      {
+       "name": "二階堂剛",
+       "party": "無所属",
+       "vote": "反対"
+      }
+     ],
+     "votesSource": "https://www.city.matsudo.chiba.jp/gikai/kaigi_kekka/sanpikoukai/2026_9_sanpi.files/202609sanpi.pdf"
     },
     {
      "no": 24,
@@ -1478,7 +4252,220 @@
       "<ruby>医療<rt>いりょう</rt></ruby>",
       "<ruby>料金<rt>りょうきん</rt></ruby>"
      ],
-     "sourceLabelRuby": "<ruby>議案<rt>ぎあん</rt></ruby><ruby>集<rt>しゅう</rt></ruby>PDF 58<ruby>頁<rt>ぺーじ</rt></ruby>"
+     "sourceLabelRuby": "<ruby>議案<rt>ぎあん</rt></ruby><ruby>集<rt>しゅう</rt></ruby>PDF 58<ruby>頁<rt>ぺーじ</rt></ruby>",
+     "votes": [
+      {
+       "name": "飯箸公明",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "高橋伸之",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "芦田満春",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "丹呉顕子",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "井出昌子",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "鈴木智明",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "岩瀬麻理",
+       "party": "公明党",
+       "vote": "賛成"
+      },
+      {
+       "name": "松尾尚",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "伊東英一",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "織原正幸",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "市川恵一",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "大橋博",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "田中睦生",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "石塚裕",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "大和山太郎",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "岡本優子",
+       "party": "清風まつど",
+       "vote": "賛成"
+      },
+      {
+       "name": "中村典子",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "渋谷剛士",
+       "party": "松戸志政会",
+       "vote": "議長"
+      },
+      {
+       "name": "杉山由祥",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "末松裕人",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "石井勇",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "西田善昭",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "広瀬優斗",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "大塚健児",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "大谷茂範",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "鈴木大介",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "深山能一",
+       "party": "松戸志政会",
+       "vote": "賛成"
+      },
+      {
+       "name": "増田薫",
+       "party": "政策実現フォーラム・社民",
+       "vote": "賛成"
+      },
+      {
+       "name": "原裕二",
+       "party": "政策実現フォーラム・社民",
+       "vote": "賛成"
+      },
+      {
+       "name": "竹内幸枝",
+       "party": "政策実現フォーラム・社民",
+       "vote": "賛成"
+      },
+      {
+       "name": "DELI",
+       "party": "政策実現フォーラム・社民",
+       "vote": "賛成"
+      },
+      {
+       "name": "工藤鈴子",
+       "party": "政策実現フォーラム・社民",
+       "vote": "賛成"
+      },
+      {
+       "name": "ミール計恵",
+       "party": "日本共産党",
+       "vote": "反対"
+      },
+      {
+       "name": "宇津野史行",
+       "party": "日本共産党",
+       "vote": "反対"
+      },
+      {
+       "name": "嶋村新一",
+       "party": "日本共産党",
+       "vote": "反対"
+      },
+      {
+       "name": "山口正子",
+       "party": "日本共産党",
+       "vote": "反対"
+      },
+      {
+       "name": "湯浅文",
+       "party": "無所属",
+       "vote": "賛成"
+      },
+      {
+       "name": "柿沼光利",
+       "party": "無所属",
+       "vote": "賛成"
+      },
+      {
+       "name": "鴫原舞",
+       "party": "無所属",
+       "vote": "賛成"
+      },
+      {
+       "name": "戸張友子",
+       "party": "無所属",
+       "vote": "賛成"
+      },
+      {
+       "name": "鴈野聡",
+       "party": "無所属",
+       "vote": "賛成"
+      },
+      {
+       "name": "二階堂剛",
+       "party": "無所属",
+       "vote": "賛成"
+      }
+     ],
+     "votesSource": "https://www.city.matsudo.chiba.jp/gikai/kaigi_kekka/sanpikoukai/2026_9_sanpi.files/202609sanpi.pdf"
     },
     {
      "no": 25,
