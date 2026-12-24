@@ -126,7 +126,7 @@
       <button id="btn-view-questions" aria-pressed="false"><span class="rt" data-plain="一般質問" data-ruby="&lt;ruby&gt;一般質問&lt;rt&gt;いっぱんしつもん&lt;/rt&gt;&lt;/ruby&gt;">一般質問</span></button>
     </div>
   </div>
-  <div class="search"><span aria-hidden="true">🔍</span><input id="search-input" type="search" placeholder="議案を検索（例：ごみ、病院、自転車）" aria-label="議案を検索"><button id="search-clear" hidden>×</button></div>
+  <div class="search"><span aria-hidden="true">🔍</span><input id="search-input" type="search" placeholder="議案・一般質問を検索（例：ごみ、病院、自転車）" aria-label="議案と一般質問を検索"><button id="search-clear" hidden>×</button></div>
   <div id="search-results" hidden></div>
   <div class="filters" id="filters" role="group" aria-label="分野で絞り込む"></div>
   <div id="bills"></div>
@@ -198,13 +198,22 @@ function runSearch() {
   for (const ses of window.__sessions) {
     for (const b of ses.bills) {
       const hay = b.title + " " + (b.tags||[]).join(" ") + " " + b.easy + " " + b.detail;
-      if (hay.includes(q)) hits.push({ses, b});
+      if (hay.includes(q)) hits.push(`<a class="hit" href="/bill.html?session=${ses.id}&item=b${b.no}"><b>${b.kind||"議案"}第${b.no}号 ${b.title}</b><span>${ses.label}・${b.category}・${b.status.split("（")[0]}</span></a>`);
+    }
+    for (const qu of (ses.questions || [])) {
+      const items = (qu.items||[]).map(i => i.title + " " + i.theme).join(" ");
+      const qa = (qu.qa||[]).map(x => [x.q,x.a,x.bgEasy,x.bgDetail].filter(Boolean).join(" ")).join(" ");
+      const hay = qu.name + " " + (qu.party||"") + " " + items + " " + qa;
+      if (hay.includes(q)) {
+        const matched = (qu.items||[]).filter(i => (i.title+i.theme).includes(q)).map(i => i.title);
+        hits.push(`<a class="hit" href="/?session=${ses.id}&view=questions&item=q${qu.order}"><b>一般質問：${qu.name}議員</b><span>${ses.label}${matched.length ? "・" + matched.join("／") : ""}</span></a>`);
+      }
     }
   }
   searchResults.hidden = false;
   searchResults.innerHTML = hits.length
-    ? hits.map(({ses,b}) => `<a class="hit" href="/bill.html?session=${ses.id}&item=b${b.no}"><b>${b.kind||"議案"}第${b.no}号 ${b.title}</b><span>${ses.label}・${b.category}・${b.status.split("（")[0]}</span></a>`).join("")
-    : `<p class="none">「${q}」に合う議案は見つかりませんでした。</p>`;
+    ? hits.join("")
+    : `<p class="none">「${q}」に合う議案・一般質問は見つかりませんでした。</p>`;
 }
 searchInput.addEventListener("input", runSearch);
 searchClear.addEventListener("click", () => { searchInput.value = ""; runSearch(); searchInput.focus(); });
